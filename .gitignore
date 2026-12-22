@@ -3,8 +3,6 @@
 # ─────────────────────────────────────────────────────────────
 /rom/
 *.nds
-# Les captures du jeu (tools/showcase/assemble.py) : jamais versionnées ni publiées.
-/docs/images/
 *.srl
 
 # Fichiers extraits, convertis ou dérivés de la ROM

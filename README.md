@@ -8,6 +8,8 @@ The entire game is playable, from the boot logos to the post-game: combat, the 2
 
 *Custom Robo Arena* is a game I hold dear, and I really wanted to make this project happen. I used AI to help me along the way.
 
+![A battle from the title screen demo: the two DS screens, then the same moment in 16:9](docs/images/widescreen.webp)
+
 ## Found a bug?
 
 I may have missed glitches or bugs. If you see one, please [open an issue](https://github.com/Glaeruina/hadron-releases/issues) and tell me:
@@ -55,7 +57,11 @@ All of them are off by default: the first launch shows the game as on the DS, wi
 
 **16:9 on the adventure map**: more of the town on each side, and the information of the bottom screen in one line.
 
+![The adventure map on the DS, then in 16:9](docs/images/map.webp)
+
 **16:9 in the Garage**: the Robo in the middle, its parts around it.
+
+![The Garage on the DS, then in 16:9](docs/images/garage.webp)
 
 And also:
 
@@ -67,6 +73,8 @@ And also:
 - A world map of the adventure.
 
 **An in-game settings menu** (F1), drawn with the game's own font and frames:
+
+![The settings menu, page by page](docs/images/settings.webp)
 
 ## What may come next
 
@@ -89,6 +97,8 @@ The first build takes a few minutes. `--slots save` keeps three saves, `save1.sa
 ### The launcher
 
 A separate launcher finds and checks your ROM, installs the game, applies signed updates and starts it. It contains nothing from the game.
+
+![The launcher, ready to play](docs/images/launcher.webp)
 
 ### Default controls
 
