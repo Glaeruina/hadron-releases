@@ -1,6 +1,6 @@
 # Les nouveautés que montre le launcher, une par ligne, dans chaque langue.
-en = ["The first version of Hadron: the whole game, from the logos to the post-game.", "It starts as on the DS. F1 opens the settings: 16:9, high resolution, languages, controls.", "Quick start skips the choice of the save, Skip intro goes straight to the main menu."]
-fr = ["La première version de Hadron : le jeu entier, des logos à l'après-jeu.", "Il démarre comme sur la DS. F1 ouvre les réglages : 16:9, haute résolution, langues, touches.", "Départ direct saute le choix de la sauvegarde, Passer l'intro va droit au menu principal."]
-de = ["Die erste Version von Hadron: das ganze Spiel, von den Logos bis nach dem Abspann.", "Es startet wie auf dem DS. F1 öffnet die Optionen: 16:9, hohe Auflösung, Sprachen, Steuerung.", "Schnellstart überspringt die Auswahl des Spielstands, Intro überspringen führt direkt ins Hauptmenü."]
-es = ["La primera versión de Hadron: el juego entero, desde los logotipos hasta después del final.", "Empieza como en la DS. F1 abre los ajustes: 16:9, alta resolución, idiomas, controles.", "Inicio directo se salta la elección de la partida; Saltar intro va directo al menú principal."]
-it = ["La prima versione di Hadron: il gioco intero, dai loghi al dopo-finale.", "Parte come sul DS. F1 apre le opzioni: 16:9, alta risoluzione, lingue, comandi.", "Avvio diretto salta la scelta del salvataggio, Salta intro va dritto al menu principale."]
+en = ["The official release of Hadron.", "F1 opens the settings menu."]
+fr = ["La sortie officielle de Hadron.", "F1 ouvre le menu des réglages."]
+de = ["Die offizielle Veröffentlichung von Hadron.", "F1 öffnet das Optionsmenü."]
+es = ["El lanzamiento oficial de Hadron.", "F1 abre el menú de ajustes."]
+it = ["Il rilascio ufficiale di Hadron.", "F1 apre il menu delle opzioni."]

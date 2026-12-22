@@ -459,7 +459,7 @@ impl MapGpu {
     /// La fenêtre, à la taille de la mise en page `view` (ses deux écrans agrandis).
     pub(crate) fn new(event_loop: &ActiveEventLoop, view: View) -> anyhow::Result<Self> {
         let attributes = Window::default_attributes()
-            .with_title("Hadron — carte")
+            .with_title("Hadron")
             .with_window_icon(hadron_client::screen::window_icon())
             .with_inner_size(opening_size(event_loop, view))
             .with_visible(false);
@@ -922,17 +922,10 @@ impl MapApp {
         }
     }
 
-    /// Allume ou éteint l'accélération ; le titre de la fenêtre le dit.
+    /// Allume ou éteint l'accélération (le titre de la fenêtre reste « Hadron » : choix du
+    /// développeur, 2026-12-22).
     fn toggle_fast(&mut self) {
         self.fast = !self.fast;
-        if let Some(gpu) = &self.gpu {
-            let title = if self.fast {
-                format!("Hadron — carte (accéléré x{})", self.settings.fast_forward)
-            } else {
-                "Hadron — carte".to_owned()
-            };
-            gpu.window.set_title(&title);
-        }
     }
 
     /// Les touches DS tenues : clavier et manettes ; L2 (l'accélération) ne va pas au jeu. Lit

@@ -84,7 +84,7 @@ I may add more features if time allows. The online and wireless features have no
 
 ### Build and play
 
-You need Windows 10 or 11, a graphics card with DirectX 12 or Vulkan, the stable [Rust toolchain](https://rustup.rs) and your ROM.
+You need Windows 10 or 11, a graphics card that supports Direct3D 12 or Vulkan (most cards from 2012 on, such as GeForce 600, Radeon HD 7000, Intel HD 4000 and later, should work), the stable [Rust toolchain](https://rustup.rs) and your ROM.
 
 ```bash
 git clone https://github.com/Glaeruina/hadron-releases.git hadron

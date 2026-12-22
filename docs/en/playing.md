@@ -2,7 +2,7 @@
 
 ## What you need
 
-- Windows 10 or 11 (64-bit) and a graphics card with DirectX 12 or Vulkan.
+- Windows 10 or 11 (64-bit) and a graphics card that supports Direct3D 12 or Vulkan (most cards from 2012 on, such as GeForce 600, Radeon HD 7000, Intel HD 4000 and later, should work).
 - A ROM dumped from your own **US** cartridge, SHA-1 `E031BD8819E646354468DA1D778FAC3E335E3D04`.
 - Optional: a ROM dumped from your own **European** cartridge, for the French, German, Spanish and Italian text. Name it `cra-europe.nds` and put it next to the US one, or give its path as `europe_rom` in `reglages.toml`.
 
