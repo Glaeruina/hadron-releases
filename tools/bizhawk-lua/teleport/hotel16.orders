@@ -1,0 +1,8 @@
+# 12.4 par commande : la chambre de l'hôtel au jour 16 (v7 = 400), une scène d'arrivée (JumpOnce) :
+# posé dans le couloir (hotel_passage2F), le héros entre à pied par le passage n° 2 ; le relevé
+# traverse le changement de carte, puis PalFade (au noir en 40 tours, retour en 7), les
+# répliques et la question (A : la première réponse).
+actors
+exit 2 900
+free 9000
+actors

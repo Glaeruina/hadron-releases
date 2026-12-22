@@ -1,0 +1,9 @@
+# Phase 12, reste 2 avant M6 : l'après-jeu, premier regard. Depuis l'allumage, avec la puce
+# traces/afterplay/after21.sav (rom/cra-usa.sav et le bloc de partie écrit par « à suivre », Yes,
+# relevé tobe21_yes) : « appuie », A sur Story, puis rien. Relevé : FILMS=after_look:5000
+# HADRON_RELEVE_DIR=traces/afterplay HADRON_RELEVE_SAVE=traces/afterplay/after21.sav
+# sh tools/bizhawk-lua/dataclear_releve.sh
+900;A
+904;
+1100;A
+1104;

@@ -1,0 +1,11 @@
+# 12.6, T1 : l'écran « à suivre » (PlayMovie 7, état du jeu 0x14, ToBeContinuedScreenRun),
+# player_room au jour 21 (v8 = 1) : une scène d'arrivée (JumpOnce). Posé dans le couloir
+# (player_passage, carte 47), le héros entre à pied par le passage n° 1 ; l'écran part aussitôt.
+# Après ses temps (la question « Save? » vers l'image 850), A sur le choix de départ, Yes : la
+# partie enregistrée (SaveGameBlockWrite), puis Main : le film d'ouverture et le titre.
+actors
+exit 1 900
+until 20 3000
+keys 1000 -
+keys 2 A
+keys 1800 -

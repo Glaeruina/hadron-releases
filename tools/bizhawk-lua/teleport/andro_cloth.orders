@@ -1,0 +1,6 @@
+# 12.4 par commande : le vendeur de chiffons ANDRO de parts_shop (jours 5 à 21) : Choice à trois
+# réponses (cadre msg_menu, séquence 1), puis Oui / Non et l'achat. Parler, puis A partout (première réponse).
+actors
+talk ANDRO
+free 3000
+actors

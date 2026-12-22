@@ -1,0 +1,7 @@
+# AJ3 : le rival DEKA (carte 15, condition 16), écrit par rival_releve.sh.
+actors
+free 300
+talk DEKA
+free 9000
+actors
+keys 120 -

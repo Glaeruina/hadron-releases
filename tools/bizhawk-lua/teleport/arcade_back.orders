@@ -1,0 +1,11 @@
+# 12.5, l'arcade (A1) : la sortie par B à l'écran du choix du parcours. Comme arcade_win.orders
+# jusqu'à Yes (A à l'image 215 du pilote), l'écran du choix ouvert, B, puis le retour du héros libre.
+actors
+free 300
+walk 168 176 600
+mash 136
+keys 300 -
+keys 2 B
+free 1500
+actors
+keys 60 -

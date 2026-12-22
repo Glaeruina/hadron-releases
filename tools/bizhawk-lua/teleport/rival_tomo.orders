@@ -1,0 +1,13 @@
+# AJ3 : le rival TOMO (carte 33, condition 5), écrit par rival_releve.sh.
+actors
+free 300
+exit 1 1500
+free 600
+actors
+walk 96 352 900
+walk 96 120 900
+walk 184 120 900
+walk 184 176 900
+free 9000
+actors
+keys 120 -

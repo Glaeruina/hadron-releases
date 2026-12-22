@@ -1,0 +1,18 @@
+# M6-c0, lot c : Test Fire avec la Fusion débloquée (variable 0x1B à 2, jauge gardée à moitié) : la
+# jauge doit être montrée, éteinte (demande 3, mode 2). Le menu de la carte (X), la roue est déjà
+# sur Garage (A), le Garage, R (Test Fire), un peu de combat, Start, le Garage.
+actors
+free 300
+keys 20 -
+keys 6 X
+keys 170 -
+keys 4 A
+keys 500 -
+keys 4 R
+keys 500 -
+keys 60 Right
+keys 20 -
+keys 4 B
+keys 100 -
+keys 4 Start
+keys 200 -

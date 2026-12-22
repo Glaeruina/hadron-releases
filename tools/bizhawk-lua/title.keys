@@ -1,0 +1,81 @@
+# Phase 11, écran-titre, partie a (EXP-068) : le film de l'écran-titre, depuis l'allumage.
+# Format de screens.lua ; title_film.lua. L'écran « Touch to Start!! » arrive vers l'image 700.
+#
+# « Appuie » : 200 images sans rien (le clignotement), puis A.
+900;A
+904;
+# Le menu (arrivé vers 970) : la colonne (bas, haut, en boucle) et la rangée du bas.
+1100;Down
+1104;
+1160;Down
+1164;
+1220;Down
+1224;
+1280;Right
+1284;
+1340;Right
+1344;
+1400;Left
+1404;
+1460;Left
+1464;
+1520;Down
+1524;
+1580;Up
+1584;
+1640;Up
+1644;
+1700;Right
+1704;
+1760;Left
+1764;
+# Haut et bas depuis Options : la mémoire de la rangée du bas (+0xC).
+1820;Down
+1824;
+1880;Right
+1884;
+1940;Down
+1944;
+2000;Up
+2004;
+2060;Up
+2064;
+2120;Down
+2124;
+2180;Down
+2184;
+# B sur le menu principal (rien).
+2240;B
+2244;
+# Le sous-menu d'Options : haut (Options retenu), A, parcours, B ; y revenir, B.
+2300;Up
+2304;
+2360;A
+2364;
+2480;Down
+2484;
+2540;Down
+2544;
+2600;Down
+2604;
+2660;Up
+2664;
+2720;Right
+2724;
+2780;Left
+2784;
+2840;B
+2844;
+2960;A
+2964;
+3080;B
+3084;
+# 30 s sans rien sur le menu principal : la sortie vers la démo (code 5, vers 4 876) ; A l'arrête
+# (le titre revient sur « appuie » vers 5 365, depuis le noir).
+5300;A
+5304;
+# 10 s sans rien sur « appuie » : la démo suivante ; A l'arrête ; puis le stylet sur « appuie ».
+6300;A
+6304;
+6500;Touch
+6504;

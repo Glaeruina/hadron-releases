@@ -1,0 +1,22 @@
+# Phase 11, étape 11.3, Save, partie a (EXP-067) : sauvegarder après avoir marché, pour voir ce
+# que le jeu range de la carte (save.keys part et sauve au même endroit que explo-map.State).
+# Format de screens.lua ; image 1 = première image jouée.
+#
+# Droite puis bas (sur cette carte, comme map_walk.keys), arrêt sur une case.
+30;Right
+90;
+110;Down
+150;
+# Le menu, un cran à gauche (Save), A, Yes, A pour fermer « Save complete. », B ferme le menu.
+200;X
+206;
+260;Left
+264;
+310;A
+314;
+450;A
+454;
+1050;A
+1054;
+1200;B
+1204;

@@ -1,0 +1,21 @@
+# 12.5, l'arcade (A3) : la page Score de l'écran d'avant-combat. Comme arcade_win.orders ; arrêt à
+# l'écran d'avant-combat du premier combat, Start (Battle), le combat, arrêt à l'écran du
+# deuxième : Droite (Score), A, la page, B, puis Start et le reste du parcours.
+actors
+free 300
+walk 168 176 600
+ready 3000
+keys 60 -
+keys 2 Start
+keys 60 -
+ready 6000
+keys 60 -
+keys 2 Right
+keys 40 -
+keys 2 A
+keys 400 -
+keys 2 B
+keys 200 -
+fight 40000
+actors
+keys 60 -

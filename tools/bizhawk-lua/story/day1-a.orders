@@ -1,0 +1,121 @@
+# 12.4, jour 1 (EXP-073), partie 1 : de l'allumage à la conversation avec SAKI dans la cour.
+# Ordres de story_play.lua ; trajet trouvé par la première partie (traces/story/seg), sans ses détours.
+
+# Allumage, écran-titre (A), Story (A), puis l'écran Name Entry.
+keys 1200 -
+keys 4 A
+keys 150 -
+keys 4 A
+keys 200 -
+
+# Le nom « Player » (celui de la sauvegarde du développeur) : B, onglet des minuscules (R),
+# e, n, o, i, t ; Start (Confirm), A (Yes).
+keys 6 Right
+keys 12 -
+keys 6 A
+keys 12 -
+keys 6 R
+keys 30 -
+keys 6 Right
+keys 8 -
+keys 6 Right
+keys 8 -
+keys 6 Right
+keys 8 -
+keys 6 A
+keys 8 -
+keys 6 Down
+keys 8 -
+keys 6 Left
+keys 8 -
+keys 6 Left
+keys 8 -
+keys 6 Left
+keys 8 -
+keys 6 A
+keys 8 -
+keys 6 Right
+keys 8 -
+keys 6 A
+keys 8 -
+keys 6 Up
+keys 8 -
+keys 6 Right
+keys 8 -
+keys 6 Right
+keys 8 -
+keys 6 Right
+keys 8 -
+keys 6 Right
+keys 8 -
+keys 6 Right
+keys 8 -
+keys 6 Right
+keys 8 -
+keys 6 A
+keys 8 -
+keys 6 Down
+keys 8 -
+keys 6 Left
+keys 8 -
+keys 6 A
+keys 20 -
+keys 6 Start
+keys 60 -
+keys 6 A
+keys 60 -
+
+# L'ouverture (le combat de démonstration), puis la chambre (player_room).
+free 8000
+shot room
+
+# Chambre → couloir → maison ; le papa donne le Robo (v7 30 → 40).
+exit 0
+free 3000
+exit 0
+free 3000
+talk PAPA
+free 6000
+
+# Le petit-déjeuner : la chaise du bas à gauche, par la gauche (le mur en trop de la ROM bloque
+# par en dessous) ; v8 → 3.
+walk 168 232 300
+walk 168 176 300
+keys 16 Right
+keys 4 -
+free 6000
+shot breakfast
+
+# Maison → ville → cour de l'école → hall ; JIMU (v7 100 → 110).
+exit 0
+free 3000
+exit 4
+free 4000
+exit 2
+free 6000
+talk JIMU
+free 6000
+
+# Hall → couloir → classe : la scène de NOTO à la porte (v7 → 120), puis la classe (→ 130) ;
+# la place du héros (zone 5) : la classe (→ 200) ; la sortie de la classe (→ 210).
+exit 1
+free 6000
+exit 2
+free 8000
+exit 2
+free 10000
+walk 152 192 600
+free 10000
+exit 0
+free 10000
+shot classroom
+
+# Classe → couloir → hall → cour : la scène de la cour (→ 215) ; SAKI (le déploiement du Robo).
+exit 0
+free 6000
+exit 0
+free 6000
+exit 0
+free 10000
+talk SAKI
+free 2500

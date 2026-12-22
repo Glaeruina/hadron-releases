@@ -1,0 +1,13 @@
+# 12.4 par commande : neo_labo_A au jour 12 (v7 = 270 ; variable 0x9C = 1 : l'arrivée par
+# l'ascenseur, sans quoi sa porte reste fermée : « 7=270,156=1 ») : posé dans le couloir (neo_passage), le
+# héros entre à pied par le passage n° 1 (les cellules animées et la porte partent ainsi du
+# chargement, pas d'une photo) ; la zone au sol (cases 22-23, 23-24) lance la question d'avant
+# combat ; la première réponse (A), une réplique, puis PortraitShow (le portrait de
+# l'adversaire, expression 2) juste avant BattleStart ; le relevé s'arrête dans l'annonce du combat.
+actors
+exit 1 900
+free 600
+actors
+walk 184 192 600
+mash 900
+actors

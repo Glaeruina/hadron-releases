@@ -1,0 +1,19 @@
+# Phase 11, écran-titre, partie a, premier regard (EXP-068) : depuis l'allumage (sans sauvegarde
+# d'état). Regard 1 (A à 1 700) : l'écran « appuie » dès ≈ 700, la démo à ≈ 1 300 (10 s sans
+# rien), A l'arrête. Regard 2 (ce fichier) : A sur « appuie » à 800, puis le menu parcouru.
+800;A
+804;
+1000;Down
+1004;
+1100;Down
+1104;
+1200;Down
+1204;
+1300;Down
+1304;
+1400;Down
+1404;
+1500;Up
+1504;
+1600;Up
+1604;

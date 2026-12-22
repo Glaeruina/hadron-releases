@@ -1,0 +1,132 @@
+# Phase 11, étape 11.3, Garage, G2 partie a (EXP-067) : le film de Customize (le choix des pièces
+# et Random Select). Format de screens.lua ; garage_film.lua, avec ou sans déblocage (le même
+# film sert aux deux). Depuis explo-map.State, comme garage_menu.keys.
+#
+# Le menu de la carte (X) ; la roue est déjà sur Garage : A. Le Garage est prêt vers l'image 400.
+20;X
+26;
+200;A
+204;
+# La liste des corps (entrée 0) : A ; prête une soixantaine d'images plus tard.
+500;A
+504;
+# Six fois le bas (la fenêtre de 5 lignes défile ?), deux fois le haut.
+620;Down
+624;
+660;Down
+664;
+700;Down
+704;
+740;Down
+744;
+780;Down
+784;
+820;Down
+824;
+860;Up
+864;
+900;Up
+904;
+# Les onglets : deux fois la droite, trois fois la gauche (la boucle ?).
+940;Right
+944;
+1000;Right
+1004;
+1060;Left
+1064;
+1120;Left
+1124;
+1180;Left
+1184;
+# Le bas tenu, puis le haut tenu (répétition, et le passage du haut au bas de la liste).
+1240;Down
+1400;
+1460;Up
+1560;
+# B : retour au menu, rien de changé.
+1620;B
+1624;
+# Le gun (entrée 1) : la liste, deux fois le bas, A (la pièce posée).
+1760;Down
+1764;
+1820;A
+1824;
+1940;Down
+1944;
+1980;Down
+1984;
+2040;A
+2044;
+# La bombe (le bas depuis l'entrée gardée) : la liste, la droite (onglet 6), le haut (la
+# dernière ligne, Tomahawk Bomb B, possédée dans la sauvegarde du développeur), A.
+2300;Down
+2304;
+2360;A
+2364;
+2440;Right
+2444;
+2500;Up
+2504;
+2560;A
+2564;
+# Le pod : la liste, la gauche, le haut, le bouton Back au stylet.
+2800;Down
+2804;
+2860;A
+2864;
+2940;Left
+2944;
+3000;Up
+3004;
+3060;Touch@128@180
+3066;
+# Les jambes : la liste (onglet 2, High Jump Legs) ; le stylet : deux lignes, la flèche
+# droite, la flèche gauche, la première ligne, puis le bouton Confirm (la même pièce reposée).
+3160;Down
+3164;
+3220;A
+3224;
+3300;Touch@128@64
+3306;
+3360;Touch@128@92
+3366;
+3420;Touch@240@92
+3426;
+3480;Touch@16@92
+3486;
+3540;Touch@128@36
+3546;
+3600;Touch@215@180
+3606;
+# Random Select, dans le menu : L tenu + A, L + haut + A, L + bas + A, puis le bouton touché.
+4000;L
+4004;L,A
+4008;L
+4012;
+4400;L,Up
+4404;L,Up,A
+4408;L,Up
+4412;
+4800;L,Down
+4804;L,Down,A
+4808;L,Down
+4812;
+5200;Touch@128@176
+5206;
+# Le corps (le bas boucle de l'entrée 4 à 0) : la liste ; le stylet deux fois sur la 3e ligne
+# (fenêtre de 4 lignes sous l'en-tête) : choisie, puis posée (le Robo rechargé) si tout est
+# débloqué ; refusée sur « ??? » sinon.
+5600;Down
+5604;
+5660;A
+5664;
+5740;Touch@128@120
+5746;
+5800;Touch@128@120
+5806;
+# B : sortie du Garage (tout débloqué ; sinon retour au menu), puis B (la roue de la carte
+# refermée ; sinon sortie du Garage).
+6000;B
+6004;
+6300;B
+6304;

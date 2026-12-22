@@ -1,0 +1,43 @@
+[workspace]
+resolver = "3"
+members = ["crates/hadron-assets", "crates/hadron-audio", "crates/hadron-cli", "crates/hadron-client", "crates/hadron-difftest", "crates/hadron-formats", "crates/hadron-fx", "crates/hadron-launcher", "crates/hadron-raster", "crates/hadron-rom", "crates/hadron-sim"]
+# Les prototypes du comparatif EXP-011 ont leur propre espace de travail (Bevy est très
+# lourd à compiler : il ne doit pas ralentir `cargo test --workspace`).
+exclude = ["prototypes"]
+
+[workspace.package]
+edition = "2024"
+# Dérivé en partie de melonDS : voir ADR-0018.
+license = "GPL-3.0-or-later"
+
+[workspace.lints.rust]
+unsafe_code = "forbid"
+
+# Informations de débogage réduites aux numéros de ligne (intermède « ménage et optimisation »,
+# palier 1) : une panique dit toujours le fichier et la ligne, mais un débogueur pas à pas ne
+# montre plus les variables (repasser à `debug = true` le temps d'une telle séance).
+# Nos crates un peu optimisées, contrôles de débordement gardés (actifs en `dev` à tout niveau) :
+# tests rapides 116 s → 67 s, recompilation inchangée (≈ 10 s) ; le niveau 2 gagne 7 s de
+# tests mais coûte 3 à 10 s par recompilation (mesures du 2026-11-22).
+[profile.dev]
+debug = "line-tables-only"
+opt-level = 1
+
+# Le rastériseur logiciel (ADR-0012) est compilé optimisé même en debug et dans les tests : il
+# change rarement, et dessine une image en ≈ 3 ms au lieu de ≈ 30 ms (tests de films plus
+# rapides, client fluide sans --release).
+[profile.dev.package.hadron-raster]
+opt-level = 3
+
+# De même pour la lecture de la ROM et des formats (décompression, décodage), qui changent peu,
+# et pour toutes les dépendances externes, qui ne changent jamais : les tests passent moins de
+# temps à décoder la ROM.
+[profile.dev.package.hadron-rom]
+opt-level = 3
+
+[profile.dev.package.hadron-formats]
+opt-level = 3
+
+[profile.dev.package."*"]
+opt-level = 2
+debug = false

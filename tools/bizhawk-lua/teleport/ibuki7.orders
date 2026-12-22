@@ -1,0 +1,6 @@
+# 12.4 par commande : IBUKI d'all_map003 au jour 7 (v7 = 300) : la scène de 0x04E4, ActorSetSolid
+# sur le héros (n° 0) puis Saki et Tohru. Parler, puis laisser jouer (A aux répliques).
+actors
+talk IBUKI
+free 8000
+actors

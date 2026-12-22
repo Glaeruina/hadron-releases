@@ -1,0 +1,7 @@
+# M6-c0, lot a : le repas de la cafétéria de l'école (jour 21) : trois sous-messages (les plats),
+# la jauge de Fusion changée par le script (variable 0x1C), l'argent (HADRON_POKE="18=10,19=27,B18=64"). Le cuisinier n° 5 de la
+# carte, puis A partout (Yes, le premier plat).
+actors
+talk #5
+free 4000
+actors

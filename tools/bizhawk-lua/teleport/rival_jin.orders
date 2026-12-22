@@ -1,0 +1,7 @@
+# AJ3 : le rival JIN (carte 50, condition b), écrit par rival_releve.sh.
+actors
+free 300
+talk JIN
+free 9000
+actors
+keys 120 -

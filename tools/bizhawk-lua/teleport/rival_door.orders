@@ -1,0 +1,13 @@
+# AJ3 : le rival MAN (carte 1, condition -), écrit par rival_releve.sh.
+actors
+free 300
+exit 4 1500
+free 600
+actors
+talk MAN
+free 600
+exit 1 1500
+free 600
+free 9000
+actors
+keys 120 -

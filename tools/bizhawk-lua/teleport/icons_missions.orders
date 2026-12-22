@@ -1,0 +1,58 @@
+# M6-c0, lot g : Notes, Mission Battle : les fiches dont une pièce ou l'arène porte une icône
+# (la mission Chick, n° 10 du groupe 2 ; les arènes illégales, n° 1, 3 et 4 du groupe 3), chacune
+# entre deux fiches sans icône. Mêmes réglages que notes_missions. La commande : EXP-074, lot g.
+actors
+free 300
+keys 20 -
+keys 6 X
+keys 70 -
+keys 4 Right
+keys 50 -
+keys 4 A
+keys 200 -
+keys 4 Down
+keys 30 -
+keys 4 Down
+keys 30 -
+keys 4 Down
+keys 30 -
+keys 4 A
+keys 150 -
+keys 4 Down
+keys 40 -
+keys 4 Down
+keys 40 -
+keys 4 A
+keys 120 -
+keys 4 Right
+keys 40 -
+keys 4 Right
+keys 40 -
+keys 4 Down
+keys 120 -
+keys 4 Right
+keys 60 -
+keys 4 Left
+keys 90 -
+keys 4 B
+keys 120 -
+keys 4 Down
+keys 40 -
+keys 4 A
+keys 120 -
+keys 4 Right
+keys 90 -
+keys 4 Right
+keys 60 -
+keys 4 Right
+keys 90 -
+keys 4 Right
+keys 90 -
+keys 4 B
+keys 120 -
+keys 4 B
+keys 200 -
+keys 4 B
+keys 80 -
+keys 4 B
+keys 200 -

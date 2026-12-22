@@ -1,0 +1,74 @@
+# 12.4, jour 1 (EXP-073), partie 2 : du déploiement du Robo (état du jeu 13, l'écran du cube)
+# au matin du jour 2. Ordres de story_play.lua.
+
+# Le déploiement : toucher le cube ; glisser vers la droite (la flèche) ; toucher le centre (les
+# quatre flèches) ; puis la scène continue (→ 220, de retour dans la cour).
+keys 8 Touch@128@100
+keys 600 -
+keys 1 Touch@60@64
+keys 1 Touch@68@64
+keys 1 Touch@76@64
+keys 1 Touch@84@64
+keys 1 Touch@92@64
+keys 1 Touch@100@64
+keys 1 Touch@108@64
+keys 1 Touch@116@64
+keys 1 Touch@124@64
+keys 1 Touch@132@64
+keys 1 Touch@140@64
+keys 1 Touch@148@64
+keys 1 Touch@156@64
+keys 1 Touch@164@64
+keys 1 Touch@172@64
+keys 1 Touch@180@64
+keys 1 Touch@188@64
+keys 1 Touch@196@64
+keys 1 Touch@204@64
+keys 300 -
+keys 8 Touch@128@70
+keys 120 -
+free 4000
+shot deployed
+
+# BOY_T (personnage 13 de la cour) : le premier combat d'histoire (→ 230), puis le club.
+talk BOY_T
+free 15000
+shot club
+
+# Le club : la zone 3 (case 0x10, 0x19), quatre passages (→ 280, 285, 290, 295), chacun avec
+# sa scène et son combat ; on s'en écarte entre deux.
+walk 136 216 600
+free 15000
+walk 104 232 300
+walk 136 216 600
+free 15000
+walk 104 232 300
+walk 136 216 600
+free 15000
+walk 104 232 300
+walk 136 216 600
+free 15000
+shot club_end
+
+# Club → seconde cour → cour → ville : la sortie de l'école (→ 300), la scène de la ville (→ 310).
+exit 0
+free 6000
+exit 0
+free 6000
+exit 0
+free 8000
+
+# La zone devant la maison (→ 320, le héros rentre), le dîner (la chaise, par la gauche ;
+# → 400, v8 13), puis maison → couloir → chambre : le coucher, le jour 2.
+walk 216 424 900
+free 12000
+walk 168 232 300
+walk 168 176 300
+keys 16 Right
+keys 4 -
+free 12000
+exit 1
+free 6000
+exit 1
+free 12000
+shot day2

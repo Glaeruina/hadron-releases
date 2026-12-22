@@ -1,0 +1,31 @@
+# Phase 11, écran-titre, partie c (EXP-068) : les chemins que title.keys ne prend pas, avec une
+# partie ; title_film.lua, depuis l'allumage. Le menu arrive vers 969.
+900;A
+904;
+# La répétition dans la colonne : bas tenu 100 images (appui, puis la répétition dès 28 images),
+# puis haut tenu 100 images (elle s'arrête en haut).
+1000;Down
+1100;
+1150;Up
+1250;
+# Le stylet sur Options (188, 160) : choisi et validé aussitôt, le sous-menu.
+1300;Touch@188@160
+1305;
+# Le sous-menu : bas tenu, puis haut tenu (sans boucle).
+1400;Down
+1480;
+1500;Up
+1580;
+# Le stylet posé hors des cases : bas appuyé ne compte pas.
+1590;Touch@10@10
+1600;Touch@10@10,Down
+1604;Touch@10@10
+1610;
+# Le bouton Back (86, 166), puis le stylet sur Options, puis le bouton Confirm (172, 166) :
+# l'écran System s'ouvre.
+1620;Touch@86@166
+1625;
+1720;Touch@188@160
+1725;
+1820;Touch@172@166
+1825;

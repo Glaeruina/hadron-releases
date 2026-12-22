@@ -1,0 +1,28 @@
+# 12.5, M4 : le menu de pause d'une mission (mise en page 2 : Continue, View Objective?, Quit),
+# sur la mission de mis_time (sub_time60, WOMANB dans general_house09, jour 10, all_map003).
+# Le combat (phase 5) commence vers l'image 2 200 et le KO tombe vers 2 440 : le pilote s'arrête
+# à l'image 2 275, en plein combat ; Start (la pause), bas, A (View Objective?), B (fermer la
+# page : la liste revient, curseur en haut), haut (la liste fait le tour : Quit), A (la
+# confirmation « Quit battle? ») ; puis le pilote reprend : ses tirs (B) annulent la
+# confirmation, puis la liste (Continue), et le combat va jusqu'au retour sur la carte.
+actors
+exit 7 1500
+free 600
+actors
+talk WOMANB
+free 1860
+keys 2 Start
+keys 90 -
+keys 2 Down
+keys 30 -
+keys 2 A
+keys 150 -
+keys 2 B
+keys 90 -
+keys 2 Up
+keys 30 -
+keys 2 A
+keys 60 -
+free 9000
+actors
+keys 120 -

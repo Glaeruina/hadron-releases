@@ -1,0 +1,6 @@
+# 12.4 par commande : MANB d'all_map001 échange 20 chiffons ITM06 contre un ITM05 (PartGive mode 1
+# puis mode 0). 25 ITM06 posés par HADRON_POKE. Parler, puis A partout (Yes).
+actors
+talk MANB
+free 3000
+actors

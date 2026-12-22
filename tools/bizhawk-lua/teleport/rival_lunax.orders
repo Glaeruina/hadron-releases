@@ -1,0 +1,10 @@
+# AJ3 : le rival D_HERO (carte 8, condition -), écrit par rival_releve.sh.
+actors
+free 300
+exit 0 1500
+free 600
+actors
+talk D_HERO
+free 9000
+actors
+keys 120 -

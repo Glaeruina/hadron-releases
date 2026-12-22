@@ -1,0 +1,40 @@
+# Phase 11, étape 11.3, Garage, G4 partie a (EXP-067) : le second film de Load Garage Data, des
+# pièces qu'on ne possède pas dans un emplacement (choix du développeur, 2026-11-28).
+# garage_film.lua avec HADRON_LOCKED=1 (Garage 1 : corps et gun non possédés ; Garage 2 : les
+# cinq). Format de screens.lua ; depuis explo-map.State, comme garage_data.keys.
+20;X
+26;
+200;A
+204;
+# La colonne Load/Save (la 4e), l'entrée Load.
+600;Right
+604;
+660;Right
+664;
+720;Right
+724;
+# 1. Load de Garage 1 (la liste prête vers 1050) : la question, Yes.
+900;A
+904;
+1100;A
+1104;
+1200;A
+1204;
+# 2. Load de Garage 2 : la liste, le bas, la question, Yes.
+1500;A
+1504;
+1700;Down
+1704;
+1760;A
+1764;
+1860;A
+1864;
+# 3. La colonne Customize (les pièces portées), puis B quitte le Garage.
+2200;Left
+2204;
+2260;Left
+2264;
+2320;Left
+2324;
+2700;B
+2704;

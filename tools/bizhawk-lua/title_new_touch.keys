@@ -1,0 +1,14 @@
+# Phase 11, écran-titre, partie c (EXP-068) : le stylet sans partie (dossier SaveRAM vide) ;
+# title_film.lua, depuis l'allumage. Les cases grisées touchées : refusées (son 0x45).
+900;A
+904;
+1100;Touch@128@72
+1105;
+1200;Touch@68@160
+1205;
+# Entre Battle Data (16 à 119) et Options (136 à 239) : rien ne doit être touché.
+1250;Touch@124@160
+1255;
+# Haut tenu sans partie : rien (le compteur de répétition tourne quand même).
+1300;Up
+1360;

@@ -1,0 +1,12 @@
+# AJ3 : le rival BOY_P (carte 16, condition 10), écrit par rival_releve.sh.
+actors
+free 300
+walk 160 136 900
+walk 160 88 900
+walk 104 80 900
+keys 2 Left
+keys 4 -
+keys 2 A
+free 9000
+actors
+keys 120 -

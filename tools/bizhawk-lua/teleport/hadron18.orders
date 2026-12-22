@@ -1,0 +1,13 @@
+# M6-b, b2 : les combats de boss du jour 18 (boss_room_B3, v7 = 370) : la zone au sol (case 0x0D,
+# 0x1A) lance la scène : cmd117, le film n° 7 (PlayMovie 5), cmd099 (l'adversaire en Fusion
+# automatique), le film n° 6 (PlayMovie 4), la jauge gardée posée à 256 (SetVar 0x1C), cmd118
+# (les deux Robos en Fusion automatique). L'aide de chaque combat : HADRON_ONE_HP en liste
+# (hadron18_099 : « foe,none », hadron18_118 : « foe,foe,none ») ; HADRON_RETRY=no : une défaite
+# finit la scène (TRY AGAIN? No).
+actors
+walk 108 212 900
+until 18 30000
+until 0 6000
+free 40000
+actors
+keys 120 -

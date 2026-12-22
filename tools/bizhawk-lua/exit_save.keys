@@ -1,0 +1,18 @@
+# Phase 11, étape 11.3, Exit to Title, partie a (EXP-067) : « Save and quit. » (explo-map.State,
+# ville du parc). Format de screens.lua ; image 1 = première image jouée.
+#
+# Le menu, deux crans à gauche (Exit to Title), A : la liste ; A sur « Save and quit. » (le
+# premier choix) : « Saving... » (environ 500 images en Save), « Save complete. », A : la carte
+# s'éteint, l'écran-titre.
+20;X
+26;
+80;Left
+84;
+120;Left
+124;
+170;A
+174;
+300;A
+304;
+1000;A
+1004;

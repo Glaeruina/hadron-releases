@@ -1,0 +1,10 @@
+# AJ3 : le rival YUUJI (carte 33, condition 4), écrit par rival_releve.sh.
+actors
+free 300
+exit 1 1500
+free 600
+actors
+walk 296 176 900
+free 9000
+actors
+keys 120 -

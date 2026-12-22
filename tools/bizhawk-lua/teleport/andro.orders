@@ -1,0 +1,6 @@
+# 12.4 par commande : le nettoyeur ANDRO de la ville du parc (jour 21) : Choice à messages,
+# PartDirt modes 3 et 1, SystemFlagSet 0x3E. Parler, puis A aux répliques et aux deux questions (Yes).
+actors
+talk ANDRO
+free 3000
+actors

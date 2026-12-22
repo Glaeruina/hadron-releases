@@ -1,0 +1,11 @@
+# AJ3 : le rival SCYTHE (carte 65, condition 1A), écrit par rival_releve.sh.
+actors
+free 300
+walk 256 100 900
+exit 2 1500
+free 600
+actors
+walk 104 224 900
+free 9000
+actors
+keys 120 -

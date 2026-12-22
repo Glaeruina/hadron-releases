@@ -1,0 +1,44 @@
+# M6-c0, lot d : les fiches de l'adversaire (page Enemy, mode 3) : sur la mission de mis_time
+# (jour 10, carte 3), l'écran d'avant-combat laissé ouvert ; Enemy (droite, A), puis le gun, la
+# bombe, le pod et les jambes (A, une longue pause pour voir l'animation propre de la pièce, B) ;
+# B, puis Battle par « free ».
+actors
+exit 7 1500
+free 600
+actors
+talk WOMANB
+ready 3000
+keys 180 -
+keys 2 Right
+keys 40 -
+keys 2 A
+keys 300 -
+keys 2 Down
+keys 40 -
+keys 2 A
+keys 300 -
+keys 2 B
+keys 200 -
+keys 2 Down
+keys 40 -
+keys 2 A
+keys 300 -
+keys 2 B
+keys 200 -
+keys 2 Down
+keys 40 -
+keys 2 A
+keys 300 -
+keys 2 B
+keys 200 -
+keys 2 Down
+keys 40 -
+keys 2 A
+keys 300 -
+keys 2 B
+keys 200 -
+keys 2 B
+keys 300 -
+free 9000
+actors
+keys 120 -

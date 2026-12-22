@@ -1,0 +1,7 @@
+# AJ3 : le rival FUKA (carte 15, condition 15), écrit par rival_releve.sh.
+actors
+free 300
+talk FUKA
+free 9000
+actors
+keys 120 -

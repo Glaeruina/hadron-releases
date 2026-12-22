@@ -1,0 +1,39 @@
+# Phase 11, étape 11.3, Save, partie a (EXP-067) : le film de Save, ouvert depuis la carte
+# (explo-map.State, ville du parc). Format de screens.lua : « image;touches » à chaque
+# changement, image 1 = première image jouée.
+#
+# Le menu de la carte (X seul), un cran à gauche (Garage → Save), A : la question « Save? » et
+# la liste Yes / No s'ouvrent sur la carte (premier regard : en place vers l'image 200).
+20;X
+26;
+80;Left
+84;
+130;A
+134;
+# Séance 1, No : haut, bas, bas. Que la liste boucle ou non, on finit sur No (boucle : No, Yes,
+# No ; butée : Yes, No, No). A : retour à la roue, sur Save.
+280;Up
+284;
+310;Down
+314;
+340;Down
+344;
+400;A
+404;
+# Séance 2, B : la liste est annulable pour Save (ListMenuSetCancelable(1), choix 6).
+500;A
+504;
+650;B
+654;
+# Séance 3, Yes : « Saving… » (premier regard : environ 500 images), A pendant l'écriture (sans
+# effet attendu), « Save complete. », A : retour à la roue ; B ferme le menu.
+800;A
+804;
+950;A
+954;
+1100;A
+1104;
+1600;A
+1604;
+1750;B
+1754;

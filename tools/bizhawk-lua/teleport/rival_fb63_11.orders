@@ -1,0 +1,11 @@
+# AJ3 : le rival - (carte 63, condition -), écrit par rival_releve.sh.
+actors
+free 300
+exit 3 1500
+keys 150 -
+actors
+walk 296 448 900
+walk 296 352 900
+free 9000
+actors
+keys 120 -

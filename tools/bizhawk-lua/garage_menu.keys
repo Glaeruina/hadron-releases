@@ -1,0 +1,99 @@
+# Phase 11, étape 11.3, Garage, G1 partie a (EXP-067) : le film du menu du Garage. Format de
+# screens.lua ; garage_film.lua, avec ou sans déblocage (le même film sert aux deux).
+#
+# Le menu de la carte (X) ; la roue est déjà sur Garage : A. Le Garage est prêt vers l'image 400.
+20;X
+26;
+200;A
+204;
+# Les cinq colonnes par la droite, jusqu'au retour à Customize (la boucle).
+500;Right
+504;
+560;Right
+564;
+620;Right
+624;
+680;Right
+684;
+740;Right
+744;
+# Gauche : la boucle dans l'autre sens (Exit, Load/Save), puis Polish, Diorama, Customize.
+800;Left
+804;
+860;Left
+864;
+920;Left
+924;
+980;Left
+984;
+1040;Left
+1044;
+# Customize : six fois le bas (5 entrées : la boucle ?), deux fois le haut.
+1100;Down
+1104;
+1160;Down
+1164;
+1220;Down
+1224;
+1280;Down
+1284;
+1340;Down
+1344;
+1400;Down
+1404;
+1460;Up
+1464;
+1520;Up
+1524;
+# Diorama (l'entrée gardée ou remise ?) : trois fois le bas, une fois le haut ; retour à Customize.
+1580;Right
+1584;
+1640;Down
+1644;
+1700;Down
+1704;
+1760;Down
+1764;
+1820;Up
+1824;
+1880;Left
+1884;
+# Polish (une entrée) : le bas ; Load/Save : bas, bas, haut ; puis le bas tenu (répétition).
+1940;Right
+1944;
+2000;Right
+2004;
+2060;Down
+2064;
+2120;Right
+2124;
+2180;Down
+2184;
+2240;Down
+2244;
+2300;Up
+2304;
+2360;Down
+2480;
+# La droite tenue (répétition des colonnes).
+2540;Right
+2700;
+# Le stylet sur les icônes de colonnes (écran du bas, y = 14) : Diorama, Polish, Customize.
+2800;Touch@60@14
+2806;
+2900;Touch@98@14
+2906;
+3000;Touch@20@14
+3006;
+# Exit par la gauche, A sur Back : retour à la carte.
+3100;Left
+3104;
+3160;A
+3164;
+# La carte revient la roue ouverte, sur Garage (premier essai : X la refermait) : A rouvre le
+# Garage (la colonne et l'entrée gardées ?).
+3400;A
+3404;
+# B dans le menu du Garage.
+4000;B
+4004;

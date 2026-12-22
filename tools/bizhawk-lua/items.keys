@@ -1,0 +1,55 @@
+# Phase 11, étape 11.3, Items, partie a (EXP-067) : le film de l'écran Items avec la sauvegarde
+# du développeur (5 objets : Cleaning Cloth, Garage, School ID Badge, Cell Phone, School Map).
+# Format de screens.lua ; items_film.lua sans déblocage.
+#
+# Le menu de la carte (X), deux crans à droite (Garage → Notes → Items), A : l'écran vers l'image 280.
+20;X
+26;
+80;Right
+84;
+120;Right
+124;
+160;A
+164;
+# Chaque objet 150 images (texte écrit, mouvement du modèle) : bas ×5, le dernier boucle sur le premier.
+450;Down
+454;
+600;Down
+604;
+750;Down
+754;
+900;Down
+904;
+1050;Down
+1054;
+# Haut depuis le premier : boucle sur le dernier ; haut encore.
+1150;Up
+1154;
+1200;Up
+1204;
+# Deux changements rapides pendant que le texte s'écrit.
+1260;Down
+1264;
+1268;Up
+1272;
+# Bas tenu (répétition).
+1350;Down
+1420;
+# A, le stylet, L, R : sans effet attendu en mode objets.
+1480;A
+1484;
+1520;Touch
+1530;
+1560;L
+1564;
+1600;R
+1604;
+# B : sortie, retour à la carte (menu ouvert sur Items ?), puis A rouvre Items (le curseur revient-il au début ?).
+1700;B
+1704;
+1900;A
+1904;
+2050;Down
+2054;
+2150;B
+2154;

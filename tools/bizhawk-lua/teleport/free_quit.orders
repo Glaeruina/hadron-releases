@@ -1,0 +1,26 @@
+# 12.5, le combat libre de la borne (L1) : la borne de gauche de sta_ac_room au jour 10, Yes,
+# puis le choix de l'arène quitté : B (la question), B (non : le choix revient), le curseur
+# promené (droite, droite, gauche), B puis A (oui) : la carte.
+actors
+free 300
+walk 88 176 600
+fight 2000
+keys 30 -
+keys 4 B
+keys 120 -
+shot ask
+keys 4 B
+keys 120 -
+keys 4 Right
+keys 40 -
+keys 4 Right
+keys 40 -
+shot third
+keys 4 Left
+keys 40 -
+keys 4 B
+keys 120 -
+keys 4 A
+free 600
+actors
+keys 60 -

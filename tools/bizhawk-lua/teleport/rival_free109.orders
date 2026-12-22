@@ -1,0 +1,13 @@
+# AJ3 : le rival CMD109 (carte 66, condition -), écrit par rival_releve.sh.
+actors
+free 300
+exit 0 1500
+free 600
+actors
+walk 256 100 900
+walk 256 380 900
+walk 216 380 900
+walk 216 336 900
+free 9000
+actors
+keys 120 -

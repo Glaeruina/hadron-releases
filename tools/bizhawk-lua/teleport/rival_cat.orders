@@ -1,0 +1,10 @@
+# AJ3 : le rival CAT (carte 38, condition a), écrit par rival_releve.sh.
+actors
+free 300
+exit 1 1500
+free 600
+actors
+talk CAT
+free 9000
+actors
+keys 120 -

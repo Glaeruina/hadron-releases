@@ -1,0 +1,7 @@
+# AJ3 : le rival LENNY (carte 50, condition d), écrit par rival_releve.sh.
+actors
+free 300
+talk LENNY
+free 9000
+actors
+keys 120 -

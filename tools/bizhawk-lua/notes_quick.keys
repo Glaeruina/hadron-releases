@@ -1,0 +1,32 @@
+# Phase 11, étape 11.3, Notes, partie c (EXP-067) : les touches pendant que les onglets glissent
+# (16 tours après A ou B), que les deux grands films ne provoquent pas. Sauvegarde du
+# développeur ; notes_film.lua, carnet seul (sans captures). Format de screens.lua.
+20;X
+26;
+80;Right
+84;
+120;A
+124;
+# Lexicon (bas, A), puis R pendant le glissement (perdu ?), puis R après (page 2).
+220;Down
+224;
+280;A
+284;
+288;R
+292;
+360;R
+364;
+# B, puis haut pendant le glissement du retour (le texte attend ?).
+420;B
+424;
+428;Up
+432;
+# Advice (A), bas pendant le glissement (Battles → Garage) ; B, B : la carte.
+500;A
+504;
+506;Down
+510;
+580;B
+584;
+640;B
+644;

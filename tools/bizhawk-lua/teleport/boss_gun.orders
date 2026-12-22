@@ -1,0 +1,13 @@
+# AJ3 (l'après-jeu, les rivaux) : le rival de la cour de l'école (sc_A_ground00, carte 7) au
+# jour 21 : TOHRU (n° 3 du tableau, n° 2 du script ; eve_bossbattle, sub093, valeur système 0x02 :
+# 40 sortes de guns possédées). Posé dans all_map000, le héros entre par le passage n° 4, parle à
+# TOHRU. Avec HADRON_POKE (les drapeaux des guns à 3) : Yes, l'écran d'avant-combat, le combat
+# (adversaire à 1 PV), le retour. Sans : le refus (« You don't have forty kinds of robo guns yet »).
+actors
+exit 4 1500
+free 600
+actors
+talk TOHRU
+free 9000
+actors
+keys 120 -

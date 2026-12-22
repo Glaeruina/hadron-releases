@@ -1,0 +1,10 @@
+# AJ3 : le rival WOMANB (carte 64, condition -), écrit par rival_releve.sh.
+actors
+free 300
+exit 3 1500
+keys 150 -
+actors
+talk WOMANB
+free 9000
+actors
+keys 120 -

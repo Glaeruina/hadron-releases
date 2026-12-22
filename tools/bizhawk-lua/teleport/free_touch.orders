@@ -1,0 +1,37 @@
+# 12.5, le combat libre de la borne (L3a) : le choix de l'arène au stylet. La borne de gauche
+# de sta_ac_room au jour 10, Yes, puis : la vignette 1 (le cadre y va), la vignette 2, le bouton
+# Back (la question), Back encore (non), un toucher hors de tout (rien), la vignette 0, la même
+# une seconde fois (elle vaut A : le tirage, l'annonce, l'écran FREE BATTLE) ; B (EXIT) ramène
+# le choix de l'arène ; Back, puis Confirm au stylet (oui) : la carte.
+actors
+free 300
+walk 88 176 600
+fight 2000
+keys 30 -
+keys 4 Touch@128@80
+keys 40 -
+shot thumb1
+keys 4 Touch@200@80
+keys 40 -
+keys 4 Touch@64@180
+keys 120 -
+shot ask
+keys 4 Touch@64@180
+keys 120 -
+keys 4 Touch@240@120
+keys 30 -
+keys 4 Touch@56@80
+keys 40 -
+shot thumb0
+keys 4 Touch@56@80
+keys 300 -
+shot setup
+keys 4 B
+keys 200 -
+shot back_stage
+keys 4 Touch@64@180
+keys 120 -
+keys 4 Touch@192@180
+free 900
+actors
+keys 60 -

@@ -1,0 +1,11 @@
+# AJ3 : le rival IBUKI (carte 63, condition 7), écrit par rival_releve.sh.
+actors
+free 300
+exit 3 1500
+free 600
+actors
+walk 240 260 900
+walk 296 240 900
+free 9000
+actors
+keys 120 -

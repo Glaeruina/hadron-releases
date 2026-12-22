@@ -1,0 +1,9 @@
+# M6-c0, lot a : la revente des dioramas (goods_shop, jour 21) : les comptes d'après un nom de
+# variable, les sous-messages. DIO02_4 possédé deux fois, DIO15_5 une fois (HADRON_POKE=34=F,72=2,50=F,8E=1). Deux
+# ventes de suite : le compte de la seconde doit avoir baissé.
+actors
+talk #9
+free 4000
+talk #9
+free 4000
+actors

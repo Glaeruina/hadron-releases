@@ -1,0 +1,7 @@
+# AJ3 : le rival MICHI (carte 24, condition -), écrit par rival_releve.sh.
+actors
+free 300
+talk MICHI
+free 9000
+actors
+keys 120 -

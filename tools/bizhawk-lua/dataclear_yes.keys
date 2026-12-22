@@ -1,0 +1,30 @@
+# Écran d'effacement des données, partie a : comme dataclear_no.keys jusqu'à l'écran, puis droite
+# (le curseur), A : la seconde question ; droite, A : l'effacement (≈ 520 images) ; A au message.
+900;A
+904;
+1100;Down
+1104;
+1160;Down
+1164;
+1220;Down
+1224;
+1300;Right
+1304;
+1360;A
+1364;
+1500;Down
+1504;
+1560;Down
+1564;
+1640;A
+1644;
+2000;Right
+2004;
+2060;A
+2064;
+2300;Right
+2304;
+2360;A
+2364;
+3000;A
+3004;

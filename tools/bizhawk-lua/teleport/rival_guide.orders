@@ -1,0 +1,10 @@
+# AJ3 : le rival M_STA (carte 32, condition -), écrit par rival_releve.sh.
+actors
+free 300
+walk 120 144 900
+keys 20 Left
+keys 4 -
+keys 2 A
+free 9000
+actors
+keys 120 -

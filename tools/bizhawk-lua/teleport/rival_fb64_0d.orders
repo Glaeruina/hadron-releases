@@ -1,0 +1,10 @@
+# AJ3 : le rival GIRLB (carte 64, condition -), écrit par rival_releve.sh.
+actors
+free 300
+exit 3 1500
+keys 150 -
+actors
+talk GIRLB
+free 9000
+actors
+keys 120 -

@@ -1,0 +1,11 @@
+# AJ3 : le rival CLEAVER (carte 65, condition 19), écrit par rival_releve.sh.
+actors
+free 300
+walk 256 100 900
+exit 1 1500
+free 600
+actors
+walk 104 192 900
+free 9000
+actors
+keys 120 -

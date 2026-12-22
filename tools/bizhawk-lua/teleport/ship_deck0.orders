@@ -1,0 +1,13 @@
+# 12.4 par commande : le pont du bateau au jour 0 : BgScrollStop, BgScrollPreset (groupe 1,
+# préréglage 11, 30 tours par étape) et BgScrollRun (boucle) au chargement de la carte : le pont
+# et les personnages tanguent, la mer et le texte non. Posé dans le couloir (ship_passage), le
+# héros entre à pied par le passage n° 0 ; puis la scène d'arrivée, une réplique (le texte sur
+# le tangage), et plus d'un tour de boucle (300 tours) sans rien toucher.
+actors
+exit 0 900
+free 3000
+actors
+talk FUKA
+free 3000
+keys 700 -
+actors

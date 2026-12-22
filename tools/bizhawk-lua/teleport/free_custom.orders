@@ -1,0 +1,151 @@
+# 12.5, le combat libre de la borne (L1) : la borne de gauche de sta_ac_room au jour 10, Yes,
+# Random Select (A), puis l'écran FREE BATTLE réglé : POW, RNG, OPR (A sur chaque rangée), CPU
+# OFF et de nouveau actif (X), MY ROBO et retour (R : le curseur reste sur les jambes, d'où trois
+# « haut »), la liste des pistolets du CPU (A sur la rangée 1 : bas sur une ligne « ??? » non
+# possédée, A refusé, puis l'onglet suivant et retour, qui déplacent le curseur de ligne, B
+# annule), la liste des corps (A sur le corps porté : installé), les listes des bombes, des pods
+# et des jambes (A ouvre, B annule), le tirage au hasard (L + A), Start :
+# le combat ; le menu de pause : Back to Customization (bas, A) ; B (EXIT : le choix de
+# l'arène), la troisième arène, A, Start : un second combat ; le menu de pause : Back to Stage
+# Selection (bas, bas, A) ; B puis A (oui) : la carte.
+actors
+free 300
+walk 88 176 600
+fight 2000
+keys 30 -
+keys 4 A
+keys 240 -
+shot cpu0
+keys 4 Down
+keys 20 -
+keys 4 Down
+keys 20 -
+keys 4 Down
+keys 20 -
+keys 4 Down
+keys 20 -
+keys 4 Down
+keys 20 -
+keys 4 A
+keys 30 -
+keys 4 Down
+keys 20 -
+keys 4 A
+keys 30 -
+keys 4 Down
+keys 20 -
+keys 4 A
+keys 30 -
+keys 4 A
+keys 30 -
+shot tuned
+keys 4 X
+keys 80 -
+shot cpu_off
+keys 4 X
+keys 80 -
+keys 4 R
+keys 120 -
+shot my_side
+keys 4 R
+keys 120 -
+keys 4 Up
+keys 20 -
+keys 4 Up
+keys 20 -
+keys 4 Up
+keys 20 -
+shot row1
+keys 4 A
+keys 150 -
+shot gun_list
+keys 4 Down
+keys 40 -
+shot gun_down
+keys 4 A
+keys 60 -
+shot gun_refused
+keys 4 Right
+keys 40 -
+shot gun_tab
+keys 4 Left
+keys 40 -
+keys 4 B
+keys 150 -
+shot gun_back
+keys 4 Up
+keys 20 -
+keys 4 A
+keys 150 -
+shot body_list
+keys 4 A
+keys 150 -
+shot body_set
+keys 4 Down
+keys 20 -
+keys 4 Down
+keys 20 -
+keys 4 A
+keys 150 -
+shot bomb_list
+keys 4 B
+keys 150 -
+keys 4 Down
+keys 20 -
+keys 4 A
+keys 150 -
+shot pod_list
+keys 4 B
+keys 150 -
+keys 4 Down
+keys 20 -
+keys 4 A
+keys 150 -
+shot leg_list
+keys 4 B
+keys 150 -
+shot lists_done
+keys 4 L,A
+keys 60 -
+shot random
+keys 4 Start
+fight 1200
+keys 2 Start
+keys 90 -
+keys 2 Down
+keys 30 -
+shot pause_custom
+keys 2 A
+keys 60 -
+keys 2 A
+keys 300 -
+shot back_custom
+keys 4 B
+keys 240 -
+shot back_arena
+keys 4 Right
+keys 40 -
+keys 4 Right
+keys 40 -
+keys 4 A
+keys 240 -
+keys 4 Start
+fight 900
+keys 2 Start
+keys 90 -
+keys 2 Down
+keys 30 -
+keys 2 Down
+keys 30 -
+shot pause_stage
+keys 2 A
+keys 60 -
+keys 2 A
+keys 300 -
+shot back_stage
+keys 4 B
+keys 120 -
+keys 4 A
+free 900
+actors
+keys 60 -

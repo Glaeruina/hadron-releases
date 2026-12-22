@@ -1,0 +1,1555 @@
+# module;adresse;paramètre;type;source
+main;02023a28;1;Camera*;docs/re/systems/camera.md
+main;02023e80;1;Camera*;EXP-017
+ov002;020e5104;1;RoboBody*;EXP-020
+ov002;020e520c;1;RoboBody*;EXP-006
+ov002;020e8fb4;1;Camera*;EXP-017
+ov002;020e8fb4;4;Robo*;docs/re/systems/camera.md
+ov002;020e8fb4;5;Robo*;docs/re/systems/camera.md
+ov002;020eb25c;1;Bomb*;EXP-028
+ov002;020f13a4;1;Mailbox*;EXP-020
+ov002;020f14bc;1;Legs*;EXP-048
+ov002;020f14dc;1;Legs*;EXP-048
+ov002;020f1554;1;Legs*;EXP-050
+ov002;020f15b8;1;Legs*;EXP-050
+ov002;020f15c4;1;Legs*;EXP-050
+ov002;020f20a0;1;Pod*;EXP-030
+ov002;020f4238;1;Robo*;EXP-024
+ov002;020f4668;1;Robo*;EXP-051
+ov002;020f4bac;1;Robo*;docs/re/systems/lighting.md
+ov002;020f4c2c;1;Robo*;EXP-049
+ov002;020f4f8c;1;Robo*;EXP-017
+ov002;020f4f8c;2;Camera*;EXP-017
+ov002;020f5050;1;Robo*;EXP-019
+ov002;020f9fe4;3;RoboTuning*;EXP-017
+ov002;020fa1b4;1;Robo*;EXP-019
+ov002;020fa1f8;1;Robo*;EXP-019
+ov002;020faa84;1;Robo*;EXP-025
+ov002;020fc664;1;Gun*;EXP-019
+ov002;02101770;1;Soul*;EXP-032
+main;02025d2c;1;Arena*;EXP-036
+main;02025df4;1;Arena*;docs/re/systems/draw-list.md
+main;02026570;1;Arena*;EXP-047
+main;0202694c;1;Decor*;EXP-047
+main;0202ef00;1;CollisionWorld*;EXP-018
+main;0202f650;1;CollisionWorld*;EXP-018
+ov002;020e2740;1;Fight*;docs/re/memory-map.md
+ov002;020e5cac;1;Fight*;docs/re/memory-map.md
+ov002;020e8e64;1;Fight*;docs/re/systems/camera.md
+ov002;020e8fb4;3;Arena*;docs/re/systems/camera.md
+ov002;020e9638;2;Fight*;EXP-023
+ov002;020eb25c;3;Bout*;EXP-028
+ov002;020ec210;1;Bout*;EXP-023
+ov002;020f20a0;2;Arena*;EXP-030
+ov002;020f3c84;1;Robo*;EXP-034
+ov002;020f3c84;2;Bout*;EXP-034
+ov002;020f5050;3;Arena*;EXP-023
+ov002;020f5050;6;Bout*;EXP-023
+ov002;020fc664;4;Arena*;EXP-019
+main;020014b4;1;Fight*;EXP-033
+ov002;020e5974;1;Hud*;EXP-044
+ov002;020e5b28;1;Hud*;docs/re/systems/hud.md
+ov002;020e7380;1;Fight*;EXP-033
+ov002;020e73d8;1;Fight*;docs/re/systems/camera.md
+ov002;020e747c;1;Fight*;EXP-033
+ov002;020e7c3c;1;Fight*;EXP-033
+ov002;020e7e04;1;Fight*;EXP-033
+ov002;020fe2f8;1;Hud*;docs/re/systems/hud.md
+ov002;020fed5c;1;Hud*;EXP-042
+ov002;020fedcc;1;Hud*;EXP-042
+ov002;020ff1b4;1;Hud*;docs/re/systems/hud.md
+ov002;020ff364;1;Hud*;EXP-043
+ov002;020ff938;1;Hud*;docs/re/systems/hud.md
+ov002;020ffa44;1;Hud*;EXP-042
+ov002;020ffe0c;1;Hud*;docs/re/systems/hud.md
+ov002;021003f0;1;Hud*;EXP-042
+ov002;02100744;1;Hud*;docs/re/systems/hud.md
+ov002;02101214;1;Hud*;EXP-042
+ov002;02101214;4;Match*;docs/re/systems/hud.md
+main;0200d684;1;EndScene*;EXP-041
+ov002;020eaecc;1;Bomb*;EXP-028
+ov002;020eaecc;2;Bout*;EXP-028
+ov002;020ed25c;2;Launcher*;EXP-053
+ov002;020ed658;1;Launcher*;EXP-053
+ov002;020ed6c8;1;Launcher*;EXP-034 EXP-053
+ov002;020ee4c4;1;Launcher*;EXP-053
+ov002;020ef050;1;Die*;EXP-053
+ov002;020f0224;1;Die*;EXP-053
+ov002;020f03dc;1;Die*;EXP-034
+ov002;020f06c8;1;Effects*;docs/re/systems/effects.md
+ov002;020f07dc;1;Effects*;docs/re/systems/draw-list.md
+ov002;020f0b10;1;Effects*;docs/re/systems/effects.md
+ov002;020f0cd0;1;Effects*;docs/re/systems/effects.md
+ov002;020f1e5c;1;Pod*;EXP-030
+ov002;020f1e5c;2;Bout*;EXP-030
+# nommage par vagues (EXP-056)
+main;020242b8;1;Lens*;EXP-056
+main;02025774;1;Match*;EXP-056
+main;020257b0;1;Match*;EXP-056
+main;020257c8;1;Match*;EXP-056
+main;020257f0;1;Match*;EXP-056
+main;02025818;1;Match*;EXP-056
+main;02025840;1;Match*;EXP-056
+main;02025868;1;Match*;EXP-056
+main;02026538;1;Arena*;EXP-056
+main;02026784;1;Arena*;EXP-056
+main;02026fe8;1;Arena*;EXP-056
+main;02026fa4;1;Decor*;EXP-056
+ov002;020ecda4;1;Launcher*;EXP-056
+ov002;020eceb0;1;Launcher*;EXP-056
+ov002;020ed230;1;Launcher*;EXP-056
+ov002;020ecf8c;1;Launcher*;EXP-056
+ov002;020ed194;1;Barrel*;EXP-056
+ov002;020ef498;1;Die*;EXP-056
+ov002;020ef4a8;1;Die*;EXP-056
+ov002;020e4fa0;1;RoboBody*;EXP-056
+ov002;020e5060;1;RoboBody*;EXP-056
+ov002;020e513c;1;RoboBody*;EXP-056
+ov002;020ea888;1;Bomb*;EXP-056
+ov002;020f1538;1;Legs*;EXP-056
+ov002;020f16ec;1;Legs*;EXP-056
+ov002;020f1850;1;Legs*;EXP-056
+ov002;020f1898;1;Pod*;EXP-056
+ov002;020f1924;1;Pod*;EXP-056
+ov002;020f1940;1;Pod*;EXP-056
+ov002;020f4f74;1;Robo*;EXP-056
+ov002;020fb40c;1;Robo*;EXP-056
+ov002;020fb560;1;Combo*;EXP-056
+ov002;020fb604;1;Gun*;EXP-056
+ov002;020fb620;1;Gun*;EXP-056
+ov002;020fe59c;1;Hud*;EXP-056
+ov002;020fe61c;1;Hud*;EXP-056
+ov002;0210173c;1;Soul*;EXP-056
+ov002;02101744;1;Soul*;EXP-056
+ov002;02101a8c;1;Soul*;EXP-056
+ov002;02104afc;1;Robo*;EXP-056
+ov002;02104bd8;1;Robo*;EXP-056
+ov002;020ec5cc;2;Launcher*;EXP-056
+ov002;02106cb4;6;Pod*;EXP-056
+ov002;02106fa4;1;Robo*;EXP-056
+ov002;02107054;1;Robo*;EXP-056
+ov002;02107088;1;Robo*;EXP-056
+ov002;0210717c;1;Robo*;EXP-056
+ov002;02107558;2;Arena*;EXP-056
+ov002;02107558;3;Robo*;EXP-056
+ov002;0210761c;1;Arena*;EXP-056
+ov002;02107698;1;Robo*;EXP-056
+ov002;0210775c;1;Robo*;EXP-056
+ov002;02107980;2;Robo*;EXP-056
+ov002;02107980;3;Arena*;EXP-056
+ov002;021079ec;2;Robo*;EXP-056
+ov002;02107a48;1;Arena*;EXP-056
+ov002;02107f2c;1;Arena*;EXP-056
+ov002;02108440;1;Arena*;EXP-056
+ov002;02108440;2;Robo*;EXP-056
+main;0202453c;1;Camera*;EXP-056
+ov002;020e51dc;1;RoboBody*;EXP-056
+ov002;020ea7c8;1;Blast*;EXP-056
+ov002;020ebea8;1;Bomb*;EXP-056
+ov002;020ec564;1;Bout*;EXP-056
+ov002;020f1460;1;Mailbox*;EXP-056
+ov002;020f2b58;1;Pod*;EXP-056
+ov002;020fbf7c;1;Bullet*;EXP-056
+ov002;020fdb74;1;Gun*;EXP-056
+ov002;020fe258;1;Hud*;EXP-056
+ov002;021040dc;1;Robo*;EXP-056
+ov002;021040dc;2;Robo*;EXP-056
+ov002;02108c64;3;Launcher*;EXP-056
+ov002;02108c64;4;Arena*;EXP-056
+ov002;02107f90;2;Arena*;EXP-056
+ov002;02107f90;3;Robo*;EXP-056
+ov002;020e52cc;1;RoboBody*;EXP-056
+ov002;020eed48;1;Fight*;EXP-056
+ov002;020eed94;1;Fight*;EXP-056
+ov002;021009dc;1;Hud*;EXP-056
+ov002;020fb224;1;Robo*;EXP-056
+ov002;02103250;2;Robo*;EXP-056
+ov002;02104fa4;1;Robo*;EXP-056
+ov002;021053e0;2;Robo*;EXP-056
+ov002;021091bc;3;Robo*;EXP-056
+main;020275f0;1;Match*;EXP-056
+ov002;020e525c;1;RoboBody*;EXP-056
+ov002;021009a8;1;Hud*;EXP-056
+main;0200c5cc;1;EndScene*;EXP-056
+ov002;020e78bc;1;Match*;EXP-056
+ov002;020e78bc;2;Robo*;EXP-056
+ov002;020ebe50;1;Bomb*;EXP-056
+ov002;020ec298;1;Bout*;EXP-056
+ov002;020f16a4;1;Legs*;EXP-056
+ov002;020f2b08;1;Pod*;EXP-056
+ov002;020fac74;1;Robo*;EXP-056
+ov002;020fadb4;1;Robo*;EXP-056
+ov002;020faf40;1;Robo*;EXP-056
+ov002;020fdbc8;1;Gun*;EXP-056
+main;020268ac;1;Arena*;EXP-056
+main;02026d54;1;Decor*;EXP-056
+ov002;02100a54;1;Hud*;EXP-056
+ov002;02100c0c;1;Hud*;EXP-056
+ov002;020fef4c;1;Hud*;EXP-056
+ov002;020fe9fc;1;Hud*;EXP-056
+ov002;020fe9e0;1;Hud*;EXP-056
+ov002;020fe1ac;1;Hud*;EXP-056
+ov002;020eecf8;1;Fight*;EXP-056
+ov002;020e5c7c;1;Fight*;EXP-056
+# notes des agents mises en structures (EXP-056)
+main;020253c8;8;CombatRewards*;EXP-056
+main;02025738;1;CombatRewards*;EXP-056
+main;020274cc;1;MatchSetup*;EXP-056
+main;020274dc;1;MatchSetup*;EXP-056
+main;020274e8;1;MatchSetup*;EXP-056
+main;020274f8;1;MatchSetup*;EXP-056
+main;02027504;1;MatchSetup*;EXP-056
+main;02027510;1;MatchSetup*;EXP-056
+main;0202754c;1;MatchSetup*;EXP-056
+main;0202755c;1;MatchSetup*;EXP-056
+main;02027568;1;MatchSetup*;EXP-056
+main;02027578;1;MatchSetup*;EXP-056
+main;020275b8;1;MatchSetup*;EXP-056
+main;020275f0;2;MatchSetup*;EXP-056
+main;02027e94;1;MatchSetup*;EXP-056
+main;02027ec0;1;CombatPad*;EXP-056
+main;02027ed8;1;CombatPad*;EXP-056
+main;02027f00;2;CombatPad*;EXP-056
+main;02027f00;3;CombatPad*;EXP-056
+main;02027f30;1;CombatPad*;EXP-056
+main;02027f30;2;CombatPad*;EXP-056
+main;0202ee00;1;CollisionWorld*;EXP-056
+main;0202ee80;1;CollisionWorld*;EXP-056
+main;0202fa24;1;CollisionEntry*;EXP-056
+main;0202fac0;1;CollisionEntry*;EXP-056
+main;0202fb24;2;CollisionEntry*;EXP-056
+main;02030320;1;CollisionWorld*;EXP-056
+ov002;02101b04;2;AiBrain*;EXP-056
+ov002;0210211c;3;AiBrain*;EXP-056
+ov002;02102728;1;Fight*;EXP-056
+ov002;02102728;3;AiBrain*;EXP-056
+ov002;02102a0c;2;AiBrain*;EXP-056
+ov002;02103250;3;AiBrain*;EXP-056
+ov002;02104484;2;AiBrain*;EXP-056
+ov002;02104970;1;AiBrain*;EXP-056
+ov002;02104b2c;2;AiBrain*;EXP-056
+ov002;02104bec;1;AiBrains*;EXP-056
+ov002;02104c30;1;Fight*;EXP-056
+ov002;02104fa4;2;AiBrain*;EXP-056
+ov002;02105148;2;AiBrain*;EXP-056
+ov002;021053e0;3;AiBrain*;EXP-056
+ov002;0210560c;2;AiBrain*;EXP-056
+ov002;021057f8;3;AiBrain*;EXP-056
+ov002;02105b90;1;AiBrain*;EXP-056
+ov002;02105e74;1;AiBrain*;EXP-056
+ov002;021065c4;4;AiBrain*;EXP-056
+ov002;02106b98;2;AiBrain*;EXP-056
+ov002;0210717c;2;AiBrain*;EXP-056
+ov002;021072d8;4;AiBrain*;EXP-056
+ov002;02107980;1;AiBrain*;EXP-056
+ov002;021079ec;1;AiBrain*;EXP-056
+ov002;02108094;3;AiBrain*;EXP-056
+ov002;02108434;1;AiBrain*;EXP-056
+ov002;02108440;3;AiBrain*;EXP-056
+ov002;021086e0;2;AiBrain*;EXP-056
+ov002;02108c64;1;AiBrain*;EXP-056
+ov002;02109190;1;AiBrains*;EXP-056
+ov002;021091a4;1;AiBrains*;EXP-056
+ov002;021091bc;1;Fight*;EXP-056
+ov002;021091bc;4;AiBrain*;EXP-056
+ov002;02109618;1;AiBrains*;EXP-056
+main;02006758;1;SpriteObj*;EXP-056
+main;02006848;1;SpriteObj*;EXP-056
+main;02037d98;1;BgScrollPath*;EXP-056
+main;02037e2c;1;BgScrollPath*;EXP-056
+main;02037e6c;1;BgScrollPath*;EXP-056
+main;02037f58;1;BgScrollPath*;EXP-056
+main;02037f98;1;BgScrollPath*;EXP-056
+main;02037fe0;1;BgScrollPath*;EXP-056
+main;02038040;1;BgScrollPath*;EXP-056
+main;020382bc;1;WinRectAnim*;EXP-056
+main;0203845c;1;WinRectAnim*;EXP-056
+main;0203849c;1;WinRectAnim*;EXP-056
+main;0203882c;1;MosaicAnim*;EXP-056
+main;02038838;1;MosaicAnim*;EXP-056
+main;0203898c;1;MosaicAnim*;EXP-056
+main;02038a04;1;MosaicAnim*;EXP-056
+main;02039934;3;CellAnimSet*;EXP-056
+main;02039cfc;3;CellAnimSet*;EXP-056
+main;02039eb4;1;CellAnimSet*;EXP-056
+main;02039f38;1;CellAnimSet*;EXP-056
+main;0203a1d8;1;PalFadeLevel*;EXP-056
+main;0203a298;1;PalFadeLevel*;EXP-056
+main;0203a378;1;PalFadeJob*;EXP-056
+main;0203a420;1;PalFadeLevel*;EXP-056
+main;0203a420;2;PalFadeJob*;EXP-056
+main;0203a42c;1;PalFadeJob*;EXP-056
+main;0203a960;1;ScreenFade*;EXP-056
+main;0203aae8;1;ScreenFade*;EXP-056
+main;0203ac28;1;ScreenFade*;EXP-056
+main;0203ac44;1;ScreenFade*;EXP-056
+main;0203e28c;1;TouchSample*;EXP-056
+main;0203e2a0;1;TouchSample*;EXP-056
+main;0203e2a0;2;TouchState*;EXP-056
+main;0203e3f0;1;TouchState*;EXP-056
+main;0203e420;1;TouchState*;EXP-056
+main;0203e450;1;TouchState*;EXP-056
+main;0203e470;1;TouchState*;EXP-056
+main;0203e490;1;TouchState*;EXP-056
+main;0203e4d4;1;TouchState*;EXP-056
+main;0203e518;1;TouchState*;EXP-056
+main;0203e55c;1;TouchState*;EXP-056
+main;0203e824;1;VramCopyLarge*;EXP-056
+main;0204beb8;1;SpriteObj*;EXP-056
+main;0204bef8;1;SpriteObj*;EXP-056
+main;0204bf68;2;SpriteObj*;EXP-056
+main;0204c0e8;2;SpriteObj*;EXP-056
+main;0204c278;5;SpriteObj*;EXP-056
+main;0204c760;1;SpriteObj*;EXP-056
+main;0204c784;2;SpriteObj*;EXP-056
+main;0204c7a8;2;SpriteObj*;EXP-056
+main;0204c7c4;2;SpriteObj*;EXP-056
+main;0204c858;3;SpriteObj*;EXP-056
+main;0204c884;3;SpriteObj*;EXP-056
+main;0204c8c0;1;SpriteObj*;EXP-056
+main;0204c8c0;2;SpriteObj*;EXP-056
+main;0204c8dc;2;SpriteObj*;EXP-056
+main;0204c994;1;SpriteTween*;EXP-056
+main;0204ca84;1;SpriteTween*;EXP-056
+main;0204caf4;1;SpriteTween*;EXP-056
+main;0204cb64;1;SpriteTween*;EXP-056
+main;0204cb74;4;SpriteTween*;EXP-056
+main;0204cbb4;4;SpriteTween*;EXP-056
+main;0204d1b4;1;BrightLerp*;EXP-056
+main;0204d2c4;1;DelayedCall*;EXP-056
+main;0204d324;4;DelayedCall*;EXP-056
+main;0204d340;1;DelayedCall*;EXP-056
+main;0204dff4;2;TouchHoldRepeat*;EXP-056
+main;0204e018;1;TouchHoldRepeat*;EXP-056
+main;0204e034;2;TouchHoldRepeat*;EXP-056
+main;0204e058;2;TouchHoldRepeat*;EXP-056
+main;0204e074;1;TouchHoldRepeat*;EXP-056
+main;0204e1c0;1;TouchHoldRepeat*;EXP-056
+main;0204e2bc;1;TouchHoldRepeat*;EXP-056
+main;02052acc;2;SpriteObj*;EXP-056
+main;02099724;1;TextSys*;EXP-056
+main;02099848;1;TextSys*;EXP-056
+main;02099874;1;TextSys*;EXP-056
+main;02099938;1;TextSys*;EXP-056
+main;02099964;1;TextSys*;EXP-056
+main;02099ce0;1;TextSys*;EXP-056
+main;02099da4;1;TextSys*;EXP-056
+main;0209a904;1;TextSys*;EXP-056
+main;0209ab60;1;TextSprite*;EXP-056
+main;0209ad78;1;TextSlot*;EXP-056
+main;0209b39c;1;TextLayer*;EXP-056
+main;0209ba58;1;TextSlot*;EXP-056
+main;0209ba74;1;TextSlot*;EXP-056
+main;0209ba88;1;TextSlot*;EXP-056
+main;0209babc;1;TextSlot*;EXP-056
+main;0209bb3c;1;TextSlot*;EXP-056
+main;0209bb7c;1;TextSlot*;EXP-056
+main;02001a88;1;GarageInfo*;EXP-056
+main;02001cc4;1;GarageInfo*;EXP-056
+main;02004fe4;2;GarageInfo*;EXP-056
+main;02005fec;1;SpriteObj*;EXP-056
+main;020060ec;1;SpriteObj*;EXP-056
+main;0200613c;1;GarageInfo*;EXP-056
+main;0200617c;1;GarageInfo*;EXP-056
+main;020062c8;1;GarageInfo*;EXP-056
+main;02006414;1;GarageInfo*;EXP-056
+main;02006560;1;GarageInfo*;EXP-056
+main;02006a04;1;SpriteObj*;EXP-056
+main;02006ee0;1;GarageInfo*;EXP-056
+main;02006f24;1;GarageInfo*;EXP-056
+main;0200e328;1;HiRobo*;EXP-056
+main;0202a560;2;GarageInfo*;EXP-056
+main;0204de7c;1;GarageScene*;EXP-056
+main;020520bc;1;ItemView*;EXP-056
+main;0205222c;1;HiRobo*;EXP-056
+main;02052294;1;HiRobo*;EXP-056
+main;020522d8;1;HiRobo*;EXP-056
+ov000;020e3e00;1;GarageMenuColumn*;EXP-056
+ov000;020e3e60;1;GarageMenuColumn*;EXP-056
+ov000;020e3e60;2;GarageScene*;EXP-056
+ov000;020e3ed4;1;GarageMenuColumn*;EXP-056
+ov000;020e3f04;1;GarageMenuColumn*;EXP-056
+ov000;020e3fcc;1;GarageMenuColumn*;EXP-056
+ov000;020e405c;1;GarageScene*;EXP-056
+ov000;020e41bc;1;GarageScene*;EXP-056
+ov000;020e43ac;1;JobQueue*;EXP-056
+ov000;020e43b4;2;JobQueue*;EXP-056
+ov000;020e43f8;1;JobQueue*;EXP-056
+ov000;020e4488;3;JobQueue*;EXP-056
+ov000;020e4508;2;JobQueue*;EXP-056
+ov000;020e4580;1;JobQueue*;EXP-056
+ov000;020e5cc4;1;GarageScene*;EXP-056
+ov000;020e5cec;2;GarageScene*;EXP-056
+ov000;020e6024;1;GarageRequest*;EXP-056
+ov000;020e7e8c;1;GarageScene*;EXP-056
+ov000;020e9588;1;GarageRequest*;EXP-056
+ov000;020ef8a0;1;GarageScene*;EXP-056
+ov000;020ef8f4;2;GarageScene*;EXP-056
+ov000;020efa6c;1;GarageScene*;EXP-056
+ov000;020efab0;3;GarageScene*;EXP-056
+ov000;020efb90;1;GarageScene*;EXP-056
+ov000;020efbd8;1;GarageScene*;EXP-056
+ov000;020eff04;1;GarageScene*;EXP-056
+ov000;020f01f0;1;GarageScene*;EXP-056
+ov000;020f03ec;1;GarageScene*;EXP-056
+ov000;020f59c8;2;HiRobo*;EXP-056
+ov000;020f59dc;2;HiRobo*;EXP-056
+ov000;020f59f0;2;HiRobo*;EXP-056
+ov000;020f5a04;2;HiRobo*;EXP-056
+ov000;020f5a18;2;HiRobo*;EXP-056
+ov000;020f5a2c;2;HiRobo*;EXP-056
+ov000;020f5a40;2;HiRobo*;EXP-056
+ov000;020f5a58;2;HiRobo*;EXP-056
+ov000;020f5a70;2;HiRobo*;EXP-056
+ov000;020f5a88;2;HiRobo*;EXP-056
+ov000;020f5aa0;2;HiRobo*;EXP-056
+ov000;020f5ab8;2;HiRobo*;EXP-056
+ov000;020f5ad0;1;HiRobo*;EXP-056
+ov000;020f5ae0;1;HiRobo*;EXP-056
+ov000;020f5af0;1;HiRobo*;EXP-056
+ov000;020f5b00;1;HiRobo*;EXP-056
+ov000;020f5b10;1;HiRobo*;EXP-056
+ov000;020f5b20;1;HiRobo*;EXP-056
+ov000;020f5b68;2;HiRobo*;EXP-056
+ov000;020f5da8;3;HiRobo*;EXP-056
+ov000;020f5ec8;2;HiRobo*;EXP-056
+ov000;020f5ed4;1;HiRobo*;EXP-056
+ov000;020f5fac;1;HiRobo*;EXP-056
+ov000;020f6044;1;HiRobo*;EXP-056
+ov000;020f60c0;1;HiRobo*;EXP-056
+ov000;020f6144;1;HiRobo*;EXP-056
+ov000;020f61c8;1;HiRobo*;EXP-056
+ov000;020f6304;1;HiRobo*;EXP-056
+ov000;020f6444;1;HiRobo*;EXP-056
+ov000;020f64d0;3;HiRobo*;EXP-056
+ov000;020f6a98;1;HiRobo*;EXP-056
+ov000;020f6b4c;3;HiRobo*;EXP-056
+ov000;020f71a8;1;HiRobo*;EXP-056
+ov000;020f72dc;2;HiRobo*;EXP-056
+ov000;020f73b4;2;HiRobo*;EXP-056
+ov000;020f769c;1;HiRobo*;EXP-056
+ov000;020f7e00;2;HiRobo*;EXP-056
+ov000;020f7fc0;2;HiRobo*;EXP-056
+ov000;020f8150;2;HiRobo*;EXP-056
+ov000;020f8214;2;HiRobo*;EXP-056
+ov000;020f8294;3;HiRobo*;EXP-056
+ov000;020f99fc;1;HiRobo*;EXP-056
+ov000;020f9c10;1;HiRobo*;EXP-056
+ov000;020fb474;1;PartHitModels*;EXP-056
+ov000;020fb49c;1;PartHitModels*;EXP-056
+ov000;020fb4c4;1;PartHitModels*;EXP-056
+ov000;020fb4ec;1;PartHitModels*;EXP-056
+ov000;020fb514;1;PartHitModels*;EXP-056
+ov000;020fb56c;1;PartHitModels*;EXP-056
+ov000;020fb9e8;2;PartHitModels*;EXP-056
+ov000;020fb9e8;3;HiRobo*;EXP-056
+ov000;020fba98;2;PartHitModels*;EXP-056
+ov000;020fba98;3;HiRobo*;EXP-056
+ov000;020fbb48;2;PartHitModels*;EXP-056
+ov000;020fbb48;3;HiRobo*;EXP-056
+ov000;020fbbf8;2;PartHitModels*;EXP-056
+ov000;020fbbf8;3;HiRobo*;EXP-056
+ov000;020fbca8;2;PartHitModels*;EXP-056
+ov000;020fbca8;3;HiRobo*;EXP-056
+ov000;020fc260;1;HiRobo*;EXP-056
+ov000;020fc500;1;HiRobo*;EXP-056
+ov000;020fc608;1;HiRobo*;EXP-056
+ov000;020fc750;1;HiRobo*;EXP-056
+ov000;020fc8a0;1;HiRobo*;EXP-056
+ov000;020fcc84;1;HiRobo*;EXP-056
+ov000;020fcf30;1;HiRobo*;EXP-056
+ov000;020fd034;1;HiRobo*;EXP-056
+ov000;020fd2a0;1;HiRoboJoint*;EXP-056
+ov000;020fd36c;1;HiRobo*;EXP-056
+ov000;020fde1c;2;NnsRenderObj*;EXP-056
+ov000;020fde1c;3;HiRoboTexSlot*;EXP-056
+ov000;020fe038;1;HiRobo*;EXP-056
+ov000;020fe038;2;HiRoboSegments*;EXP-056
+ov000;020fe11c;1;HiRobo*;EXP-056
+ov000;020fe11c;2;HiRoboSegments*;EXP-056
+ov000;020ff044;1;BallJointModels*;EXP-056
+ov000;020ff098;1;BallJointModels*;EXP-056
+ov000;020ff274;1;Vec3*;EXP-056
+ov000;020ff2c8;2;ViewCam*;EXP-056
+ov000;020ff9c4;1;ViewCamTween*;EXP-056
+ov000;020ff9d4;1;ViewCamTween*;EXP-056
+ov000;020ff9e4;10;ViewCamTween*;EXP-056
+ov000;020ffabc;11;ViewCam*;EXP-056
+ov000;020ffd0c;1;ViewCamController*;EXP-056
+ov000;020ffe48;1;ViewCamController*;EXP-056
+ov000;021001a8;1;ViewCam*;EXP-056
+ov000;021002b0;1;ViewCam*;EXP-056
+ov000;02100414;2;ViewCam*;EXP-056
+ov000;021009c4;2;ViewCamController*;EXP-056
+ov000;02100abc;1;ViewCamController*;EXP-056
+ov000;02100aec;1;ViewCamController*;EXP-056
+ov000;02100b1c;1;ViewCam*;EXP-056
+ov000;02100bd8;1;ViewCamController*;EXP-056
+ov000;02100bf4;1;ViewCamController*;EXP-056
+ov000;02102e9c;1;HiRoboSegments*;EXP-056
+ov000;021037c0;1;HiRoboSegments*;EXP-056
+ov000;02104048;2;HiRoboSegments*;EXP-056
+ov000;02104118;1;HiRobo*;EXP-056
+ov000;02104118;2;HiRoboSegments*;EXP-056
+ov000;02104250;1;HiRoboSegments*;EXP-056
+ov000;02104adc;1;HiRobo*;EXP-056
+ov000;02104adc;2;HiRoboSegments*;EXP-056
+ov000;02104f0c;1;HiRobo*;EXP-056
+ov000;02104f0c;2;HiRoboSegments*;EXP-056
+ov000;021055cc;2;HiRoboSegments*;EXP-056
+ov000;02105638;2;HiRoboSegments*;EXP-056
+ov000;02105674;2;HiRoboSegments*;EXP-056
+ov000;021056b0;2;HiRoboSegments*;EXP-056
+ov000;021056ec;2;HiRoboSegments*;EXP-056
+ov000;02105ba4;2;HiRoboSegments*;EXP-056
+ov000;02105c44;1;HiRoboSegments*;EXP-056
+ov000;02105d24;1;HiRobo*;EXP-056
+ov000;02105d24;2;HiRoboSegments*;EXP-056
+ov000;02105d40;2;ItemView*;EXP-056
+ov000;02105d94;1;ItemView*;EXP-056
+ov000;02105db0;1;ItemView*;EXP-056
+ov000;02105ed8;1;ItemView*;EXP-056
+ov000;02106450;1;ItemView*;EXP-056
+ov000;0210677c;1;ItemView*;EXP-056
+ov000;0210683c;2;ItemView*;EXP-056
+ov000;02106b24;1;ItemView*;EXP-056
+ov000;02107ce4;1;GarageScene*;EXP-056
+ov000;0210a240;1;GarageScene*;EXP-056
+ov000;0210a26c;1;GarageRequest*;EXP-056
+ov000;0210a26c;2;GarageScene*;EXP-056
+ov000;0210a80c;1;GarageRequest*;EXP-056
+ov000;0210a80c;2;GarageScene*;EXP-056
+ov000;0210a88c;1;GarageScene*;EXP-056
+ov000;0210a8c4;1;GarageScene*;EXP-056
+ov000;0210a8f0;1;GarageScene*;EXP-056
+ov000;0210aa8c;1;GarageScene*;EXP-056
+ov000;0210aabc;1;GarageScene*;EXP-056
+ov000;0210aebc;1;GarageScene*;EXP-056
+ov000;0210b1f8;1;GarageScene*;EXP-056
+ov000;0210b2cc;1;GarageRequest*;EXP-056
+ov000;0210b2cc;2;GarageScene*;EXP-056
+ov000;0210b4dc;1;GarageRequest*;EXP-056
+ov000;0210b4dc;2;GarageScene*;EXP-056
+ov000;0210c5d0;1;GarageScene*;EXP-056
+ov000;0210c5fc;3;GarageScene*;EXP-056
+ov000;0210f40c;3;GarageCusObj*;EXP-056
+ov000;0210f7b0;1;SpriteObj*;EXP-056
+ov000;0210f7b0;2;SpriteObj*;EXP-056
+ov000;0210f8ec;1;GarageCusObj*;EXP-056
+ov000;0210f9ac;1;GarageCusObj*;EXP-056
+ov000;0210f9d8;1;GarageCusObj*;EXP-056
+ov000;0210fabc;1;GarageCusObj*;EXP-056
+ov000;02113f9c;1;SpriteObj*;EXP-056
+ov000;02113f9c;2;SpriteObj*;EXP-056
+ov000;02113f9c;3;SpriteObj*;EXP-056
+ov000;02114238;1;GarageTopObj*;EXP-056
+ov000;0211437c;1;GarageTopObj*;EXP-056
+ov000;021143a8;1;GarageTopObj*;EXP-056
+ov000;02114498;1;GarageTopObj*;EXP-056
+ov000;021145c0;3;GarageMenu*;EXP-056
+ov000;021145c0;4;GarageTopObj*;EXP-056
+main;020012e4;2;CombatResult*;EXP-056
+main;0200e348;1;EndPanel*;EXP-056
+main;0200e518;1;EndPanel*;EXP-056
+main;0200e674;1;EndPanel*;EXP-056
+main;0200e6cc;2;EndPanel*;EXP-056
+main;0200e704;1;EndPanel*;EXP-056
+main;0200e850;1;EndPanel*;EXP-056
+main;0200f0c8;1;EndPanel*;EXP-056
+main;0200f520;1;EndPanel*;EXP-056
+main;0200f584;1;EndPanel*;EXP-056
+main;0200f5ac;1;EndPanel*;EXP-056
+main;0200f690;1;EndPanel*;EXP-056
+main;0200f760;1;EndPanel*;EXP-056
+main;0200f848;1;EndPanel*;EXP-056
+main;0200f860;1;EndPanel*;EXP-056
+main;0200f980;1;EndPanel*;EXP-056
+main;0200fc14;1;EndPanel*;EXP-056
+main;0200fc3c;1;EndPanel*;EXP-056
+main;0200fc64;1;EndPanel*;EXP-056
+main;0200fc8c;1;EndPanel*;EXP-056
+main;0200fe4c;1;EndPanel*;EXP-056
+main;0200fea0;1;EndPanel*;EXP-056
+main;0201020c;1;EndPanel*;EXP-056
+main;020102cc;2;EndPanel*;EXP-056
+main;020102f0;1;EndPanel*;EXP-056
+main;020102fc;1;EndPanel*;EXP-056
+main;02010328;1;EndPanel*;EXP-056
+main;02010474;1;EndPanel*;EXP-056
+main;020105d0;1;EndPanel*;EXP-056
+main;020105d8;1;EndPanel*;EXP-056
+main;02010630;1;EndPanel*;EXP-056
+main;02010648;1;EndPanel*;EXP-056
+main;02010670;1;EndPanel*;EXP-056
+main;020106e8;1;EndPanel*;EXP-056
+main;02010728;3;EndPanel*;EXP-056
+main;02014ae8;3;UpperLoopState*;EXP-056
+main;02014f14;1;UpperLoopState*;EXP-056
+main;0201505c;1;UpperLoopState*;EXP-056
+main;02015170;1;UpperLoopState*;EXP-056
+main;02015284;1;CombatResult*;EXP-056
+main;02015284;2;UpperLoopState*;EXP-056
+main;02015410;2;UpperLoopState*;EXP-056
+main;02015460;1;UpperLoopState*;EXP-056
+main;020154b4;1;UpperLoopState*;EXP-056
+main;02015818;1;UpperLoopState*;EXP-056
+main;02015ac8;1;UpperLoopState*;EXP-056
+main;02015b9c;2;UpperLoopState*;EXP-056
+main;020165a8;1;CombatResult*;EXP-056
+main;020165a8;2;UpperLoopState*;EXP-056
+main;02017490;2;CombatResult*;EXP-056
+main;02017490;4;UpperLoopState*;EXP-056
+main;02017684;3;UpperLoopState*;EXP-056
+main;02017818;1;UpperLoopState*;EXP-056
+main;02017d84;2;UpperLoopState*;EXP-056
+main;020186e4;2;UpperLoopState*;EXP-056
+main;020253a0;1;CombatResult*;EXP-056
+main;020293b8;2;PartTabList*;EXP-056
+main;02029474;2;PartTabList*;EXP-056
+main;02029794;2;PartTabList*;EXP-056
+main;02029a84;1;PartTabList*;EXP-056
+main;02040618;1;BackupTask*;EXP-056
+main;020406b0;1;BackupTask*;EXP-056
+main;0204083c;1;BackupTask*;EXP-056
+main;02040b7c;1;BackupTask*;EXP-056
+main;02044010;4;PartInfo*;EXP-056
+main;020440c0;6;PartInfo*;EXP-056
+main;02044ea8;4;PartInfo*;EXP-056
+main;0204a3dc;1;SubHeap*;EXP-056
+main;0204a474;1;SubHeap*;EXP-056
+main;02051bc4;1;SaveGameBlock*;EXP-056
+main;02051c24;4;PartInfo*;EXP-056
+main;02051edc;1;SaveGameBlock*;EXP-056
+main;020641f0;1;SoulPanelGauge*;EXP-056
+main;02064224;1;SoulPanelGauge*;EXP-056
+main;02064248;1;SoulPanelGauge*;EXP-056
+main;020642dc;1;SoulPanelGauge*;EXP-056
+main;02064354;2;SoulPanelGauge*;EXP-056
+main;020643ec;2;SoulPanelGauge*;EXP-056
+main;0206444c;2;SoulPanelGauge*;EXP-056
+main;02064484;3;SoulPanelGauge*;EXP-056
+main;020645d4;1;SoulPanelGauge*;EXP-056
+main;0206475c;1;SoulPanelGauge*;EXP-056
+main;0206489c;8;SoulPanelGauge*;EXP-056
+main;0206f464;1;OsThread*;EXP-056
+main;0206fb00;1;OsThread*;EXP-056
+main;0206fe98;1;OsThread*;EXP-056
+main;0206ffb8;2;OsThread*;EXP-056
+main;02070048;1;OsThread*;EXP-056
+main;02070420;1;OsThread*;EXP-056
+main;02070420;2;OsMutex*;EXP-056
+main;02070444;1;OsThread*;EXP-056
+main;02070444;2;OsMutex*;EXP-056
+main;02070524;1;OsMutex*;EXP-056
+main;02070594;1;OsMutex*;EXP-056
+main;02070620;1;OsMutex*;EXP-056
+main;02073634;1;FsFile*;EXP-056
+main;02073edc;1;FsFile*;EXP-056
+main;020740d8;1;FsArchive*;EXP-056
+main;0207429c;1;FsArchive*;EXP-056
+main;020743c8;1;FsArchive*;EXP-056
+main;02074490;1;FsArchive*;EXP-056
+main;020746b0;1;FsArchive*;EXP-056
+main;020746e8;1;FsFile*;EXP-056
+main;020748a4;1;FsFile*;EXP-056
+main;02074cb8;1;FsFile*;EXP-056
+main;02074d24;1;FsFile*;EXP-056
+main;02074d44;1;FsFile*;EXP-056
+main;02074e14;1;FsFile*;EXP-056
+main;02074f28;1;FsFile*;EXP-056
+main;02074f28;2;FsArchive*;EXP-056
+main;02074fc4;1;FsFile*;EXP-056
+main;020751ac;1;FsFile*;EXP-056
+main;020755c0;1;FsOverlayInfo*;EXP-056
+main;02075a1c;1;FsOverlayInfo*;EXP-056
+main;02075a1c;4;FsArchive*;EXP-056
+main;02075b2c;2;FsOverlayInfo*;EXP-056
+main;02075b54;1;FsOverlayInfo*;EXP-056
+main;02075b98;1;FsOverlayInfo*;EXP-056
+main;0209be24;1;FndList*;EXP-056
+main;0209be54;1;FndHeapHead*;EXP-056
+main;0209be6c;1;FndHeapHead*;EXP-056
+main;0209bf90;1;ExpHeapHead*;EXP-056
+main;0209bfb8;1;ExpHeapHead*;EXP-056
+main;0209bff4;1;ExpHeapHead*;EXP-056
+main;0209c030;1;ExpHeapHead*;EXP-056
+main;0209c170;1;ExpHeapHead*;EXP-056
+main;0209c474;1;ExpHeapHead*;EXP-056
+main;0209c524;2;ExpHeapMBlock*;EXP-056
+main;0209c524;3;ExpHeapMBlock*;EXP-056
+main;0209c554;2;ExpHeapMBlock*;EXP-056
+main;0209c57c;2;ExpHeapMBlock*;EXP-056
+main;0209c5a8;1;FrmHeapHead*;EXP-056
+main;0209c604;1;FrmHeapHead*;EXP-056
+main;0209c654;1;FrmHeapHead*;EXP-056
+main;0209c68c;1;FrmHeapHead*;EXP-056
+main;0209c6cc;1;FrmHeapHead*;EXP-056
+main;0209c71c;1;FrmHeapHead*;EXP-056
+main;0209c74c;1;FrmHeapHead*;EXP-056
+main;0209c834;1;FrmHeapHead*;EXP-056
+main;0209d200;1;AnimCtrl*;EXP-056
+main;0209d230;1;AnimCtrl*;EXP-056
+main;0209d230;2;AnimSequence*;EXP-056
+main;0209d240;1;AnimCtrl*;EXP-056
+main;0209d2b8;1;AnimCtrl*;EXP-056
+main;0209d2f4;1;AnimCtrl*;EXP-056
+main;0209d310;1;AnimCtrl*;EXP-056
+main;0209d31c;1;AnimCtrl*;EXP-056
+main;0209d338;1;AnimCtrl*;EXP-056
+main;0209d4e4;1;AnimCtrl*;EXP-056
+main;0209d4f0;1;AnimCtrl*;EXP-056
+main;0209d514;1;AnimCtrl*;EXP-056
+main;0209e4b4;1;SrtControl*;EXP-056
+main;0209e4dc;1;SrtControl*;EXP-056
+main;0209e4ec;1;SrtControl*;EXP-056
+main;0209e50c;1;SrtControl*;EXP-056
+main;0209e528;1;SrtControl*;EXP-056
+main;0209e918;1;AnimCtrl*;EXP-056
+main;0209e920;1;CellAnimation*;EXP-056
+main;0209e940;1;CellAnimation*;EXP-056
+main;0209e9a4;1;CellAnimation*;EXP-056
+main;0209e9bc;1;CellAnimation*;EXP-056
+main;0209e9bc;2;AnimSequence*;EXP-056
+main;0209ea00;1;CellAnimation*;EXP-056
+main;020a2cbc;1;NnsRenderObj*;EXP-056
+main;020a2cc4;1;NnsRenderObj*;EXP-056
+main;020a2cd8;1;NnsRenderObj*;EXP-056
+main;020a2cec;1;NnsRenderObj*;EXP-056
+main;020a2cec;2;NnsAnmObj*;EXP-056
+main;020a2d4c;2;NnsAnmObj*;EXP-056
+main;020a2e4c;2;NnsAnmObj*;EXP-056
+main;020a2ebc;2;NnsAnmObj*;EXP-056
+main;020a2f78;1;NnsRenderObj*;EXP-056
+main;020a2fd4;1;NnsAnmObj*;EXP-056
+main;020a8ddc;1;NnsAnmObj*;EXP-056
+main;020a8f34;1;NnsAnmObj*;EXP-056
+main;020a92ac;1;NnsAnmObj*;EXP-056
+main;020a9818;1;NnsAnmObj*;EXP-056
+main;020a9908;1;NnsAnmObj*;EXP-056
+main;020aba28;1;VramTransferQueue*;EXP-056
+main;020aba64;1;VramTransferQueue*;EXP-056
+main;020aba74;1;VramTransferQueue*;EXP-056
+main;020aba84;1;VramTransferQueue*;EXP-056
+main;020abadc;1;VramTransferTask*;EXP-056
+main;020abdcc;1;VramTransferQueue*;EXP-056
+main;020abde0;1;VramTransferQueue*;EXP-056
+main;020abdf8;1;VramTransferQueue*;EXP-056
+ov003;02118d18;1;TitleScreen*;EXP-056
+ov003;02118d3c;3;TitleScreen*;EXP-056
+ov003;02118d60;1;TitleScreen*;EXP-056
+ov003;02118d78;1;TitleScreen*;EXP-056
+ov003;02118da0;1;TitleScreen*;EXP-056
+ov003;02118e28;1;TitleScreen*;EXP-056
+ov003;02119428;1;TitleScreen*;EXP-056
+ov003;0211959c;1;TitleScreen*;EXP-056
+ov003;02119708;1;TitleScreen*;EXP-056
+ov003;021197c0;1;TitleScreen*;EXP-056
+ov003;021197f4;1;TitleScreen*;EXP-056
+ov003;02119820;1;TitleScreen*;EXP-056
+ov003;021199f8;1;TitleScreen*;EXP-056
+ov003;02119cb4;1;TitleScreen*;EXP-056
+ov003;0212eb68;1;AdvActor*;EXP-056
+ov003;0212ed34;1;AdvActor*;EXP-056
+ov003;0212ef1c;1;AdvActor*;EXP-056
+ov003;0212f24c;1;AdvActor*;EXP-056
+ov003;0212f8bc;1;AdvActor*;EXP-056
+ov003;0212fb48;1;AdvActor*;EXP-056
+ov003;0212fba4;1;AdvActor*;EXP-056
+ov003;0212ff50;1;AdvActor*;EXP-056
+ov003;021300a4;1;AdvActor*;EXP-056
+ov003;02130530;1;AdvActor*;EXP-056
+ov003;021305b4;1;AdvActor*;EXP-056
+ov003;02130640;1;AdvActor*;EXP-056
+ov003;02130d1c;1;AdvActor*;EXP-056
+ov003;02131108;1;AdvActor*;EXP-056
+ov003;0213137c;1;AdvActor*;EXP-056
+ov003;02131420;1;AdvActor*;EXP-056
+ov003;02131ab0;1;AdvActor*;EXP-056
+ov003;02131bc0;1;AdvActor*;EXP-056
+ov003;02131d30;1;AdvCinesco*;EXP-056
+ov003;02131d50;1;AdvCinesco*;EXP-056
+ov003;02131e30;1;AdvCinesco*;EXP-056
+ov003;02131f68;1;AdvCinesco*;EXP-056
+ov003;021375d0;1;AdvDirector*;EXP-056
+ov003;02137604;1;AdvDirector*;EXP-056
+ov003;02137de4;1;AdvDirector*;EXP-056
+ov003;02138e84;1;AdvDirector*;EXP-056
+ov003;0213a5e8;1;AdvDirector*;EXP-056
+ov003;0213aa74;1;AdvDirector*;EXP-056
+ov003;0213ac40;1;AdvDirector*;EXP-056
+ov003;0213c0e0;1;AdvDirector*;EXP-056
+ov003;02149794;1;AdvActor*;EXP-056
+itcm;01ff8640;1;VxDecoder*;EXP-056
+main;020358d0;1;SoundHandleEx*;EXP-056
+main;02036db4;1;SoundHandleEx*;EXP-056
+main;02036e74;1;SoundHandleEx*;EXP-056
+main;02036f50;1;SoundHandleEx*;EXP-056
+main;02036f94;1;SoundHandleEx*;EXP-056
+main;02036fec;1;SoundHandleEx*;EXP-056
+main;02037078;1;SoundHandleEx*;EXP-056
+main;02045f44;1;MoviePlayer*;EXP-056
+main;02046a70;1;MoviePlayer*;EXP-056
+main;02046ae4;1;MoviePlayer*;EXP-056
+main;020ac0ac;1;SndSeqPlayer*;EXP-056
+main;020ac15c;1;SndSeqPlayer*;EXP-056
+main;020ac25c;1;SndSeqPlayer*;EXP-056
+main;020ac294;1;SndSeqPlayer*;EXP-056
+main;020ac2f0;1;SndPlayerSlot*;EXP-056
+main;020ac2f0;2;SndSeqPlayer*;EXP-056
+main;020ac348;1;SndSeqPlayer*;EXP-056
+main;020ac390;2;SndSeqPlayer*;EXP-056
+main;020ac3e4;1;SndSeqPlayer*;EXP-056
+main;020ac434;1;SndSeqPlayer*;EXP-056
+main;020ac498;1;SndHandle*;EXP-056
+main;020ac778;1;SndHandle*;EXP-056
+main;020ac7a0;1;SndHandle*;EXP-056
+main;020ac7e4;1;SndHandle*;EXP-056
+main;020ac80c;1;SndHandle*;EXP-056
+main;020ac89c;1;SndHandle*;EXP-056
+main;020ac8b4;1;SndHandle*;EXP-056
+main;020ac9d0;1;SndHandle*;EXP-056
+main;020aeae0;1;SndHandle*;EXP-056
+main;020aec14;1;SndHandle*;EXP-056
+main;020af138;1;SndFader*;EXP-056
+main;020af150;1;SndFader*;EXP-056
+main;020af168;1;SndFader*;EXP-056
+main;020af19c;1;SndFader*;EXP-056
+main;020af1c8;1;SndFader*;EXP-056
+ov003;0214a500;1;VxFileStream*;EXP-056
+ov003;0214a52c;2;VxFileStream*;EXP-056
+ov003;0214ab28;2;VxFileStream*;EXP-056
+ov003;0214b244;1;VxFileStream*;EXP-056
+ov003;0214b260;1;VxFileStream*;EXP-056
+ov003;0214b288;1;VxFileStream*;EXP-056
+ov003;0214b30c;1;VxFileStream*;EXP-056
+ov003;0214b378;1;VxFileStream*;EXP-056
+ov003;0214b3cc;1;VxFileStream*;EXP-056
+# nommage par vagues (EXP-056)
+ov002;020fb224;1;Robo*;EXP-056
+ov002;02103250;2;Robo*;EXP-056
+ov002;02104fa4;1;Robo*;EXP-056
+ov002;021053e0;2;Robo*;EXP-056
+ov002;02100a54;1;Hud*;EXP-056
+ov002;02100c0c;1;Hud*;EXP-056
+ov002;020fef4c;1;Hud*;EXP-056
+ov002;020fe9fc;1;Hud*;EXP-056
+ov002;020fe9e0;1;Hud*;EXP-056
+ov002;020fe1ac;1;Hud*;EXP-056
+ov002;020eecf8;1;Fight*;EXP-056
+ov002;020e5c7c;1;Fight*;EXP-056
+main;02025af8;1;Arena*;EXP-056
+main;02025c7c;1;Arena*;EXP-056
+ov002;020ecec8;1;Launcher*;EXP-056
+ov002;020ecf08;2;Launcher*;EXP-056
+ov002;020ed008;1;Launcher*;EXP-056
+ov002;020ed178;1;Barrel*;EXP-056
+ov002;020ed180;1;Barrel*;EXP-056
+ov002;020ed18c;1;Barrel*;EXP-056
+ov002;020ef480;1;Die*;EXP-056
+ov002;020fbf28;1;Vec3*;EXP-056
+ov002;021017e0;1;Soul*;EXP-056
+ov002;02107ae0;1;Arena*;EXP-056
+ov002;02107d54;1;Arena*;EXP-056
+arm7;037ffaac;1;SndExChannel7*;docs/re/systems/sound-driver.md
+arm7;037ffaf8;1;SndExChannel7*;docs/re/systems/sound-driver.md
+arm7;037fff90;1;SndExChannel7*;docs/re/systems/sound-driver.md
+arm7;038000dc;1;SndExChannel7*;docs/re/systems/sound-driver.md
+arm7;038000ec;1;SndExChannel7*;docs/re/systems/sound-driver.md
+arm7;038000f8;1;SndExChannel7*;docs/re/systems/sound-driver.md
+arm7;0380011c;1;SndExChannel7*;docs/re/systems/sound-driver.md
+arm7;03800114;1;SndExChannel7*;docs/re/systems/sound-driver.md
+arm7;03800138;1;SndExChannel7*;docs/re/systems/sound-driver.md
+arm7;0380015c;1;SndExChannel7*;docs/re/systems/sound-driver.md
+arm7;037ff940;1;SndExChannel7*;docs/re/systems/sound-driver.md
+arm7;037ff9dc;1;SndExChannel7*;docs/re/systems/sound-driver.md
+arm7;037ffa4c;1;SndExChannel7*;docs/re/systems/sound-driver.md
+arm7;037ffa4c;2;SndExChannel7*;docs/re/systems/sound-driver.md
+arm7;038002b0;1;SndExChannel7*;docs/re/systems/sound-driver.md
+arm7;03802564;1;SndExChannel7*;docs/re/systems/sound-driver.md
+arm7;03801754;1;SndExChannel7*;docs/re/systems/sound-driver.md
+arm7;03801754;3;SndTrack7*;docs/re/systems/sound-driver.md
+arm7;037ffc54;1;SndLfo7*;docs/re/systems/sound-driver.md
+arm7;037ffcb8;1;SndLfo7*;docs/re/systems/sound-driver.md
+arm7;037ffc04;1;SndLfo7*;docs/re/systems/sound-driver.md
+arm7;037ffcc8;1;SndLfoParam7*;docs/re/systems/sound-driver.md
+arm7;03801a08;1;SndPlayer7*;docs/re/systems/sound-driver.md
+arm7;0380189c;1;SndPlayer7*;docs/re/systems/sound-driver.md
+arm7;03800958;1;SndPlayer7*;docs/re/systems/sound-driver.md
+arm7;038015b0;1;SndPlayer7*;docs/re/systems/sound-driver.md
+arm7;038017bc;1;SndPlayer7*;docs/re/systems/sound-driver.md
+arm7;038017fc;1;SndPlayer7*;docs/re/systems/sound-driver.md
+arm7;03801870;1;SndPlayer7*;docs/re/systems/sound-driver.md
+arm7;03800914;1;SndPlayer7*;docs/re/systems/sound-driver.md
+arm7;03801acc;1;SndTrack7*;docs/re/systems/sound-driver.md
+arm7;03801ab8;1;SndTrack7*;docs/re/systems/sound-driver.md
+arm7;038009d8;1;SndTrack7*;docs/re/systems/sound-driver.md
+arm7;038009d8;2;SndPlayer7*;docs/re/systems/sound-driver.md
+arm7;038013a4;1;SndTrack7*;docs/re/systems/sound-driver.md
+arm7;038013a4;2;SndPlayer7*;docs/re/systems/sound-driver.md
+arm7;038015f4;1;SndTrack7*;docs/re/systems/sound-driver.md
+arm7;038015f4;2;SndPlayer7*;docs/re/systems/sound-driver.md
+arm7;03801998;1;SndTrack7*;docs/re/systems/sound-driver.md
+arm7;03801998;2;SndPlayer7*;docs/re/systems/sound-driver.md
+arm7;0380195c;1;SndTrack7*;docs/re/systems/sound-driver.md
+arm7;03800850;1;SndTrack7*;docs/re/systems/sound-driver.md
+arm7;03800850;2;SndPlayer7*;docs/re/systems/sound-driver.md
+arm7;03801850;1;SndTrack7*;docs/re/systems/sound-driver.md
+arm7;03801850;2;SndPlayer7*;docs/re/systems/sound-driver.md
+arm7;03801bc0;1;SndTrack7*;docs/re/systems/sound-driver.md
+arm7;03801bc0;2;SndPlayer7*;docs/re/systems/sound-driver.md
+arm7;03801c88;1;SndTrack7*;docs/re/systems/sound-driver.md
+arm7;03801cc8;1;SndTrack7*;docs/re/systems/sound-driver.md
+arm7;03801d28;1;SndTrack7*;docs/re/systems/sound-driver.md
+main;02036e08;1;SoundHandleEx*;EXP-057
+ov002;02101c00;2;Robo*;EXP-062
+ov002;02101c00;3;AiBrain*;EXP-062
+ov002;02101fa0;2;Robo*;EXP-062
+ov002;02101fa0;3;AiBrain*;EXP-062
+ov002;02104a34;3;Robo*;EXP-062
+ov002;02104a34;4;AiBrain*;EXP-062
+ov002;021050dc;1;Robo*;EXP-062
+ov002;021050dc;2;AiBrain*;EXP-062
+ov002;02105320;1;Robo*;EXP-062
+ov002;02105320;2;AiBrain*;EXP-062
+ov002;02107054;2;AiBrain*;EXP-062
+ov003;02147df0;1;SystemScreen*;EXP-067
+ov003;02147cb0;1;SystemScreen*;EXP-067
+ov003;0214861c;1;SystemScreen*;EXP-067
+ov003;02147884;1;SystemScreen*;EXP-067
+ov003;02147678;1;SystemScreen*;EXP-067
+ov003;021475d8;1;SystemScreen*;EXP-067
+ov003;02147398;1;SystemScreen*;EXP-067
+ov003;02147318;1;SystemScreen*;EXP-067
+ov003;02148184;1;SystemScreen*;EXP-067
+ov003;02148b88;1;SystemScreen*;EXP-067
+ov003;02148518;1;SystemScreen*;EXP-067
+ov003;02139414;1;AdvDirector*;EXP-067
+ov003;021380a0;1;AdvDirector*;EXP-067
+ov003;02138fd0;1;AdvDirector*;EXP-067
+ov003;0212dde0;1;AdviceState*;EXP-067
+ov003;0212c6e4;1;AdviceScreen*;EXP-067
+ov003;0212c72c;1;AdviceScreen*;EXP-067
+ov003;0212cda4;1;AdviceScreen*;EXP-067
+ov003;0212c5cc;1;AdviceScreen*;EXP-067
+ov003;0212cf1c;1;AdviceScreen*;EXP-067
+ov003;0212d2a0;1;AdviceScreen*;EXP-067
+ov003;0212d40c;1;AdviceScreen*;EXP-067
+ov003;0212daf0;1;AdviceScreen*;EXP-067
+ov003;0212cec4;1;AdviceScreen*;EXP-067
+# Le nombre d'arguments que Ghidra n'avait pas vus (tools/disasm/arity.py : registres lus ou transmis avant d'être écrits ; seul le dernier est nommé, ImportStructs.java ajoute ceux d'avant).
+main;02000a78;1;word;arity.py EXP-067
+main;02002030;2;word;arity.py EXP-067
+main;020072f4;1;word;arity.py EXP-067
+main;0200730c;1;word;arity.py EXP-067
+main;02007394;2;word;arity.py EXP-067
+main;020073ac;1;word;arity.py EXP-067
+main;02007434;2;word;arity.py EXP-067
+main;020074f4;1;word;arity.py EXP-067
+main;0200ac08;1;word;arity.py EXP-067
+main;0200ad64;1;word;arity.py EXP-067
+main;0200b56c;1;word;arity.py EXP-067
+main;0200b770;1;word;arity.py EXP-067
+main;0200b940;1;word;arity.py EXP-067
+main;0200ba58;1;word;arity.py EXP-067
+main;0200bb04;1;word;arity.py EXP-067
+main;02011138;3;word;arity.py EXP-067
+main;02011470;3;word;arity.py EXP-067
+main;02013f88;1;word;arity.py EXP-067
+main;02015b9c;4;word;arity.py EXP-067
+main;02018750;1;word;arity.py EXP-067
+main;020187c8;1;word;arity.py EXP-067
+main;02018840;1;word;arity.py EXP-067
+main;02018898;1;word;arity.py EXP-067
+main;02018958;1;word;arity.py EXP-067
+main;0201a18c;1;word;arity.py EXP-067
+main;0201ac5c;1;word;arity.py EXP-067
+main;0201b9a4;2;word;arity.py EXP-067
+main;0201bf7c;1;word;arity.py EXP-067
+main;0201c01c;2;word;arity.py EXP-067
+main;0201c034;1;word;arity.py EXP-067
+main;0201c0d4;2;word;arity.py EXP-067
+main;0201c194;1;word;arity.py EXP-067
+main;0201eac0;2;word;arity.py EXP-067
+main;0201f180;1;word;arity.py EXP-067
+main;0201f6e0;2;word;arity.py EXP-067
+main;020206c0;2;word;arity.py EXP-067
+main;020206f4;2;word;arity.py EXP-067
+main;02022c80;3;word;arity.py EXP-067
+main;020286a0;1;word;arity.py EXP-067
+main;0202886c;1;word;arity.py EXP-067
+main;0202a3c4;1;word;arity.py EXP-067
+main;0202a570;1;word;arity.py EXP-067
+main;0202a588;1;word;arity.py EXP-067
+main;0202c3c4;4;word;arity.py EXP-067
+main;020330e4;4;word;arity.py EXP-067
+main;0203314c;3;word;arity.py EXP-067
+main;02033798;2;word;arity.py EXP-067
+main;02033b3c;2;word;arity.py EXP-067
+main;0203e6b4;4;word;arity.py EXP-067
+main;0203faa4;1;word;arity.py EXP-067
+main;0204192c;1;word;arity.py EXP-067
+main;0204231c;1;word;arity.py EXP-067
+main;02042338;1;word;arity.py EXP-067
+main;02042354;1;word;arity.py EXP-067
+main;02043bcc;2;word;arity.py EXP-067
+main;0204a5b8;1;word;arity.py EXP-067
+main;0204cbf4;2;word;arity.py EXP-067
+main;0204d458;3;word;arity.py EXP-067
+main;0204d58c;4;word;arity.py EXP-067
+main;0204fc64;2;word;arity.py EXP-067
+main;02050be4;4;word;arity.py EXP-067
+main;02050c44;4;word;arity.py EXP-067
+main;020543f4;1;word;arity.py EXP-067
+main;0205440c;1;word;arity.py EXP-067
+main;020559e8;3;word;arity.py EXP-067
+main;02055a48;4;word;arity.py EXP-067
+main;02055acc;4;word;arity.py EXP-067
+main;02055b8c;4;word;arity.py EXP-067
+main;02055bc4;4;word;arity.py EXP-067
+main;02055bfc;4;word;arity.py EXP-067
+main;02055c34;4;word;arity.py EXP-067
+main;020565c4;3;word;arity.py EXP-067
+main;02057de0;4;word;arity.py EXP-067
+main;02058e6c;4;word;arity.py EXP-067
+main;020592f4;4;word;arity.py EXP-067
+main;02059a2c;2;word;arity.py EXP-067
+main;02059cd0;3;word;arity.py EXP-067
+main;0205fa18;1;word;arity.py EXP-067
+main;0205fa90;1;word;arity.py EXP-067
+main;0205fb08;1;word;arity.py EXP-067
+main;0205fbc8;1;word;arity.py EXP-067
+main;020606ac;3;word;arity.py EXP-067
+main;02066124;1;word;arity.py EXP-067
+main;020661fc;2;word;arity.py EXP-067
+main;02066a54;1;word;arity.py EXP-067
+main;02067cf0;2;word;arity.py EXP-067
+main;02069944;4;word;arity.py EXP-067
+main;02069fc4;1;word;arity.py EXP-067
+main;0206a000;1;word;arity.py EXP-067
+main;0206a01c;2;word;arity.py EXP-067
+main;0206bc90;3;word;arity.py EXP-067
+main;02071008;3;word;arity.py EXP-067
+main;0207104c;1;word;arity.py EXP-067
+main;02071060;1;word;arity.py EXP-067
+main;02071070;1;word;arity.py EXP-067
+main;02071080;3;word;arity.py EXP-067
+main;02071edc;1;word;arity.py EXP-067
+main;02071f08;1;word;arity.py EXP-067
+main;02074660;2;word;arity.py EXP-067
+main;02074e5c;2;word;arity.py EXP-067
+main;020751dc;1;word;arity.py EXP-067
+main;0207633c;2;word;arity.py EXP-067
+main;02076f88;3;word;arity.py EXP-067
+main;020771e4;3;word;arity.py EXP-067
+main;020779f4;4;word;arity.py EXP-067
+main;02077ba4;4;word;arity.py EXP-067
+main;0207a948;2;word;arity.py EXP-067
+main;0207b358;4;word;arity.py EXP-067
+main;0207b620;4;word;arity.py EXP-067
+main;0207b678;4;word;arity.py EXP-067
+main;0207b738;4;word;arity.py EXP-067
+main;0207b840;4;word;arity.py EXP-067
+main;0207b930;4;word;arity.py EXP-067
+main;0207b978;4;word;arity.py EXP-067
+main;0207b9c0;4;word;arity.py EXP-067
+main;0207ba08;4;word;arity.py EXP-067
+main;0207c800;4;word;arity.py EXP-067
+main;0207ce88;4;word;arity.py EXP-067
+main;0207cf68;4;word;arity.py EXP-067
+main;0207d044;4;word;arity.py EXP-067
+main;02082608;4;word;arity.py EXP-067
+main;02084fd4;3;word;arity.py EXP-067
+main;02085080;2;word;arity.py EXP-067
+main;02085128;2;word;arity.py EXP-067
+main;02085b94;3;word;arity.py EXP-067
+main;02085d40;4;word;arity.py EXP-067
+main;0208b470;4;word;arity.py EXP-067
+main;020942e0;4;word;arity.py EXP-067
+main;02096c5c;1;word;arity.py EXP-067
+main;0209b2dc;2;word;arity.py EXP-067
+main;0209bc60;3;word;arity.py EXP-067
+main;0209c524;4;word;arity.py EXP-067
+main;0209d31c;2;word;arity.py EXP-067
+main;0209e920;2;word;arity.py EXP-067
+main;020a0d58;4;word;arity.py EXP-067
+main;020a0de8;4;word;arity.py EXP-067
+main;020a19f4;3;word;arity.py EXP-067
+main;020ac0ac;3;word;arity.py EXP-067
+main;020ac15c;3;word;arity.py EXP-067
+main;020ac434;4;word;arity.py EXP-067
+main;020ac7a0;3;word;arity.py EXP-067
+main;020ac89c;2;word;arity.py EXP-067
+main;020ad574;1;word;arity.py EXP-067
+main;020aef5c;2;word;arity.py EXP-067
+ov000;020ea828;4;word;arity.py EXP-067
+ov000;020eeac8;1;word;arity.py EXP-067
+ov000;020f09d8;1;word;arity.py EXP-067
+ov000;020f0a74;2;word;arity.py EXP-067
+ov000;020f0b30;2;word;arity.py EXP-067
+ov000;020f0ba8;2;word;arity.py EXP-067
+ov000;020f0cac;2;word;arity.py EXP-067
+ov000;020f1350;1;word;arity.py EXP-067
+ov000;020f23cc;1;word;arity.py EXP-067
+ov000;020f4138;1;word;arity.py EXP-067
+ov000;020f43ac;1;word;arity.py EXP-067
+ov000;020f45c0;1;word;arity.py EXP-067
+ov000;020f47d4;1;word;arity.py EXP-067
+ov000;020f49f0;1;word;arity.py EXP-067
+ov000;020f4acc;1;word;arity.py EXP-067
+ov000;020f4c54;1;word;arity.py EXP-067
+ov000;020f4e20;2;word;arity.py EXP-067
+ov000;020f507c;1;word;arity.py EXP-067
+ov000;020f5118;1;word;arity.py EXP-067
+ov000;020f51b0;1;word;arity.py EXP-067
+ov000;020f6d38;2;word;arity.py EXP-067
+ov000;020f6d5c;2;word;arity.py EXP-067
+ov000;020f6d80;2;word;arity.py EXP-067
+ov000;020f6d9c;2;word;arity.py EXP-067
+ov000;020f6dc0;2;word;arity.py EXP-067
+ov000;020fd488;1;word;arity.py EXP-067
+ov000;020fe990;4;word;arity.py EXP-067
+ov000;020fea04;4;word;arity.py EXP-067
+ov000;020ff164;4;word;arity.py EXP-067
+ov000;020ff188;4;word;arity.py EXP-067
+ov000;020ff3f0;4;word;arity.py EXP-067
+ov000;020ff458;4;word;arity.py EXP-067
+ov000;020ff4a8;4;word;arity.py EXP-067
+ov000;020ff4f4;4;word;arity.py EXP-067
+ov000;02100578;2;word;arity.py EXP-067
+ov000;02100f2c;2;word;arity.py EXP-067
+ov000;0210144c;3;word;arity.py EXP-067
+ov000;02101b60;2;word;arity.py EXP-067
+ov000;02101b7c;4;word;arity.py EXP-067
+ov000;02101bfc;4;word;arity.py EXP-067
+ov000;02101fa4;3;word;arity.py EXP-067
+ov000;02102038;4;word;arity.py EXP-067
+ov000;02102a00;4;word;arity.py EXP-067
+ov000;02102b74;4;word;arity.py EXP-067
+ov000;02102d94;3;word;arity.py EXP-067
+ov000;02102db8;4;word;arity.py EXP-067
+ov000;02102e9c;4;word;arity.py EXP-067
+ov000;0210302c;3;word;arity.py EXP-067
+ov000;02103050;4;word;arity.py EXP-067
+ov000;021031c4;4;word;arity.py EXP-067
+ov000;021033e4;3;word;arity.py EXP-067
+ov000;02103408;4;word;arity.py EXP-067
+ov000;0210357c;4;word;arity.py EXP-067
+ov000;0210379c;3;word;arity.py EXP-067
+ov000;021037c0;4;word;arity.py EXP-067
+ov000;02103c04;4;word;arity.py EXP-067
+ov000;02105234;2;word;arity.py EXP-067
+ov000;0210524c;2;word;arity.py EXP-067
+ov000;02105d94;2;word;arity.py EXP-067
+ov000;021069b0;2;word;arity.py EXP-067
+ov000;02106a50;2;word;arity.py EXP-067
+ov000;02106ac0;4;word;arity.py EXP-067
+ov000;02106b24;4;word;arity.py EXP-067
+ov000;02106c7c;4;word;arity.py EXP-067
+ov000;02106ca0;4;word;arity.py EXP-067
+ov000;02106d9c;2;word;arity.py EXP-067
+ov000;02107094;3;word;arity.py EXP-067
+ov000;02107168;4;word;arity.py EXP-067
+ov000;02107334;2;word;arity.py EXP-067
+ov000;021073f4;2;word;arity.py EXP-067
+ov000;02107410;4;word;arity.py EXP-067
+ov000;02107474;4;word;arity.py EXP-067
+ov000;0210755c;3;word;arity.py EXP-067
+ov000;0210759c;4;word;arity.py EXP-067
+ov000;021075b8;4;word;arity.py EXP-067
+ov000;0210c824;4;word;arity.py EXP-067
+ov000;0210cc0c;1;word;arity.py EXP-067
+ov000;0210cc84;1;word;arity.py EXP-067
+ov000;0210cc9c;2;word;arity.py EXP-067
+ov000;0210cd2c;1;word;arity.py EXP-067
+ov000;0210cdec;1;word;arity.py EXP-067
+ov000;0210d428;1;word;arity.py EXP-067
+ov000;0210d528;1;word;arity.py EXP-067
+ov000;0210d540;1;word;arity.py EXP-067
+ov000;0210d5c8;2;word;arity.py EXP-067
+ov000;0210d940;2;word;arity.py EXP-067
+ov000;0210daac;1;word;arity.py EXP-067
+ov000;0210dd58;1;word;arity.py EXP-067
+ov000;0210ddd0;1;word;arity.py EXP-067
+ov000;0210e288;1;word;arity.py EXP-067
+ov000;0210e538;1;word;arity.py EXP-067
+ov000;0210e6d0;3;word;arity.py EXP-067
+ov000;0210e908;3;word;arity.py EXP-067
+ov000;0210e99c;3;word;arity.py EXP-067
+ov000;0210ea44;3;word;arity.py EXP-067
+ov000;0210ebdc;1;word;arity.py EXP-067
+ov000;0210ecf8;1;word;arity.py EXP-067
+ov000;0210edd0;2;word;arity.py EXP-067
+ov000;0210ee1c;1;word;arity.py EXP-067
+ov000;0210f39c;2;word;arity.py EXP-067
+ov000;0210fe30;1;word;arity.py EXP-067
+ov000;0210ffa4;1;word;arity.py EXP-067
+ov000;021101b0;1;word;arity.py EXP-067
+ov000;021102f8;1;word;arity.py EXP-067
+ov000;02110408;1;word;arity.py EXP-067
+ov000;02110534;1;word;arity.py EXP-067
+ov000;02110654;1;word;arity.py EXP-067
+ov000;02110788;1;word;arity.py EXP-067
+ov000;0211097c;1;word;arity.py EXP-067
+ov000;02110aa0;1;word;arity.py EXP-067
+ov000;02110be8;1;word;arity.py EXP-067
+ov000;02110d2c;1;word;arity.py EXP-067
+ov000;02110e54;1;word;arity.py EXP-067
+ov000;02111034;1;word;arity.py EXP-067
+ov000;021110dc;1;word;arity.py EXP-067
+ov000;02111184;1;word;arity.py EXP-067
+ov000;02111214;1;word;arity.py EXP-067
+ov000;021112a4;1;word;arity.py EXP-067
+ov000;02111334;1;word;arity.py EXP-067
+ov000;021113c4;1;word;arity.py EXP-067
+ov000;0211146c;1;word;arity.py EXP-067
+ov000;0211152c;1;word;arity.py EXP-067
+ov000;021115ec;1;word;arity.py EXP-067
+ov000;021116f0;1;word;arity.py EXP-067
+ov000;021117a0;1;word;arity.py EXP-067
+ov000;021118a4;1;word;arity.py EXP-067
+ov000;02111988;1;word;arity.py EXP-067
+ov000;02112938;3;word;arity.py EXP-067
+ov000;02112ab4;3;word;arity.py EXP-067
+ov000;02112f14;2;word;arity.py EXP-067
+ov000;02113140;3;word;arity.py EXP-067
+ov000;021131d8;2;word;arity.py EXP-067
+ov000;02113334;2;word;arity.py EXP-067
+ov000;0211342c;1;word;arity.py EXP-067
+ov000;02113480;2;word;arity.py EXP-067
+ov000;021134d4;1;word;arity.py EXP-067
+ov000;02113624;1;word;arity.py EXP-067
+ov000;02113844;1;word;arity.py EXP-067
+ov000;02113a60;1;word;arity.py EXP-067
+ov000;02113de0;1;word;arity.py EXP-067
+ov000;021148d8;1;word;arity.py EXP-067
+ov000;02114980;1;word;arity.py EXP-067
+ov001;020e28a4;4;word;arity.py EXP-067
+ov001;020e2908;4;word;arity.py EXP-067
+ov001;020e3d90;4;word;arity.py EXP-067
+ov001;020e3e3c;4;word;arity.py EXP-067
+ov001;020e4f34;4;word;arity.py EXP-067
+ov001;020e5100;4;word;arity.py EXP-067
+ov001;020e7184;3;word;arity.py EXP-067
+ov001;020e8424;1;word;arity.py EXP-067
+ov001;020e8618;4;word;arity.py EXP-067
+ov001;020e8e04;4;word;arity.py EXP-067
+ov001;020ea550;3;word;arity.py EXP-067
+ov001;020ea588;3;word;arity.py EXP-067
+ov001;020ee1e0;4;word;arity.py EXP-067
+ov001;020ee3a8;3;word;arity.py EXP-067
+ov001;020ee3e4;3;word;arity.py EXP-067
+ov001;020ee488;2;word;arity.py EXP-067
+ov001;020ee9ec;4;word;arity.py EXP-067
+ov001;020f4bac;3;word;arity.py EXP-067
+ov001;020f67c0;3;word;arity.py EXP-067
+ov001;020f96a0;1;word;arity.py EXP-067
+ov001;020f9b74;1;word;arity.py EXP-067
+ov001;020fa2f0;1;word;arity.py EXP-067
+ov001;020fc9fc;3;word;arity.py EXP-067
+ov001;02100d90;2;word;arity.py EXP-067
+ov001;02102fd8;4;word;arity.py EXP-067
+ov001;0210514c;4;word;arity.py EXP-067
+ov001;02105270;3;word;arity.py EXP-067
+ov001;02105384;4;word;arity.py EXP-067
+ov001;02105954;4;word;arity.py EXP-067
+ov001;02105a98;4;word;arity.py EXP-067
+ov001;02105ee4;4;word;arity.py EXP-067
+ov001;02106444;2;word;arity.py EXP-067
+ov001;02107628;4;word;arity.py EXP-067
+ov001;0210770c;4;word;arity.py EXP-067
+ov002;020ea120;2;word;arity.py EXP-067
+ov002;020ea838;2;word;arity.py EXP-067
+ov002;020ea888;2;word;arity.py EXP-067
+ov002;020ebe2c;2;word;arity.py EXP-067
+ov002;020ecbd4;4;word;arity.py EXP-067
+ov002;020ecf08;4;word;arity.py EXP-067
+ov002;020f0cd0;4;word;arity.py EXP-067
+ov002;020f14dc;2;word;arity.py EXP-067
+ov002;020f1538;2;word;arity.py EXP-067
+ov002;020f1680;2;word;arity.py EXP-067
+ov002;020f18d4;2;word;arity.py EXP-067
+ov002;020f1924;2;word;arity.py EXP-067
+ov002;020f2ae4;2;word;arity.py EXP-067
+ov002;020fb444;3;word;arity.py EXP-067
+ov002;020fb5b4;2;word;arity.py EXP-067
+ov002;020fb604;2;word;arity.py EXP-067
+ov002;020fbf9c;4;word;arity.py EXP-067
+ov002;020fdb48;2;word;arity.py EXP-067
+ov003;021236c8;2;word;arity.py EXP-067
+ov003;021239dc;3;word;arity.py EXP-067
+ov003;02123b24;3;word;arity.py EXP-067
+ov003;02126700;4;word;arity.py EXP-067
+ov003;0212cda4;3;word;arity.py EXP-067
+ov003;0212f6d0;1;word;arity.py EXP-067
+ov003;02136178;2;word;arity.py EXP-067
+ov003;02136274;3;word;arity.py EXP-067
+ov003;02136368;2;word;arity.py EXP-067
+ov003;02141240;4;word;arity.py EXP-067
+ov003;02141fd4;1;word;arity.py EXP-067
+ov003;02144870;3;word;arity.py EXP-067
+ov003;02144898;3;word;arity.py EXP-067
+ov003;021475d8;4;word;arity.py EXP-067
+ov003;02149124;2;word;arity.py EXP-067
+ov003;02149184;1;word;arity.py EXP-067
+ov003;0214c528;1;word;arity.py EXP-067
+ov003;0214c5b8;1;word;arity.py EXP-067
+ov003;0214c678;1;word;arity.py EXP-067
+ov003;0214c738;1;word;arity.py EXP-067
+ov003;0214d6bc;1;word;arity.py EXP-067
+ov003;0214df54;1;word;arity.py EXP-067
+ov003;0214e060;1;word;arity.py EXP-067
+ov003;0214e1fc;1;word;arity.py EXP-067
+ov003;0214e30c;1;word;arity.py EXP-067
+ov003;0214e3cc;1;word;arity.py EXP-067
+ov003;0214e568;1;word;arity.py EXP-067
+ov003;0214e7b8;1;word;arity.py EXP-067
+ov003;0214e8a4;2;word;arity.py EXP-067
+ov003;0214e8e8;1;word;arity.py EXP-067
+ov003;0214e9b4;1;word;arity.py EXP-067
+ov003;0214eaec;1;word;arity.py EXP-067
+ov003;0214ed3c;1;word;arity.py EXP-067
+ov003;0214edc8;1;word;arity.py EXP-067
+ov003;0214efac;4;word;arity.py EXP-067
+ov003;02150f28;1;word;arity.py EXP-067
+ov003;021548d0;1;word;arity.py EXP-067
+ov003;021549e8;2;word;arity.py EXP-067
+ov003;02154a30;1;word;arity.py EXP-067
+ov003;02154ac0;1;word;arity.py EXP-067
+ov004;0211a404;2;word;arity.py EXP-067
+ov004;0211ce98;3;word;arity.py EXP-067
+ov004;0211cf68;2;word;arity.py EXP-067
+ov004;0211ec74;1;word;arity.py EXP-067
+ov004;0211fd74;2;word;arity.py EXP-067
+ov004;0212075c;1;word;arity.py EXP-067
+ov004;02121da4;4;word;arity.py EXP-067
+ov004;021227e0;1;word;arity.py EXP-067
+ov004;021232e4;1;word;arity.py EXP-067
+ov004;02123fc0;4;word;arity.py EXP-067
+ov004;02125b44;4;word;arity.py EXP-067
+ov004;02125bcc;4;word;arity.py EXP-067
+ov004;02125bf4;4;word;arity.py EXP-067
+ov004;02125c90;4;word;arity.py EXP-067
+ov004;0212e860;1;word;arity.py EXP-067
+ov004;02131d28;1;word;arity.py EXP-067
+ov004;02131d58;1;word;arity.py EXP-067
+ov004;0213206c;3;word;arity.py EXP-067
+ov004;02132240;1;word;arity.py EXP-067
+ov004;02136660;3;word;arity.py EXP-067
+ov004;02136688;3;word;arity.py EXP-067
+ov004;02136778;2;word;arity.py EXP-067
+ov004;02136858;4;word;arity.py EXP-067
+ov004;021370a0;1;word;arity.py EXP-067
+ov004;02137c40;1;word;arity.py EXP-067
+ov004;02137c58;1;word;arity.py EXP-067
+ov004;02139324;2;word;arity.py EXP-067
+ov004;0213abd4;4;word;arity.py EXP-067
+ov004;0214349c;1;word;arity.py EXP-067
+ov004;02146a64;4;word;arity.py EXP-067
+ov004;02146e28;4;word;arity.py EXP-067
+ov004;02146ea8;4;word;arity.py EXP-067
+ov004;02146ec4;4;word;arity.py EXP-067
+ov004;02146efc;4;word;arity.py EXP-067
+ov004;02146f4c;1;word;arity.py EXP-067
+ov004;02147004;1;word;arity.py EXP-067
+ov004;02147020;1;word;arity.py EXP-067
+ov004;0214703c;2;word;arity.py EXP-067
+ov004;02147058;3;word;arity.py EXP-067
+ov004;02147400;2;word;arity.py EXP-067
+ov004;0214a1e8;4;word;arity.py EXP-067
+ov004;0214ead8;4;word;arity.py EXP-067
+ov004;0214fbdc;2;word;arity.py EXP-067
+ov004;02152e4c;2;word;arity.py EXP-067
+ov004;02152e6c;2;word;arity.py EXP-067
+ov004;021545e8;4;word;arity.py EXP-067
+ov004;02154618;4;word;arity.py EXP-067
+ov004;021549a0;4;word;arity.py EXP-067
+ov004;021549bc;4;word;arity.py EXP-067
+ov004;02154a60;3;word;arity.py EXP-067
+ov004;02156f38;2;word;arity.py EXP-067
+ov004;02157938;1;word;arity.py EXP-067
+ov004;021594a4;4;word;arity.py EXP-067
+ov004;02159d3c;3;word;arity.py EXP-067
+ov004;0215a9bc;3;word;arity.py EXP-067
+ov004;0215aa40;3;word;arity.py EXP-067
+ov004;0215accc;4;word;arity.py EXP-067
+ov004;0215aed4;2;word;arity.py EXP-067
+ov004;0215afa0;4;word;arity.py EXP-067
+ov004;0215b604;3;word;arity.py EXP-067
+ov004;0215d7f4;2;word;arity.py EXP-067
+ov004;0215dd40;1;word;arity.py EXP-067
+ov004;0215dd58;1;word;arity.py EXP-067
+ov004;0215dde0;2;word;arity.py EXP-067
+ov004;0215de58;1;word;arity.py EXP-067
+ov004;0215df18;1;word;arity.py EXP-067
+ov004;0215f9e4;1;word;arity.py EXP-067
+ov004;02160700;2;word;arity.py EXP-067
+ov004;021607a8;2;word;arity.py EXP-067
+ov004;02160850;2;word;arity.py EXP-067
+ov004;0216108c;2;word;arity.py EXP-067
+ov004;021615c0;2;word;arity.py EXP-067
+ov004;021623d8;1;word;arity.py EXP-067
+ov004;02163e24;1;word;arity.py EXP-067
+ov004;02163e9c;1;word;arity.py EXP-067
+ov004;02163f14;1;word;arity.py EXP-067
+ov004;02163fd4;1;word;arity.py EXP-067
+ov004;02165160;2;word;arity.py EXP-067
+ov004;02165220;2;word;arity.py EXP-067
+ov004;02165a0c;2;word;arity.py EXP-067
+ov004;02166230;1;word;arity.py EXP-067
+ov004;021662a8;1;word;arity.py EXP-067
+ov004;02166320;1;word;arity.py EXP-067
+ov004;02166490;2;word;arity.py EXP-067
+ov004;02167a48;1;word;arity.py EXP-067
+ov004;02167ce4;1;word;arity.py EXP-067
+ov004;0216835c;2;word;arity.py EXP-067
+ov004;0216994c;1;word;arity.py EXP-067
+ov004;021699c4;1;word;arity.py EXP-067
+ov004;02169a84;1;word;arity.py EXP-067
+ov004;02169adc;1;word;arity.py EXP-067
+ov004;0216a2d0;4;word;arity.py EXP-067
+ov004;0216a848;1;word;arity.py EXP-067
+ov004;0216b254;1;word;arity.py EXP-067
+ov004;0216d038;2;word;arity.py EXP-067
+ov004;0216d48c;1;word;arity.py EXP-067
+ov004;0216e8f8;1;word;arity.py EXP-067
+ov004;0216e954;1;word;arity.py EXP-067
+ov004;0216e96c;1;word;arity.py EXP-067
+ov004;0216ea78;1;word;arity.py EXP-067
+ov004;0216eaf0;1;word;arity.py EXP-067
+ov004;0216eb08;3;word;arity.py EXP-067
+ov004;0216eba8;2;word;arity.py EXP-067
+ov004;0216ebc0;1;word;arity.py EXP-067
+ov004;0216ec48;2;word;arity.py EXP-067
+ov004;0216ec60;1;word;arity.py EXP-067
+ov004;0216ece8;2;word;arity.py EXP-067
+ov004;0216ed00;1;word;arity.py EXP-067
+ov004;0216ed88;2;word;arity.py EXP-067
+ov004;0216ee78;1;word;arity.py EXP-067
+ov004;02171ae0;1;word;arity.py EXP-067
+ov004;02171b68;2;word;arity.py EXP-067
+ov004;02171be0;1;word;arity.py EXP-067
+ov004;02171c58;1;word;arity.py EXP-067
+ov004;02171d48;1;word;arity.py EXP-067
+ov004;02173314;1;word;arity.py EXP-067
+ov004;021739d4;1;word;arity.py EXP-067
+ov004;02173b64;1;word;arity.py EXP-067
+ov004;02173d90;1;word;arity.py EXP-067
+ov004;02173f30;1;word;arity.py EXP-067
+ov004;02174178;1;word;arity.py EXP-067
+ov004;021743cc;2;word;arity.py EXP-067
+ov004;02174414;1;word;arity.py EXP-067
+ov004;02174504;1;word;arity.py EXP-067
+ov004;021745f0;1;word;arity.py EXP-067
+ov004;0217705c;1;word;arity.py EXP-067
+ov004;021771b4;1;word;arity.py EXP-067
+ov004;0217730c;1;word;arity.py EXP-067
+ov004;0217743c;1;word;arity.py EXP-067
+ov004;021775fc;2;word;arity.py EXP-067
+ov004;02177640;1;word;arity.py EXP-067
+ov004;02178f50;1;word;arity.py EXP-067
+ov004;02179090;1;word;arity.py EXP-067
+ov004;02179104;2;word;arity.py EXP-067
+ov004;02179148;1;word;arity.py EXP-067
+ov004;02179284;1;word;arity.py EXP-067
+ov004;021793a8;1;word;arity.py EXP-067
+ov004;021794cc;1;word;arity.py EXP-067
+ov004;02179764;2;word;arity.py EXP-067
+ov004;021797a8;1;word;arity.py EXP-067
+ov004;02179948;1;word;arity.py EXP-067
+ov004;021799f8;1;word;arity.py EXP-067
+ov004;02179b64;1;word;arity.py EXP-067
+ov004;0217a35c;1;word;arity.py EXP-067
+ov004;0217a4d4;1;word;arity.py EXP-067
+ov004;0217a60c;1;word;arity.py EXP-067
+ov004;0217a76c;1;word;arity.py EXP-067
+ov004;0217a8c8;1;word;arity.py EXP-067
+ov004;0217aa24;1;word;arity.py EXP-067
+ov004;0217ab48;2;word;arity.py EXP-067
+ov004;0217ab94;1;word;arity.py EXP-067
+ov004;0217b114;2;word;arity.py EXP-067
+ov004;0217b768;1;word;arity.py EXP-067
+ov004;0217b7e0;1;word;arity.py EXP-067
+ov004;0217b858;1;word;arity.py EXP-067
+ov004;0217b870;3;word;arity.py EXP-067
+ov004;0217b910;2;word;arity.py EXP-067
+ov004;0217b9d0;1;word;arity.py EXP-067
+ov004;0217c890;1;word;arity.py EXP-067
+ov004;0217e288;1;word;arity.py EXP-067
+ov004;0217e3f4;1;word;arity.py EXP-067
+ov004;0217e4dc;2;word;arity.py EXP-067
+ov004;0217e520;1;word;arity.py EXP-067
+ov004;0217e91c;1;word;arity.py EXP-067
+ov004;0217e9a4;2;word;arity.py EXP-067
+ov004;0217ec2c;1;word;arity.py EXP-067
+ov004;0217f338;1;word;arity.py EXP-067
+ov004;0217f520;1;word;arity.py EXP-067
+ov004;0217f61c;1;word;arity.py EXP-067
+ov004;0217f718;1;word;arity.py EXP-067
+main;020087a0;4;word;arity.py EXP-067
+main;020287b8;2;word;arity.py EXP-067
+main;02050210;2;word;arity.py EXP-067
+main;0205bee0;4;word;arity.py EXP-067
+main;02081cac;3;word;arity.py EXP-067
+main;02081f80;3;word;arity.py EXP-067
+main;020ade7c;3;word;arity.py EXP-067
+ov000;020f9fdc;1;word;arity.py EXP-067
+ov000;020fa348;1;word;arity.py EXP-067
+ov000;02104118;4;word;arity.py EXP-067
+ov001;020e7a7c;4;word;arity.py EXP-067
+ov001;020f53f0;3;word;arity.py EXP-067
+ov001;020fca60;3;word;arity.py EXP-067
+ov003;0214b6cc;4;word;arity.py EXP-067
+ov003;0214da3c;4;word;arity.py EXP-067
+ov004;02139cbc;4;word;arity.py EXP-067
+ov004;0213ac6c;3;word;arity.py EXP-067
+ov004;02148414;4;word;arity.py EXP-067
+ov004;021488a4;4;word;arity.py EXP-067
+ov004;0215af00;4;word;arity.py EXP-067
+main;0209ce38;1;MultiCellBank*;EXP-067
+main;0209ce50;1;MultiCellBank*;EXP-067
+main;0209eecc;1;MultiCellBank*;EXP-067
+main;0209f2d4;1;MultiCellBank*;EXP-067
+main;0209ef58;2;MultiCellBank*;EXP-067
+main;0209f328;2;MultiCell*;EXP-067
+ov003;02146458;1;PartsViewer*;EXP-067
+ov003;02146520;1;PartsViewer*;EXP-067
+ov003;02146770;1;PartsViewer*;EXP-067
+ov003;02146ef0;1;PartsViewer*;EXP-067
+ov003;02145fc0;1;PartsViewer*;EXP-067
+ov003;02146bd0;1;PartsViewer*;EXP-067
+ov003;02146c54;1;PartsViewer*;EXP-067
+ov003;02146924;2;PartsViewer*;EXP-067
+main;02009df8;1;BrushScreen*;EXP-067
+main;02009004;5;BrushScreen*;EXP-067
+main;02008430;2;BrushScreen*;EXP-067
+main;02028084;1;BrushScreen*;EXP-067
+main;02028484;1;BrushScreen*;EXP-067
+main;020087dc;4;BrushScreen*;EXP-067
+main;02008a90;2;BrushScreen*;EXP-067
+main;02009324;1;BrushScreen*;EXP-067
+main;02009e88;2;BrushScreen*;EXP-067
+main;020098d0;1;BrushScreen*;EXP-067
+main;0200a07c;2;BrushScreen*;EXP-067
+ov003;02139974;1;AdvDirector*;EXP-073
+ov003;02139a24;1;AdvDirector*;EXP-073
+ov003;02154400;1;StairsScreen*;EXP-073
+ov003;02154478;2;StairsScreen*;EXP-073
+ov003;02154fa4;1;StairsScreen*;EXP-073
+ov003;02154f18;1;StairsScreen*;EXP-073
+ov003;02154e8c;1;StairsScreen*;EXP-073
+ov003;02153f84;2;StairsScreen*;EXP-073
+ov003;02153eac;2;StairsScreen*;EXP-073
+ov003;02153b84;1;StairsScreen*;EXP-073
+ov003;02153da4;2;StairsScreen*;EXP-073
+ov003;02155048;1;StairsScreen*;EXP-073
+ov003;02154ff4;1;StairsScreen*;EXP-073
+ov003;02154ce4;2;StairsScreen*;EXP-073
+ov003;02154cc0;1;StairsScreen*;EXP-073
+ov003;02153cc8;1;StairsScreen*;EXP-073
+ov003;021526e8;3;SurviveCountWidget*;EXP-073
+ov003;02152524;1;SurviveCountWidget*;EXP-073
+ov003;021527a8;1;SurviveCountWidget*;EXP-073
+ov003;02153398;3;SurvivePrizeWidget*;EXP-073
+ov003;02153230;1;SurvivePrizeWidget*;EXP-073
+ov003;02153448;1;SurvivePrizeWidget*;EXP-073
+ov003;02152bc8;1;SurvivePrizeWidget*;EXP-073

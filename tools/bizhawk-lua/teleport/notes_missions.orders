@@ -1,0 +1,87 @@
+# M6-c0, lot d : Notes → Mission Battle (ITM08, jour 10) : les cinq groupes (bas, haut, les deux
+# bouclages), B revient ; le groupe Time (n° 3) : la grille (les quatre directions, une mission
+# jamais tentée, une ratée, une gagnée), la mission gagnée rejouée (adversaire à 1 PV), le retour
+# sur la grille, B, B, Notes, la carte.
+actors
+free 300
+keys 20 -
+keys 6 X
+keys 70 -
+keys 4 Right
+keys 50 -
+keys 4 A
+keys 200 -
+keys 4 Down
+keys 30 -
+keys 4 Down
+keys 30 -
+keys 4 Down
+keys 30 -
+keys 4 A
+keys 150 -
+keys 4 Down
+keys 30 -
+keys 4 Down
+keys 30 -
+keys 4 Down
+keys 30 -
+keys 4 Down
+keys 40 -
+keys 4 Down
+keys 40 -
+keys 4 Down
+keys 40 -
+keys 4 Up
+keys 30 -
+keys 4 Up
+keys 40 -
+keys 4 A
+keys 120 -
+keys 4 B
+keys 120 -
+keys 4 Up
+keys 30 -
+keys 4 A
+keys 120 -
+keys 4 Right
+keys 30 -
+keys 4 Right
+keys 30 -
+keys 4 A
+keys 40 -
+keys 4 Down
+keys 30 -
+keys 4 Down
+keys 30 -
+keys 4 Left
+keys 30 -
+keys 4 Left
+keys 30 -
+keys 4 Left
+keys 30 -
+keys 4 Right
+keys 30 -
+keys 4 Up
+keys 30 -
+keys 4 Up
+keys 60 -
+keys 60 Right
+keys 40 -
+keys 4 B
+keys 120 -
+keys 4 A
+keys 120 -
+keys 4 A
+keys 2 -
+free 9000
+keys 100 -
+keys 4 Right
+keys 40 -
+keys 4 B
+keys 120 -
+keys 4 B
+keys 200 -
+keys 4 B
+keys 80 -
+keys 4 B
+keys 200 -

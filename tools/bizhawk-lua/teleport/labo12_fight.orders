@@ -1,0 +1,10 @@
+# 12.5, M0 : la scène de neo_labo_A au jour 12 (v7 = 270, variable 0x9C = 1 : « 7=270,156=1 »)
+# jouée jusqu'après le combat : le relevé traverse le combat (adversaire à 1 PV aux deux
+# passages), la carte reprise et la suite de la scène.
+actors
+exit 1 900
+free 600
+actors
+walk 184 192 600
+free 9000
+actors

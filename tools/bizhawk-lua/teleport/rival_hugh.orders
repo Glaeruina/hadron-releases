@@ -1,0 +1,7 @@
+# AJ3 : le rival HUGH (carte 50, condition c), écrit par rival_releve.sh.
+actors
+free 300
+talk HUGH
+free 9000
+actors
+keys 120 -

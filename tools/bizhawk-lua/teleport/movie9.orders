@@ -1,0 +1,21 @@
+# 12.6, F1 : le film n° 6 dans l'histoire (PlayMovie 4, état du jeu 0x11, MOV005), all_map001 au
+# jour 9, par le vrai chemin (retours du développeur, 2026-12-09 : téléporté à v7 = 130, les
+# hors-la-loi n'étaient pas en place). Posé sur all_map000 (v7 = 100), le héros entre à pied par le
+# passage n° 1 : la scène d'arrivée (JumpOnce) place les compagnons et pose v7 = 120 ; il descend
+# vers le hors-la-loi de la rue (W_HANZAI, n° 8 du script, en 384, 432) et lui parle : le combat
+# cmd043 (l'adversaire à 1 PV), puis la scène qui range le héros et ses compagnons dans la rue et
+# pose v7 = 130 ; la bande du film (zone n° 12 : x 152 à 160, y 408 à 448 ; boîte du héros : 16 × 16
+# px au-dessus des pieds) est à gauche dans cette rue. La question (A : la première réponse), le
+# film (sans bouton), puis le combat de rue contre les hors-la-loi (cmd053 : son départ, son décompte).
+actors
+exit 1 900
+free 3000
+actors
+talk W_HANZAI
+fight 20000
+actors
+walk 144 440 600
+until 17 12000
+until 1 6000
+fight 8000
+actors

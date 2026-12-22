@@ -1,0 +1,25 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <!-- Outil externe pour BizHawk 2.11 (.NET Framework 4.8, comme EmuHawk) : la carte de
+       couverture (tools/bizhawk-coverage/README.md). Les références viennent de l'installation
+       de BizHawk, elles ne sont pas recopiées à côté de l'outil. -->
+  <PropertyGroup>
+    <TargetFramework>net48</TargetFramework>
+    <OutputType>Library</OutputType>
+    <UseWindowsForms>true</UseWindowsForms>
+    <LangVersion>latest</LangVersion>
+    <Nullable>disable</Nullable>
+    <BizHawk>C:\Emulators\BizHawk</BizHawk>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="EmuHawk"><HintPath>$(BizHawk)\EmuHawk.exe</HintPath><Private>false</Private></Reference>
+    <Reference Include="BizHawk.Client.Common"><HintPath>$(BizHawk)\dll\BizHawk.Client.Common.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="BizHawk.Emulation.Common"><HintPath>$(BizHawk)\dll\BizHawk.Emulation.Common.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="BizHawk.Common"><HintPath>$(BizHawk)\dll\BizHawk.Common.dll</HintPath><Private>false</Private></Reference>
+  </ItemGroup>
+  <!-- Après la compilation, l'outil va dans le dossier des outils externes de BizHawk, et
+       BizHawk lui fait confiance (trust.py : sans fenêtre de confirmation au lancement). -->
+  <Target Name="CopyToBizHawk" AfterTargets="Build">
+    <Copy SourceFiles="$(TargetPath)" DestinationFolder="$(BizHawk)\ExternalTools" />
+    <Exec Command="python -I &quot;$(MSBuildProjectDirectory)\trust.py&quot;" />
+  </Target>
+</Project>

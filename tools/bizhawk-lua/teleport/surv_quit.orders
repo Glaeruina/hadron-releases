@@ -1,0 +1,14 @@
+# 12.5, la survie (S1) : posé dans police_ent (carte 24) au jour 21, la variable 0x62 (98) à 1
+# (l'explication déjà entendue), le héros marche dans la zone devant le policier (AreaTrigger
+# n° 10, cases (21, 9), une case de large, deux de haut : la boîte du héros la touche, pieds en (176, 96)), Yes, puis l'écran de l'escalier. HADRON_SURVIVE_WINS combats (adversaire
+# à 1 PV), puis B et A à l'escalier : l'abandon, et le retour sur la carte. HADRON_ONE_HP=ours :
+# une défaite au premier combat.
+actors
+free 300
+walk 176 96 900
+keys 20 Up
+keys 4 -
+keys 2 A
+fight 60000
+actors
+keys 60 -

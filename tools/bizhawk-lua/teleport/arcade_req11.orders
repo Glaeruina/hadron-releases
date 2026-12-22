@@ -1,0 +1,10 @@
+# 12.5, l'arcade (A1, exploration) : la borne de gauche (AreaTrigger n° 37, cases (10, 20) :
+# StartRequest11, état du jeu 0x2F, UpperLoopB demande 0xB, rôle [INCONNU]). Posé dans
+# sta_ac_room au jour 10, le héros y marche, les répliques, Yes, puis on regarde.
+actors
+free 300
+walk 88 176 600
+mash 160
+shot after_mash
+keys 600 -
+shot after_wait

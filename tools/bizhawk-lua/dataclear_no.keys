@@ -1,0 +1,23 @@
+# Écran d'effacement des données (DataClearScreenRun), partie a : depuis l'allumage, avec la partie
+# de rom/cra-usa.sav (copie, dossier SaveRAM à soi) ; « appuie », Battle Data (bas ×3), Options (droite),
+# A : le sous-menu ; bas ×2 (l'effacement), A : l'écran ; B : non, retour au titre.
+900;A
+904;
+1100;Down
+1104;
+1160;Down
+1164;
+1220;Down
+1224;
+1300;Right
+1304;
+1360;A
+1364;
+1500;Down
+1504;
+1560;Down
+1564;
+1640;A
+1644;
+2000;B
+2004;

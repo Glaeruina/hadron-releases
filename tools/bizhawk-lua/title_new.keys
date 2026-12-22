@@ -1,0 +1,15 @@
+# Phase 11, écran-titre, partie a (EXP-068) : le titre sans partie sauvée (dossier SaveRAM vide),
+# depuis l'allumage ; title_film.lua. Tout arrive 8 images plus tard qu'avec une partie (le titre à
+# 652). Seul Story est permis : le curseur ne bouge pas, sans son.
+900;A
+904;
+1100;Down
+1104;
+1160;Up
+1164;
+1220;Right
+1224;
+1280;Left
+1284;
+1340;B
+1344;

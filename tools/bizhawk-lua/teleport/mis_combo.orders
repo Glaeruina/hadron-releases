@@ -1,0 +1,12 @@
+# 12.5, M1 : la mission à Robo complet imposé (groupe 4, rang 1 : sub_combo001, « 200 or more
+# combos » : SF_01, gun001, bomb001, pod001, leg001), donnée par BOYC dans le petit parc (park_S ; ici le
+# jour 10). Posé dans all_map000, le héros entre à pied par le passage n° 8 ; parler, Yes,
+# l'écran d'avant-combat, le combat (adversaire à 1 PV), le retour.
+actors
+exit 8 1500
+free 600
+actors
+talk BOYC
+free 9000
+actors
+keys 120 -

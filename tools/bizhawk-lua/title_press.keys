@@ -1,0 +1,6 @@
+# Phase 11, écran-titre, partie d2c (EXP-068) : A pendant que « Touch to Start!! » est montré
+# (la séquence 5 du bloc « appuie », 45 images visible, 45 vide, depuis le premier tour à 664 :
+# visible de 844 à 888) ; title_film.lua, depuis l'allumage. Après l'appui, la cellule 5 n'est
+# plus dessinée (TitlePressDrawCells).
+865;A
+869;

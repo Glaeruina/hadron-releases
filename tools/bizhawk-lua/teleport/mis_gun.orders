@@ -1,0 +1,12 @@
+# 12.5, M1 : la mission à pistolet imposé (groupe 1, rang 1 : sub_gun002, « Slide Gun », gun060),
+# donnée par BOY (n° 11 du tableau, en (176, 144)) dans la cour de l'école (sc_A_ground00, à partir du jour 8 ; ici le jour 10).
+# Posé dans all_map000, le héros entre à pied par le passage n° 4 ; parler, Yes, l'écran
+# d'avant-combat, le combat (adversaire à 1 PV), le retour et la récompense.
+actors
+exit 4 1500
+free 600
+actors
+talk #11
+free 9000
+actors
+keys 120 -

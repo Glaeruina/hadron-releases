@@ -1,0 +1,64 @@
+# Phase 11, étape 11.4 (EXP-070, retours du développeur, 2026-12-02) : le combat libre de boyc
+# (n° 20, eve_freebattle01), quitté sans combattre. Depuis explo-map.State.
+# Comme npc_lose.keys jusqu'au menu d'avant-combat (No à la proposition ; on reparle, Yes ;
+# Enemy, une fiche, la suivante ; Garage aller-retour) ; puis B (Quit the battle?) et A (Yes) :
+# la carte. Ce que la scène joue au retour ; puis on reparle à boyc (A à 3700).
+10;Left
+90;
+100;Up
+180;A
+184;
+260;A
+264;
+340;A
+344;
+380;Down
+384;
+420;A
+424;
+600;A
+604;
+680;A
+684;
+760;A
+764;
+840;A
+844;
+920;A
+924;
+1000;A
+1004;
+1080;A
+1084;
+1160;A
+1164;
+1240;A
+1244;
+1320;A
+1324;
+1400;A
+1404;
+1520;Right
+1524;
+1580;A
+1584;
+1720;A
+1724;
+1820;Down
+1824;
+1920;B
+1924;
+2020;B
+2024;
+2180;Left
+2184;
+2220;A
+2224;
+2520;B
+2524;
+2820;B
+2824;
+2880;A
+2884;
+3700;A
+3704;

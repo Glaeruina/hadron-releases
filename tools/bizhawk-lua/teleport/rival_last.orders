@@ -1,0 +1,12 @@
+# AJ3 : le rival LAST (carte 68, condition -), écrit par rival_releve.sh.
+actors
+free 300
+walk 144 260 900
+walk 144 140 900
+exit 1 1500
+free 600
+actors
+walk 72 176 900
+free 9000
+actors
+keys 120 -

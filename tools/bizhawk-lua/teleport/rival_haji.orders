@@ -1,0 +1,7 @@
+# AJ3 : le rival HAJI (carte 16, condition -), écrit par rival_releve.sh.
+actors
+free 300
+walk 136 224 900
+free 9000
+actors
+keys 120 -

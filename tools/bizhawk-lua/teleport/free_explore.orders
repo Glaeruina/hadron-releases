@@ -1,0 +1,43 @@
+# 12.5, le combat libre de la borne (exploration) : la borne de gauche de sta_ac_room au jour 10
+# (AreaTrigger n° 37 : StartRequest11, état du jeu 0x2F, UpperLoopB demande 0xB). Le héros y
+# marche, Yes, le choix de l'arène (droite : Basic Arena, A), l'écran FREE BATTLE (Start), un
+# peu de combat (règles sys_free : KO interdit, pas de limite de temps), le menu de pause et son
+# Quit, puis ce qui revient et ce que B y fait, une photo à chaque étape.
+actors
+free 300
+walk 88 176 600
+fight 2000
+shot arena
+keys 4 Right
+keys 40 -
+keys 4 A
+keys 200 -
+shot cpu
+keys 4 Start
+fight 1500
+shot fight
+keys 2 Start
+keys 90 -
+shot pause
+keys 2 Up
+keys 30 -
+shot pause_up
+keys 2 A
+keys 60 -
+shot quit_ask
+keys 2 A
+keys 60 -
+shot quit_a
+keys 300 -
+shot after_quit
+keys 4 B
+keys 200 -
+shot after_b
+keys 4 B
+keys 200 -
+shot after_b2
+keys 4 A
+keys 300 -
+shot after_b2_a
+free 600
+actors

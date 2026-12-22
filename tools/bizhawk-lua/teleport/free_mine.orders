@@ -1,0 +1,51 @@
+# 12.5, le combat libre de la borne (L3d) : MY ROBO change de jambes, puis se bat. À lancer avec
+# deux jambes débloquées dans la partie du relevé : HADRON_POKE="1CB=0F,1CC=0F" (les lignes 1 et
+# 2 du catalogue des jambes : leg003 et leg006, dans l'onglet 1, celui de leg001 que l'on porte ;
+# contenu des listes : cargo test -p hadron-assets --test tests kiosk::the_part_lists -- --ignored
+# --nocapture).
+# Basic Arena (droite, A), l'écran FREE BATTLE, R (MY ROBO), quatre fois bas (les jambes), A (la
+# liste s'ouvre sur leg001, ligne 4), deux fois haut (leg006, ligne 2), A (posée), Start, un
+# combat court, le menu de pause (Start), haut (Quit), A, A : la carte.
+actors
+free 300
+walk 88 176 600
+fight 2000
+keys 30 -
+keys 4 Right
+keys 40 -
+keys 4 A
+keys 200 -
+keys 4 R
+keys 90 -
+keys 4 Down
+keys 20 -
+keys 4 Down
+keys 20 -
+keys 4 Down
+keys 20 -
+keys 4 Down
+keys 20 -
+shot my_side
+keys 4 A
+keys 140 -
+keys 4 Up
+keys 40 -
+keys 4 Up
+keys 40 -
+shot my_legs
+keys 4 A
+keys 160 -
+shot after_my_legs
+keys 4 Start
+fight 500
+keys 2 Start
+keys 90 -
+shot pause
+keys 2 Up
+keys 30 -
+keys 2 A
+keys 60 -
+keys 2 A
+free 900
+actors
+keys 60 -

@@ -1,0 +1,11 @@
+# 12.4 par commande : Saki sur ship_deck au jour 15 (v7 = 110) : répliques, le film 3, puis
+# Bg3AutoScroll (la mer qui défile seule). Posé dans le couloir (ship_passage), le héros entre à
+# pied par le passage n° 0 (les cellules animées du pont partent ainsi du chargement, pas d'une
+# photo) ; parler, puis laisser jouer (A aux répliques).
+actors
+exit 0 900
+free 3000
+actors
+talk SAKI
+free 9000
+actors

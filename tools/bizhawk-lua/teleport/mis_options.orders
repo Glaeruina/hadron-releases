@@ -1,0 +1,34 @@
+# M6-c0, lot d : la mission de mis_pause (jour 10, carte 3) avec les réglages de System : les
+# touches en TYPE-B (HADRON_POKE -22B3=1) et la caméra REAR (-22B1=7). Le combat commence vers
+# l'image 2 200 ; Select deux fois (vue de dessus, puis REAR), la croix et les quatre boutons un
+# par un, le menu de pause (bas, A, B, haut, A), puis le pilote jusqu'au retour sur la carte.
+actors
+exit 7 1500
+free 600
+actors
+talk WOMANB
+free 1840
+keys 30 Up
+keys 2 Select
+keys 40 Left
+keys 2 Select
+keys 40 Right
+keys 2 A
+keys 20 -
+keys 2 Y
+keys 20 -
+keys 2 Start
+keys 90 -
+keys 2 Down
+keys 30 -
+keys 2 A
+keys 150 -
+keys 2 B
+keys 90 -
+keys 2 Up
+keys 30 -
+keys 2 A
+keys 60 -
+free 9000
+actors
+keys 120 -

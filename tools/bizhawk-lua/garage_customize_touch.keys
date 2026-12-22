@@ -1,0 +1,43 @@
+# Phase 11, étape 11.3, Garage, G2 partie a (EXP-067) : le stylet dans Customize, en complément
+# de garage_customize.keys. Format de screens.lua ; garage_film.lua, sauvegarde du développeur.
+# Depuis explo-map.State.
+#
+# Le menu de la carte (X), A sur Garage, A sur l'entrée 0 : la liste des corps (13 onglets).
+20;X
+26;
+200;A
+204;
+500;A
+504;
+# La barre des onglets (GaragePageBarTouchedIndex : y de 0 à 24 ; l'onglet courant fait 32
+# pixels, les autres 8) : depuis l'onglet 1, x = 44 (onglet 2) ; depuis 2, x = 100 (onglet 9) ;
+# depuis 9, x = 20 (onglet 2).
+620;Touch@44@10
+626;
+680;Touch@100@10
+686;
+740;Touch@20@10
+746;
+# Le stylet tenu 80 images sur la barre (x = 60 : l'onglet 4, qui devient le courant).
+800;Touch@60@10
+880;
+# La flèche droite tenue 140 images, puis la gauche 100 (répétition au stylet).
+960;Touch@240@92
+1100;
+1160;Touch@16@92
+1260;
+# Une ligne tenue 60 images.
+1320;Touch@128@92
+1380;
+# B : le menu. Le stylet sur l'entrée 2 (la bombe) de la liste du menu, deux fois.
+1460;B
+1464;
+1620;Touch@16@104
+1626;
+1680;Touch@16@104
+1686;
+# B (la liste des bombes, si le second toucher l'a ouverte ; sinon sortie), puis B.
+1900;B
+1904;
+2100;B
+2104;

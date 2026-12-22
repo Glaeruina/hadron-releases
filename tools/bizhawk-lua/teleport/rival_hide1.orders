@@ -1,0 +1,10 @@
+# AJ3 : le rival SBOY (carte 9, condition -), écrit par rival_releve.sh.
+actors
+free 300
+exit 0 1500
+keys 150 -
+actors
+talk SBOY
+free 9000
+actors
+keys 120 -

@@ -1,0 +1,10 @@
+# AJ3 : le rival #4 (carte 44, condition -), écrit par rival_releve.sh.
+actors
+free 300
+exit 2 1500
+keys 150 -
+actors
+talk #4
+free 9000
+actors
+keys 120 -

@@ -1,0 +1,11 @@
+# M6-c0, lot b : l'allumage avec une puce abîmée (les deux copies du bloc de partie au CRC faux :
+# HADRON_RELEVE_SAVE), par dataclear_releve.sh : les logos, l'écran d'erreur (genre 1), A, l'écran
+# d'effacement imposé (A au message, l'effacement, A), puis le titre. Format de screens.lua.
+1300;A
+1304;
+1700;A
+1704;
+2500;A
+2504;
+2800;A
+2804;

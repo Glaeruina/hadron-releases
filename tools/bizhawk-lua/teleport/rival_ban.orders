@@ -1,0 +1,7 @@
+# AJ3 : le rival BAN (carte 19, condition 3), écrit par rival_releve.sh.
+actors
+free 300
+talk BAN
+free 9000
+actors
+keys 120 -

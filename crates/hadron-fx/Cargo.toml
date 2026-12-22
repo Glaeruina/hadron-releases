@@ -1,0 +1,24 @@
+[package]
+name = "hadron-fx"
+version = "0.1.0"
+edition.workspace = true
+license.workspace = true
+# Les fichiers de `tests/` ne sont plus chacun un programme : `tests/main.rs` les rassemble.
+autotests = false
+
+# Aucun exemple de code testé dans les commentaires : sans cela, `cargo test` recompile la
+# crate pour en chercher (plus d'une minute de perdue sur l'espace de travail).
+[lib]
+doctest = false
+
+[[test]]
+name = "tests"
+path = "tests/main.rs"
+
+[dependencies]
+
+[lints]
+workspace = true
+
+[dev-dependencies]
+hadron-rom = { version = "0.1.0", path = "../hadron-rom" }

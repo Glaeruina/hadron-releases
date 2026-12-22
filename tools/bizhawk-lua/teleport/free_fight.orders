@@ -1,0 +1,26 @@
+# 12.5, le combat libre de la borne (L1) : la borne de gauche de sta_ac_room au jour 10, Yes,
+# Basic Arena (droite, A), l'écran FREE BATTLE tel qu'il s'ouvre (Start), le combat (règles
+# sys_free : KO interdit, pas de limite de temps ; HADRON_ONE_HP=none), puis le menu de pause
+# (Start), haut (la liste fait le tour : Quit), A (« Quit battle? », curseur sur Yes), A : la carte.
+actors
+free 300
+walk 88 176 600
+fight 2000
+keys 30 -
+keys 4 Right
+keys 40 -
+keys 4 A
+keys 200 -
+keys 4 Start
+fight 1500
+keys 2 Start
+keys 90 -
+shot pause
+keys 2 Up
+keys 30 -
+keys 2 A
+keys 60 -
+keys 2 A
+free 900
+actors
+keys 60 -

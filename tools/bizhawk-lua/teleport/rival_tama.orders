@@ -1,0 +1,12 @@
+# AJ3 : le rival TAMA_B (carte 39, condition 6), écrit par rival_releve.sh.
+actors
+free 300
+exit 0 1500
+free 600
+exit 1 1500
+free 600
+actors
+walk 184 208 900
+free 9000
+actors
+keys 120 -

@@ -1,0 +1,29 @@
+[package]
+name = "hadron-audio"
+version = "0.1.0"
+edition.workspace = true
+license.workspace = true
+# Les fichiers de `tests/` ne sont pas chacun un programme : `tests/main.rs` les rassemble.
+autotests = false
+description = "Le pilote son de l'ARM7 et la puce son de la DS, en logiciel (ADR-0013) : sans dépendance système."
+
+# Aucun exemple de code testé dans les commentaires : sans cela, `cargo test` recompile la
+# crate pour en chercher (plus d'une minute de perdue sur l'espace de travail).
+[lib]
+doctest = false
+
+[[test]]
+name = "tests"
+path = "tests/main.rs"
+
+# Au plus `hadron-formats` en plus (ADR-0013) : les banques d'instruments et les ondes.
+[dependencies]
+hadron-formats = { path = "../hadron-formats" }
+thiserror = "2.0.21"
+
+# Les tests seulement : lire les partitions dans la ROM.
+[dev-dependencies]
+hadron-rom = { path = "../hadron-rom" }
+
+[lints]
+workspace = true

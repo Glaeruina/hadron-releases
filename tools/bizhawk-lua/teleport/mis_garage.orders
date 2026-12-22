@@ -1,0 +1,51 @@
+# 12.5, M5 : le filtre des pièces dans le Garage d'avant-combat d'une mission, sur la mission de
+# mis_gun (sub_gun002, pistolet imposé gun060 ; BOY n° 11 dans sc_A_ground00, jour 10,
+# all_map000, HADRON_POKE=13E=B). Comme mis_ready, mais la liste du pistolet est parcourue
+# onglet par onglet (gauche, dix fois : les pistolets possédés mais interdits), avec un A sur une
+# ligne d'un autre onglet (une pièce interdite se laisse-t-elle poser ?), puis B, B, Battle.
+actors
+exit 4 1500
+free 600
+actors
+talk #11
+ready 3000
+keys 180 -
+keys 2 A
+keys 300 -
+keys 2 Down
+keys 40 -
+keys 2 A
+keys 200 -
+keys 2 Left
+keys 60 -
+keys 2 A
+keys 90 -
+keys 2 Left
+keys 60 -
+keys 2 Left
+keys 60 -
+keys 2 Left
+keys 60 -
+keys 2 Left
+keys 60 -
+keys 2 Left
+keys 60 -
+keys 2 Left
+keys 60 -
+keys 2 Left
+keys 60 -
+keys 2 Left
+keys 60 -
+keys 2 Left
+keys 60 -
+keys 2 Right
+keys 60 -
+keys 2 Right
+keys 60 -
+keys 2 B
+keys 200 -
+keys 2 B
+keys 300 -
+free 9000
+actors
+keys 120 -

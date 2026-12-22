@@ -1,0 +1,16 @@
+# M6-c0, lot b : la première sauvegarde d'une partie (état 0, HADRON_POKE="14=00") : les trois
+# écritures l'une après l'autre (blocs E600, système, partie), leur durée. Le menu (X), un cran à
+# gauche (Save), A, Yes, A ferme « Save complete. », B ferme la roue.
+keys 30 -
+keys 6 X
+keys 60 -
+keys 4 Left
+keys 50 -
+keys 4 A
+keys 140 -
+keys 4 A
+keys 900 -
+keys 4 A
+keys 120 -
+keys 4 B
+keys 100 -

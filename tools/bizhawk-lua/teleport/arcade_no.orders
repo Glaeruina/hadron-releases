@@ -1,0 +1,14 @@
+# 12.5, l'arcade (A1) : le refus. Comme arcade_win.orders jusqu'à la question « Would you like to
+# try the arcade-battle challenge? » ; la boîte Yes / No s'ouvre vers l'image 205 du pilote (A à
+# 199 finit la réplique ; celui de 215 répondait Yes) : Bas, puis A (No), et le retour du héros libre.
+actors
+free 300
+walk 168 176 600
+mash 120
+keys 6 -
+keys 2 Down
+keys 8 -
+keys 2 A
+free 1200
+actors
+keys 60 -

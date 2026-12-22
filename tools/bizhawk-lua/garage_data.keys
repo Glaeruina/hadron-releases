@@ -1,0 +1,194 @@
+# Phase 11, étape 11.3, Garage, G4 partie a (EXP-067) : le film de Load / Save Garage Data.
+# Format de screens.lua ; garage_film.lua (sauvegarde du développeur). Depuis explo-map.State,
+# comme garage_menu.keys. Coordonnées du stylet relevées sur les passages d'essai (data_look*).
+#
+# Le menu de la carte (X) ; la roue est déjà sur Garage : A. Le Garage est prêt vers l'image 280.
+20;X
+26;
+200;A
+204;
+# La colonne Load/Save (la 4e), l'entrée Save.
+600;Right
+604;
+660;Right
+664;
+720;Right
+724;
+800;Down
+804;
+# 1. Save : la liste (prête vers 1050), la croix (bas en boucle ? pages), puis le stylet sur
+# une ligne, sur les deux flèches, et sur la ligne courante (agit : le clavier).
+900;A
+904;
+1100;Down
+1104;
+1160;Down
+1164;
+1220;Down
+1224;
+1280;Down
+1284;
+1340;Up
+1344;
+1400;Right
+1404;
+1460;Left
+1464;
+1520;Right
+1524;
+1580;Touch@128@64
+1586;
+1640;Touch@244@92
+1646;
+1700;Touch@12@92
+1706;
+1760;Touch@128@64
+1766;
+# Le clavier (prêt ≈ 160 images plus tard) : B tenu (efface, répétition), Start (la question),
+# No par la croix et A (retour au clavier) ; la croix aux bords et tenue (le bas mène aux
+# boutons Back et Confirm : A sur Back ferme le clavier, puis A le rouvre).
+2060;B
+2120;
+2160;Start
+2164;
+2260;Left
+2264;
+2320;A
+2324;
+2460;Up
+2464;
+2520;Left
+2524;
+2580;Right
+2680;
+2720;Down
+2800;
+2860;A
+2864;
+3060;A
+3064;
+# A tape, R et L changent d'onglet (trois onglets : R trois fois, puis L) ; A tenu (limite).
+3260;A
+3264;
+3300;R
+3304;
+3360;A
+3364;
+3400;R
+3404;
+3460;A
+3464;
+3500;R
+3504;
+3560;A
+3564;
+3600;L
+3604;
+3660;A
+3664;
+3720;A
+3920;
+# Le stylet : l'onglet « a », une lettre, Backspace ; X, Y, Select.
+3960;Touch@60@43
+3966;
+4020;Touch@82@91
+4026;
+4080;Touch@207@38
+4086;
+4140;X
+4144;
+4200;Y
+4204;
+4260;Select
+4264;
+# Le bouton Confirm touché (la question), puis A (Yes) : écrit, retour au menu.
+4320;Touch@185@178
+4326;
+4420;A
+4424;
+# 2. Save encore, sur la ligne où la liste s'ouvre : le nom vidé (B un par un), Start à vide
+# (« Please enter a name. »), A (Continue), B à vide (le curseur sur Back), le bouton Back
+# touché (le clavier se ferme), B dans la liste (le menu).
+4700;A
+4704;
+4900;A
+4904;
+5100;B
+5104;
+5130;B
+5134;
+5160;B
+5164;
+5190;B
+5194;
+5220;B
+5224;
+5250;B
+5254;
+5280;B
+5284;
+5310;B
+5314;
+5360;Start
+5364;
+5460;A
+5464;
+5560;B
+5564;
+5620;Touch@115@178
+5626;
+5860;B
+5864;
+# 3. Load (l'entrée du haut) : la liste, la croix et les pages, la question annulée par B, puis
+# No ; la page 2 par la flèche touchée, une ligne touchée deux fois (la question), Yes touché :
+# un emplacement par défaut chargé.
+6060;Up
+6064;
+6160;A
+6164;
+6360;Right
+6364;
+6420;Down
+6424;
+6480;Up
+6484;
+6540;Left
+6544;
+6600;Down
+6604;
+6660;A
+6664;
+6760;B
+6764;
+6860;A
+6864;
+6920;Left
+6924;
+6980;A
+6984;
+7080;Touch@244@92
+7086;
+7140;Touch@128@36
+7146;
+7200;Touch@128@36
+7206;
+7300;Touch@175@135
+7306;
+# 4. Load encore : B dans la liste, puis l'emplacement écrit en 1 (page 2, ligne 2), Yes ; B
+# quitte le Garage.
+7560;A
+7564;
+7760;B
+7764;
+8000;A
+8004;
+8200;Right
+8204;
+8260;Down
+8264;
+8320;A
+8324;
+8420;A
+8424;
+8700;B
+8704;

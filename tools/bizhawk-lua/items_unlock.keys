@@ -1,0 +1,94 @@
+# Phase 11, étape 11.3, Items, partie a (EXP-067) : le film de l'écran Items, tous les objets
+# possédés (items_film.lua avec HADRON_UNLOCK=1, dans la mémoire de l'émulateur seulement) :
+# le défilement de la liste, sa barre, ses flèches, chaque modèle. Format de screens.lua.
+#
+# Le menu de la carte (X), deux crans à droite, A : l'écran vers l'image 280.
+20;X
+26;
+80;Right
+84;
+120;Right
+124;
+160;A
+164;
+# Bas toutes les 50 images, 31 fois (30 lignes au catalogue : la dernière boucle sur la première).
+400;Down
+404;
+450;Down
+454;
+500;Down
+504;
+550;Down
+554;
+600;Down
+604;
+650;Down
+654;
+700;Down
+704;
+750;Down
+754;
+800;Down
+804;
+850;Down
+854;
+900;Down
+904;
+950;Down
+954;
+1000;Down
+1004;
+1050;Down
+1054;
+1100;Down
+1104;
+1150;Down
+1154;
+1200;Down
+1204;
+1250;Down
+1254;
+1300;Down
+1304;
+1350;Down
+1354;
+1400;Down
+1404;
+1450;Down
+1454;
+1500;Down
+1504;
+1550;Down
+1554;
+1600;Down
+1604;
+1650;Down
+1654;
+1700;Down
+1704;
+1750;Down
+1754;
+1800;Down
+1804;
+1850;Down
+1854;
+1900;Down
+1904;
+# Haut, haut : le premier, puis la boucle vers le dernier (saut du défilement).
+2000;Up
+2004;
+2050;Up
+2054;
+# Haut tenu, bas tenu (répétition pendant le défilement).
+2150;Up
+2300;
+2400;Down
+2550;
+# L, R : une page ?
+2600;L
+2604;
+2640;R
+2644;
+# B : sortie.
+2700;B
+2704;

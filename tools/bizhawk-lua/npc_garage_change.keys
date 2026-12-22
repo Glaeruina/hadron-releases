@@ -1,0 +1,54 @@
+# Phase 11, étape 11.4 (EXP-070, retours du développeur, point 1) : une pièce changée au Garage
+# d'avant-combat (bouton Garage) ; la partie est-elle rangée à sa sortie ? Comme npc_win.keys
+# jusqu'à la page Enemy fermée ; puis A (Garage), bas (Gun), A (sa liste), bas et A trois fois
+# (la première pièce possédée posée), B, B (l'écran), Start (le combat).
+10;Left
+90;
+100;Up
+180;A
+180;A
+184;
+260;A
+264;
+340;A
+344;
+420;A
+424;
+500;A
+504;
+580;A
+584;
+660;A
+664;
+740;A
+744;
+820;A
+824;
+900;A
+904;
+980;A
+984;
+1100;A
+1104;
+1300;Down
+1304;
+1360;A
+1364;
+1480;Down
+1484;
+1520;A
+1524;
+1580;Down
+1584;
+1620;A
+1624;
+1680;Down
+1684;
+1720;A
+1724;
+1820;B
+1824;
+1960;B
+1964;
+2160;Start
+2164;

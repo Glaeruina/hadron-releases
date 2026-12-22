@@ -1,0 +1,12 @@
+# AJ3 : le rival CHEF (carte 15, condition -), écrit par rival_releve.sh.
+actors
+free 300
+walk 176 240 900
+walk 280 240 900
+walk 280 144 900
+walk 272 136 900
+keys 20 Up
+mash 600
+free 9000
+actors
+keys 120 -

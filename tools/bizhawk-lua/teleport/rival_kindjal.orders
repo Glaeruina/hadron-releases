@@ -1,0 +1,11 @@
+# AJ3 : le rival KINDJAL (carte 65, condition 18), écrit par rival_releve.sh.
+actors
+free 300
+walk 256 100 900
+exit 3 1500
+free 600
+actors
+walk 104 192 900
+free 9000
+actors
+keys 120 -

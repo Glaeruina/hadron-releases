@@ -1,0 +1,56 @@
+# 12.5, le combat libre de la borne (L3b) : l'écran FREE BATTLE au stylet. La borne de gauche
+# de sta_ac_room au jour 10, Yes, Random Select (A), puis sur l'écran FREE BATTLE : les rangées
+# POW, RNG et OPR touchées (chacune avance son réglage), CPU OFF, la rangée RNG refusée (CPU
+# éteint), CPU ON, R MY ROBO, le bouton CPU OFF absent (rien), R CPU ROBO, un toucher hors de
+# tout, START Battle ; un court combat, le menu de pause, Back to Customization ; EXIT au
+# stylet ; B, A : la carte.
+actors
+free 300
+walk 88 176 600
+fight 2000
+keys 30 -
+keys 4 A
+keys 300 -
+shot setup
+keys 4 Touch@48@118
+keys 40 -
+keys 4 Touch@48@138
+keys 40 -
+keys 4 Touch@52@162
+keys 40 -
+keys 4 Touch@72@182
+keys 60 -
+shot cpu_off
+keys 4 Touch@48@138
+keys 40 -
+keys 4 Touch@72@182
+keys 60 -
+keys 4 Touch@216@182
+keys 90 -
+shot my_robo
+keys 4 Touch@72@182
+keys 40 -
+keys 4 Touch@216@182
+keys 90 -
+keys 4 Touch@200@100
+keys 30 -
+shot before_start
+keys 4 Touch@144@182
+fight 400
+keys 2 Start
+keys 90 -
+shot pause
+keys 2 Down
+keys 30 -
+keys 2 A
+keys 300 -
+shot back_setup
+keys 4 Touch@16@176
+keys 200 -
+shot back_stage
+keys 4 B
+keys 120 -
+keys 4 A
+free 900
+actors
+keys 60 -

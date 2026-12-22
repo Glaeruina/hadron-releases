@@ -1,0 +1,47 @@
+# Phase 11, étape 11.3, Exit to Title, partie a (EXP-067) : le film d'Exit to Title, ouvert
+# depuis la carte (explo-map.State, ville du parc). Format de screens.lua : « image;touches » à
+# chaque changement, image 1 = première image jouée.
+#
+# Le menu de la carte (X seul), deux crans à gauche (Garage → Save → Exit to Title), A : la
+# liste « Save and quit. » / « Quit without saving. », sans question (code lu en Save, partie b).
+20;X
+26;
+80;Left
+84;
+120;Left
+124;
+170;A
+174;
+# Séance 1 : bas (Quit without saving), A : la question « Are you sure you want to quit without
+# saving? », Yes / No ; bas (No), A : retour à la roue, sur Exit to Title.
+290;Down
+294;
+330;A
+334;
+440;Down
+444;
+480;A
+484;
+# Séance 2 : A, puis B sur la liste (annulable pour Exit to Title) : retour à la roue.
+620;A
+624;
+740;B
+744;
+# Séance 3 : A, bas, A (Quit without saving), puis B sur la question (annulable, choix 8).
+880;A
+884;
+1000;Down
+1004;
+1040;A
+1044;
+1160;B
+1164;
+# Séance 4 : A, bas, A, puis A sur Yes : la fenêtre se ferme, la carte s'éteint, l'écran-titre.
+1300;A
+1304;
+1420;Down
+1424;
+1460;A
+1464;
+1580;A
+1584;

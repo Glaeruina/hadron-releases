@@ -1,0 +1,36 @@
+# 12.6, F1 : le film n° 3 dans l'histoire (PlayMovie 1, état du jeu 0xE, MOV002), neo_labo_A au
+# jour 7 (v7 = 230 ; variable 0x9C = 1 pour la porte, comme labo12 : « 7=230,156=1 »). Posé dans
+# le couloir (neo_passage), le héros entre à pied par le passage n° 1 ; la zone au sol (cases
+# 22-23, 23-24) lance la question (A : la première réponse, v[0x71] = 1), la longue scène, deux
+# PartGive, puis le film. Ses deux boutons (film non sautable) : à l'image 1, glisser vers la
+# droite ; à l'image 0x19, toucher à moins de 32 px de (128, 120) (MoviePlayerStep, code lu).
+actors
+exit 1 900
+free 600
+actors
+walk 184 192 600
+until 14 12000
+keys 60 -
+keys 1 Touch@60@64
+keys 1 Touch@68@64
+keys 1 Touch@76@64
+keys 1 Touch@84@64
+keys 1 Touch@92@64
+keys 1 Touch@100@64
+keys 1 Touch@108@64
+keys 1 Touch@116@64
+keys 1 Touch@124@64
+keys 1 Touch@132@64
+keys 1 Touch@140@64
+keys 1 Touch@148@64
+keys 1 Touch@156@64
+keys 1 Touch@164@64
+keys 1 Touch@172@64
+keys 1 Touch@180@64
+keys 1 Touch@188@64
+keys 1 Touch@196@64
+keys 1 Touch@204@64
+keys 160 -
+keys 8 Touch@128@120
+free 6000
+actors

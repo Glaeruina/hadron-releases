@@ -1,0 +1,12 @@
+# 12.5, l'arcade (A1) : posé dans sta_ac_room (carte 35) au jour 10 (le parcours Lv. 1 seul
+# ouvert : les drapeaux de l'arcade comptés depuis le bit 0), le héros marche dans la zone de la
+# borne de droite (AreaTrigger n° 36, cases (20, 20) : ArcadeRun), Yes, le parcours Lv. 1 et son
+# « OK? Yes », puis les cinq combats (Start à chaque écran d'avant-combat, A aux panneaux) et le
+# retour sur la carte. L'aide du combat selon HADRON_ONE_HP (foe : l'adversaire à 1 PV ; none :
+# les vrais combats).
+actors
+free 300
+walk 168 176 600
+fight 40000
+actors
+keys 60 -

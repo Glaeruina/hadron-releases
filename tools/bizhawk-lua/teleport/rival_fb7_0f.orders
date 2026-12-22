@@ -1,0 +1,7 @@
+# AJ3 : le rival BOYB (carte 7, condition -), écrit par rival_releve.sh.
+actors
+free 300
+talk BOYB
+free 9000
+actors
+keys 120 -

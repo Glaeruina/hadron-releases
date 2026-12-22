@@ -1,0 +1,10 @@
+# 12.5, l'arcade (A1, exploration) : posé dans sta_ac_room (carte 35) au jour 10 (parcours 1 à 3
+# ouverts par le directeur, jours 6, 8, 10), le héros marche dans la zone de la borne de droite
+# (AreaTrigger n° 36, cases (20, 20), ArcadeRun), les répliques, Yes, puis on regarde.
+actors
+free 300
+walk 168 176 600
+mash 160
+shot after_mash
+keys 400 -
+shot after_wait

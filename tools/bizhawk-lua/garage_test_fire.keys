@@ -1,0 +1,67 @@
+# Phase 11, étape 11.3, Garage, G3 partie a (EXP-067) : le film de Test Fire (l'entraînement
+# depuis le Garage, sa sortie par Start, le retour au Garage). Format de screens.lua ;
+# garage_film.lua (sauvegarde du développeur). Depuis explo-map.State, comme garage_menu.keys.
+#
+# Le menu de la carte (X) ; la roue est déjà sur Garage : A. Le Garage est prêt vers l'image 400.
+20;X
+26;
+200;A
+204;
+# 1. R dans la colonne Customize, entrée 0 (sous-menu ouvert) : Test Fire.
+600;R
+604;
+# Le combat (prêt une centaine d'images plus tard) : la droite tenue, un tir (B), un saut (A),
+# puis Start (le quitte).
+1300;Right
+1360;
+1400;B
+1404;
+1460;A
+1464;
+1800;Start
+1804;
+# 2. De retour au Garage (prêt vers 1900) : trois fois le bas (l'entrée 3 est-elle gardée ?),
+# puis le bouton Test Fire touché.
+2000;Down
+2004;
+2060;Down
+2064;
+2120;Down
+2124;
+2600;Touch@224@176
+2604;
+3400;Start
+3404;
+# 3. Deux fois le haut (entrée 1 si l'entrée 3 a été gardée : les guns), la liste (A, ouverte sur
+# Flame Gun), le haut (une ligne « ??? » chez le développeur) et R (rien attendu), le haut
+# (Vertical Gun, possédé, pas porté) et R : Test Fire depuis la liste avec la pièce essayée.
+3600;Up
+3604;
+3660;Up
+3664;
+4200;A
+4204;
+4400;Up
+4404;
+4460;R
+4464;
+4560;Up
+4564;
+4620;R
+4624;
+5400;Start
+5404;
+# 4. De retour dans la liste : l'icône Test Fire du coin touchée.
+5800;Touch@224@8
+5804;
+6600;Start
+6604;
+# 5. B (le menu), la colonne Diorama et R (rien attendu), puis B : la carte.
+7000;B
+7004;
+7200;Right
+7204;
+7300;R
+7304;
+7500;B
+7504;

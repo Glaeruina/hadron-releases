@@ -1,0 +1,61 @@
+# ─────────────────────────────────────────────────────────────
+# Données du jeu : JAMAIS versionnées (copyright Nintendo / Noise)
+# ─────────────────────────────────────────────────────────────
+/rom/
+*.nds
+# Les captures du jeu (tools/showcase/assemble.py) : jamais versionnées ni publiées.
+/docs/images/
+*.srl
+
+# Fichiers extraits, convertis ou dérivés de la ROM
+/extracted/
+/cache/
+/out/
+*.glb
+*.gltf
+*.dae
+
+# Sauvegardes et états d'émulateur (melonDS, DeSmuME, BizHawk…)
+*.sav
+*.dsv
+*.ml[0-9]
+*.ds[0-9]
+*.dst
+/emu/
+
+# Traces brutes enregistrées dans l'émulateur (volumineuses, locales)
+/traces/
+
+# Projet Ghidra : contient du code désassemblé du jeu
+/ghidra-project/
+*.gpr
+*.rep/
+
+# ─────────────────────────────────────────────────────────────
+# Rust
+# ─────────────────────────────────────────────────────────────
+/target/
+/prototypes/target/
+
+# ─────────────────────────────────────────────────────────────
+# Divers
+# ─────────────────────────────────────────────────────────────
+*.log
+.vs/
+.idea/
+Thumbs.db
+
+desktop.ini
+/tools/bizhawk-coverage/bin/
+/tools/bizhawk-coverage/obj/
+/tools/bizhawk-sound/bin/
+/tools/bizhawk-sound/obj/
+/tools/bizhawk-frames/bin/
+/tools/bizhawk-frames/obj/
+
+# Dossiers de sortie des tests lancés depuis une crate (diagnostics : jamais versionnés).
+**/target/
+__pycache__/
+
+# Les paquets du launcher (fabriqués par `release`)
+*.hadron

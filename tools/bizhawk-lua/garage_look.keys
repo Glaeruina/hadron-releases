@@ -1,0 +1,45 @@
+# Phase 11, étape 11.3, Garage, premier regard (EXP-067) : ouvrir le Garage depuis la carte et
+# parcourir ses colonnes, pour voir ses sous-écrans avant le découpage. Format de screens.lua.
+#
+# Le menu de la carte (X) ; la roue est déjà sur Garage : A.
+20;X
+26;
+200;A
+204;
+# Le Garage se charge ; puis les colonnes une par une (droite), 80 images chacune.
+600;Right
+604;
+680;Right
+684;
+760;Right
+764;
+840;Right
+844;
+920;Right
+924;
+1000;Right
+1004;
+# Retour à gauche jusqu'à la première colonne, puis le bas dans son sous-menu.
+1080;Left
+1084;
+1160;Left
+1164;
+1240;Left
+1244;
+1320;Left
+1324;
+1400;Left
+1404;
+1480;Left
+1484;
+1560;Down
+1564;
+1640;Down
+1644;
+1720;Down
+1724;
+# A sur l'entrée choisie, on regarde, puis B.
+1800;A
+1804;
+2200;B
+2204;

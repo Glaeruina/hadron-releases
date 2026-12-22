@@ -1,0 +1,90 @@
+# M6-c0, lot g : le combat libre de la borne avec des pièces et des arènes « Illegal » (la tête de
+# mort, l'icône Chick, le diamant) : le choix de l'arène sur chacune des cinq arènes illégales,
+# puis l'écran FREE BATTLE : des tirages L + bas + A (critère 0x18 : pièces hors règlement), MY
+# ROBO, une pièce illégale prise dans une liste, les deux côtés. La commande : EXP-074, lot g.
+actors
+free 300
+walk 88 176 600
+fight 2000
+keys 60 -
+keys 4 Up
+keys 60 -
+shot stage0
+keys 4 Left
+keys 60 -
+keys 4 Left
+keys 60 -
+keys 4 Up
+keys 60 -
+keys 4 Right
+keys 60 -
+keys 4 Right
+keys 60 -
+keys 4 Up
+keys 60 -
+keys 4 Left
+keys 60 -
+keys 4 Left
+keys 60 -
+shot stage1
+keys 4 Down
+keys 60 -
+keys 4 A
+keys 300 -
+shot setup0
+keys 10 L,Down
+keys 4 L,Down,A
+keys 10 L,Down
+keys 50 -
+shot draw0
+keys 10 L,Down
+keys 4 L,Down,A
+keys 10 L,Down
+keys 50 -
+shot draw1
+keys 10 L,Down
+keys 4 L,Down,A
+keys 10 L,Down
+keys 50 -
+shot draw2
+keys 10 L,Down
+keys 4 L,Down,A
+keys 10 L,Down
+keys 50 -
+shot draw3
+keys 4 R
+keys 120 -
+shot mine0
+keys 4 A
+keys 150 -
+shot list0
+keys 4 Left
+keys 60 -
+shot list1
+keys 4 A
+keys 150 -
+keys 4 Down
+keys 20 -
+keys 4 A
+keys 150 -
+keys 4 Left
+keys 60 -
+keys 4 A
+keys 150 -
+shot mine1
+keys 4 R
+keys 120 -
+shot back0
+keys 10 L,Down
+keys 4 L,Down,A
+keys 10 L,Down
+keys 50 -
+keys 4 B
+keys 240 -
+keys 4 B
+keys 120 -
+keys 4 A
+keys 2 -
+free 900
+actors
+keys 60 -

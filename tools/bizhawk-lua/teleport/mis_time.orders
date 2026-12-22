@@ -1,0 +1,12 @@
+# 12.5, M1 : la mission à temps limité (groupe 3, rang 1 : sub_time60, « Time limit:60sec »),
+# donnée par WOMANB dans general_house09 (à partir du jour 3 ; ici le jour 10). Posé dans
+# all_map003, le héros entre à pied par le passage n° 7 ; parler, Yes, l'écran d'avant-combat,
+# le combat (adversaire à 1 PV), le retour et la récompense.
+actors
+exit 7 1500
+free 600
+actors
+talk WOMANB
+free 9000
+actors
+keys 120 -

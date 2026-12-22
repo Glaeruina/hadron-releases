@@ -1,0 +1,42 @@
+# Phase 11, étape 11.3, Items (EXP-067), retour du panneau : la caméra libre puis un changement
+# d'objet (défaut vu par le développeur : le texte revenait sans son cadre). La sauvegarde du
+# développeur (5 objets). Format de screens.lua ; items_film.lua sans déblocage.
+#
+# Le menu de la carte (X), deux crans à droite, A : l'écran vers l'image 280.
+20;X
+26;
+80;Right
+84;
+120;Right
+124;
+160;A
+164;
+# L : la caméra libre (le panneau glisse dehors) ; bas, le glissement fini : le panneau revient.
+300;L
+304;
+360;Down
+364;
+# X tenu + droite : l'objet tourne (X ouvre aussi la caméra libre) ; puis Y tenu + haut : la
+# caméra se déplace.
+420;X
+424;X,Right
+470;
+500;Y
+504;Y,Up
+540;
+# Bas : le panneau revient.
+560;Down
+564;
+# L, puis bas 8 images plus tard : un changement pendant le glissement.
+620;L
+624;
+628;Down
+632;
+# Le stylet : la caméra libre et l'animation ; puis bas.
+700;Touch
+710;
+760;Down
+764;
+# B : sortie.
+820;B
+824;

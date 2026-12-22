@@ -1,0 +1,22 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <!-- Outil externe pour BizHawk 2.11 (.NET Framework 4.8, comme EmuHawk) : les guets du son
+       (tools/bizhawk-sound/README.md). Même montage que tools/bizhawk-coverage. -->
+  <PropertyGroup>
+    <TargetFramework>net48</TargetFramework>
+    <OutputType>Library</OutputType>
+    <UseWindowsForms>true</UseWindowsForms>
+    <LangVersion>latest</LangVersion>
+    <Nullable>disable</Nullable>
+    <BizHawk>C:\Emulators\BizHawk</BizHawk>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="EmuHawk"><HintPath>$(BizHawk)\EmuHawk.exe</HintPath><Private>false</Private></Reference>
+    <Reference Include="BizHawk.Client.Common"><HintPath>$(BizHawk)\dll\BizHawk.Client.Common.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="BizHawk.Emulation.Common"><HintPath>$(BizHawk)\dll\BizHawk.Emulation.Common.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="BizHawk.Common"><HintPath>$(BizHawk)\dll\BizHawk.Common.dll</HintPath><Private>false</Private></Reference>
+  </ItemGroup>
+  <Target Name="CopyToBizHawk" AfterTargets="Build">
+    <Copy SourceFiles="$(TargetPath)" DestinationFolder="$(BizHawk)\ExternalTools" />
+    <Exec Command="python -I &quot;$(MSBuildProjectDirectory)\..\bizhawk-coverage\trust.py&quot; HadronSound.dll" />
+  </Target>
+</Project>

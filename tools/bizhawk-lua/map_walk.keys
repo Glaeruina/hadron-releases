@@ -1,0 +1,117 @@
+# Phase 11, étape 11.1a : le film de la carte (explo-map.State, ville du parc).
+# Format de screens.lua : « image;touches » à chaque changement, image 1 = première image jouée.
+# Pas plus de 60 images par direction, puis retour : on reste sur cette carte (le parc, au nord,
+# en est une autre).
+# Repos, puis les quatre directions, aller et retour.
+30;Right
+90;
+110;Left
+170;
+190;Up
+230;
+250;Down
+290;
+310;Down
+350;
+370;Up
+410;
+# Diagonales.
+430;Right,Up
+470;
+490;Left,Down
+530;
+# B tenu en marchant (course ?).
+550;Left,B
+610;
+630;Right,B
+690;
+# Le menu : ouverture, la croix dans tous les sens, fermeture.
+710;X
+714;
+770;Right
+774;
+800;Right
+804;
+830;Right
+834;
+860;Right
+864;
+890;Right
+894;
+920;Right
+924;
+950;Right
+954;
+980;Right
+984;
+1010;Left
+1014;
+1040;Left
+1044;
+1070;Up
+1074;
+1100;Down
+1104;
+# Flèche tenue : la couronne tourne sans s'arrêter (vu au premier relevé).
+1110;Right
+1140;
+1160;B
+1164;
+# B pendant l'animation d'ouverture : ignoré (vu au premier relevé), puis fermeture.
+1220;X
+1224;
+1226;B
+1230;
+1280;B
+1284;
+# Ouvert en marchant.
+1340;Right
+1355;Right,X
+1359;Right
+1370;
+1430;B
+1434;
+# Contre les murs (EXP-065, partie c : grille attr, H-073) : vers le bas jusqu'au toit d'une
+# maison, à gauche, de nouveau vers le bas jusqu'au mur du bas, à droite le long du mur, puis
+# une diagonale dans un coin.
+1480;Down
+1600;
+1620;Left
+1700;
+1720;Down
+1800;
+1820;Right
+1980;
+2000;Up
+2040;
+2060;Right,Down
+2120;
+# Vers le socle d'un lampadaire (2 × 2 cases), pour le glissement le long d'un obstacle.
+2140;Up
+2186;
+2200;Left
+2260;
+2280;Up
+2320;
+# Le vieil homme (MAN, solide) se tient en (304, 256) : une case à droite, il bloque (collision
+# entre personnages). Puis, plus bas, balayage du pied gauche d'une maison (x 312 à 319,
+# y 288 à 303) : une case à droite et une montée, deux fois ; à x = 304, le toit arrête ;
+# à x = 320, le pied ne bloque qu'à moitié : glissement de 8 px à droite.
+2340;Right
+2346;
+2360;Down
+2400;
+2420;Right
+2426;
+2440;Up
+2480;
+2490;Down
+2530;
+2540;Right
+2546;
+2560;Up
+2577;
+# Le glissement commence vers 2576 ; relâché tout de suite : la porte de la maison est juste
+# au-dessus (y passé 310 : on entre, autre carte, Phase 12).
+2600;Down
+2640;

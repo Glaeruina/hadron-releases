@@ -1,0 +1,10 @@
+# M6-c0, lot c : le combat contre cmd046 au jour 8 (m_room_B, v7 = 280, la Fusion débloquée), qui
+# lance sa Fusion pure quand nous sommes sous 70 % de nos PV : sa fin de Fusion (SB_OFF) et notre
+# toucher pendant un vol (corps LT_01, HADRON_AIR_TOUCH=1). Le héros marche jusqu'à la zone (cases
+# 0x0C, 0x13) qui lance la scène.
+actors
+free 600
+walk 104 160 900
+free 40000
+actors
+keys 120 -

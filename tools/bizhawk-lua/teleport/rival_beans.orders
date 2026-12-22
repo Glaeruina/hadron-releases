@@ -1,0 +1,10 @@
+# AJ3 : le rival BEANS (carte 58, condition -), écrit par rival_releve.sh.
+actors
+free 300
+walk 48 296 900
+keys 20 Up
+keys 4 -
+keys 2 A
+free 9000
+actors
+keys 120 -

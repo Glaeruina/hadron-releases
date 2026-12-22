@@ -1,0 +1,24 @@
+[package]
+name = "hadron-cli"
+version = "0.1.0"
+edition.workspace = true
+license.workspace = true
+
+# Le package s'appelle `hadron-cli`, mais l'exécutable produit s'appelle `hadron`.
+[[bin]]
+name = "hadron"
+path = "src/main.rs"
+
+[dependencies]
+anyhow = "1.0.104"
+clap = { version = "4.6.7", features = ["derive"] }
+hadron-assets = { version = "0.1.0", path = "../hadron-assets" }
+hadron-audio = { version = "0.1.0", path = "../hadron-audio" }
+hadron-formats = { version = "0.1.0", path = "../hadron-formats" }
+hadron-rom = { version = "0.1.0", path = "../hadron-rom" }
+hadron-sim = { version = "0.1.0", path = "../hadron-sim" }
+image = { version = "0.25.10", default-features = false, features = ["png"] }
+serde_json = { version = "1.0.154", features = ["preserve_order"] }
+
+[lints]
+workspace = true

@@ -1,0 +1,32 @@
+# M6-c0, lot d : le Garage d'avant-combat de l'arcade (mode de jeu 2 : les pièces de la partie, la
+# saleté de la série, propre au départ). Comme arcade_lost.orders (HADRON_ONE_HP=ours : une
+# défaite) ; au premier écran d'avant-combat : Garage (A), la colonne Polish (droite deux fois),
+# retour (gauche), la liste des corps (A, bas, haut, B), B ; puis le combat et la carte.
+actors
+free 300
+walk 168 176 600
+ready 3000
+keys 120 -
+keys 2 A
+keys 300 -
+keys 2 Right
+keys 60 -
+keys 2 Right
+keys 90 -
+keys 2 Left
+keys 60 -
+keys 2 Left
+keys 60 -
+keys 2 A
+keys 250 -
+keys 2 Down
+keys 60 -
+keys 2 Up
+keys 60 -
+keys 2 B
+keys 250 -
+keys 2 B
+keys 300 -
+fight 40000
+actors
+keys 60 -

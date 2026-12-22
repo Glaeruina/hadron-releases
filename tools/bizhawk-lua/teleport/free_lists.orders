@@ -1,0 +1,104 @@
+# 12.5, le combat libre de la borne (L3c) : les listes de pièces de l'écran FREE BATTLE, au
+# stylet et à la manette. À lancer avec quelques pièces débloquées dans la partie du relevé :
+# HADRON_POKE="E5=0F,E6=0F,11F=0F,120=0F,15E=0F,15F=0F,193=0F,194=0F,1CB=0F,1CC=0F" (les
+# drapeaux des lignes 1 et 2 des catalogues des corps, pistolets, bombes, pods et jambes, bloc de
+# partie + 0xE4 + 0, 0x3A, 0x79, 0xAE, 0xE6).
+# Random Select (A), puis : la liste des pistolets du CPU (deux lignes touchées, la seconde
+# retouchée : Confirm) ; celle des bombes (les flèches au stylet, posée puis tenue, la barre
+# d'onglets, haut et bas, Confirm au stylet) ; celle des pods (bas, A) ; celle des jambes (Back au
+# stylet) ; celle des corps (bas, A) ; R (MY ROBO) ; la liste de mes pistolets (bas, A) ; B
+# (EXIT) ; B, A : la carte.
+actors
+free 300
+walk 88 176 600
+fight 2000
+keys 30 -
+keys 4 A
+keys 300 -
+keys 4 Down
+keys 20 -
+keys 4 A
+keys 140 -
+shot gun_list
+keys 4 Touch@128@92
+keys 60 -
+keys 4 Touch@128@120
+keys 60 -
+shot gun_row
+keys 4 Touch@128@120
+keys 160 -
+shot after_gun
+keys 4 Down
+keys 20 -
+keys 4 A
+keys 140 -
+keys 4 Touch@240@92
+keys 60 -
+keys 40 Touch@240@92
+keys 60 -
+keys 4 Touch@16@92
+keys 60 -
+keys 4 Touch@60@10
+keys 60 -
+shot bomb_tabs
+keys 4 Down
+keys 40 -
+keys 4 Up
+keys 40 -
+keys 4 Touch@208@178
+keys 160 -
+shot after_bomb
+keys 4 Down
+keys 20 -
+keys 4 A
+keys 140 -
+keys 4 Down
+keys 40 -
+keys 4 A
+keys 160 -
+shot after_pod
+keys 4 Down
+keys 20 -
+keys 4 A
+keys 140 -
+keys 4 Up
+keys 40 -
+shot legs_list
+keys 4 Touch@128@178
+keys 160 -
+keys 4 Up
+keys 20 -
+keys 4 Up
+keys 20 -
+keys 4 Up
+keys 20 -
+keys 4 Up
+keys 20 -
+keys 4 A
+keys 140 -
+keys 4 Down
+keys 40 -
+keys 4 A
+keys 160 -
+shot after_body
+keys 4 R
+keys 90 -
+keys 4 Down
+keys 20 -
+keys 4 A
+keys 140 -
+keys 4 Down
+keys 40 -
+shot my_gun
+keys 4 A
+keys 160 -
+shot after_my_gun
+keys 4 B
+keys 200 -
+shot back_stage
+keys 4 B
+keys 120 -
+keys 4 A
+free 900
+actors
+keys 60 -

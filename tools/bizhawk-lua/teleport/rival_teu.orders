@@ -1,0 +1,7 @@
+# AJ3 : le rival TEU (carte 56, condition 12), écrit par rival_releve.sh.
+actors
+free 300
+talk TEU
+free 9000
+actors
+keys 120 -

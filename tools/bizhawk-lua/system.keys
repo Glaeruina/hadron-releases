@@ -1,0 +1,101 @@
+# Phase 11, étape 11.3, System, partie a (EXP-067) : le film de l'écran System, ouvert depuis la
+# carte (explo-map.State, ville du parc). Format de screens.lua : « image;touches » à chaque
+# changement, image 1 = première image jouée.
+#
+# Le menu de la carte (X seul), quatre crans à droite (Garage → Notes → Items → Battle Data →
+# System), A : l'écran s'installe vers l'image 280.
+20;X
+26;
+80;Right
+84;
+120;Right
+124;
+160;Right
+164;
+200;Right
+204;
+230;A
+234;
+# Ligne Control/Battle (relevé : les choix bouclent) : gauche sur A → E, puis droite → A, B, C, D,
+# E ; gauche → D, C ; le texte laissé s'écrire en entier une fois (400 à 480).
+330;Left
+334;
+360;Right
+364;
+480;Right
+484;
+500;Right
+504;
+520;Right
+524;
+560;Right
+564;
+600;Left
+604;
+620;Left
+624;
+# Une touche tenue : la répétition (relevé : rapide, elle fait le tour des cinq choix).
+660;Left
+720;
+# Haut sur la première ligne → la dernière (Camera, relevé : les lignes bouclent), bas → la
+# première, puis Lefty, Righty, Lefty.
+760;Up
+764;
+800;Down
+804;
+860;Right
+864;
+900;Left
+904;
+940;Right
+944;
+# Lignes et choix (les bouclages, encore) ; bas, haut, bas.
+1000;Down
+1004;
+1060;Right
+1064;
+1100;Left
+1104;
+1140;Right
+1144;
+1180;Down
+1184;
+1220;Up
+1224;
+1260;Down
+1264;
+# R : les valeurs par défaut (le curseur reste sur Camera).
+1320;R
+1324;
+# B : sortie sans confirmer, retour sur la carte (menu encore ouvert sur System).
+1400;B
+1404;
+# De nouveau A sur System : les réglages d'avant (rien n'a été écrit).
+1560;A
+1564;
+# Battle D, Garage Lefty, Camera REAR, puis A : la question « A Button: Save settings / B Button:
+# Exit without saving ».
+1680;Right
+1684;
+1700;Right
+1704;
+1720;Right
+1724;
+1760;Down
+1764;
+1800;Right
+1804;
+1840;Down
+1844;
+1880;Right
+1884;
+1940;A
+1944;
+# A : sauvegarder (le jeu écrit le bloc système), noir, retour sur la carte où le menu se montre
+# puis se ferme ; B (tombé pendant le noir), puis X rouvre le menu de la carte.
+2100;A
+2104;
+2220;B
+2224;
+2380;X
+2384;

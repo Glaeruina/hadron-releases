@@ -1,0 +1,38 @@
+[package]
+name = "hadron-assets"
+version = "0.1.0"
+edition.workspace = true
+license.workspace = true
+# Les fichiers de `tests/` ne sont plus chacun un programme : `tests/main.rs` les rassemble.
+autotests = false
+description = "Préparation des assets : ROM → données prêtes à afficher, sans dépendance graphique (ADR-0008)."
+
+# Aucun exemple de code testé dans les commentaires : sans cela, `cargo test` recompile la
+# crate pour en chercher (plus d'une minute de perdue sur l'espace de travail).
+[lib]
+doctest = false
+
+[[test]]
+name = "tests"
+path = "tests/main.rs"
+
+[dependencies]
+binrw = "0.15.2"
+hadron-audio = { version = "0.1.0", path = "../hadron-audio" }
+hadron-formats = { version = "0.1.0", path = "../hadron-formats" }
+hadron-fx = { version = "0.1.0", path = "../hadron-fx" }
+hadron-rom = { version = "0.1.0", path = "../hadron-rom" }
+hadron-sim = { version = "0.1.0", path = "../hadron-sim" }
+thiserror = "2.0.21"
+
+[lints]
+workspace = true
+
+# Les tests de simulation rejouent les films relevés dans BizHawk ; `mimalloc` : l'allocateur
+# du programme de tests, une réserve de mémoire par fil (intermède, palier 3).
+[dev-dependencies]
+hadron-difftest = { version = "0.1.0", path = "../hadron-difftest" }
+# Les tests seulement (EXP-065) : dessiner l'écran du haut de la carte et lire les captures.
+hadron-raster = { version = "0.1.0", path = "../hadron-raster" }
+image = { version = "0.25.10", default-features = false, features = ["png"] }
+mimalloc = "0.1.52"

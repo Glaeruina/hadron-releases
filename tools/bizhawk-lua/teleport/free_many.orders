@@ -1,0 +1,76 @@
+# 12.5, le combat libre de la borne (L3a) : le choix de l'arène avec plus de deux rangées (les
+# flèches, le défilement, l'ascenseur). À lancer avec douze arènes débloquées dans la partie du
+# relevé : HADRON_POKE="1E5=0F,1E6=0F,…,1F0=0F" (les drapeaux des lignes 0 à 11 du catalogue des
+# arènes, bloc de partie + 0xE4 + 0x101).
+# Le cadre descend rangée par rangée (la fenêtre défile), boucle en bas puis en haut au premier
+# appui, va et vient en bout de rangée ; la croix tenue (la répétition) ; les flèches au stylet,
+# posé puis tenu ; une vignette de la seconde rangée au stylet, A : l'écran FREE BATTLE ; B, B, A :
+# la carte.
+actors
+free 300
+walk 88 176 600
+fight 2000
+keys 30 -
+keys 4 Down
+keys 30 -
+keys 4 Down
+keys 40 -
+shot scroll1
+keys 4 Down
+keys 40 -
+keys 4 Down
+keys 40 -
+keys 4 Down
+keys 40 -
+shot wrapped_top
+keys 4 Up
+keys 40 -
+shot bottom
+keys 4 Right
+keys 30 -
+keys 4 Right
+keys 30 -
+keys 4 Left
+keys 30 -
+keys 4 Left
+keys 30 -
+keys 4 Left
+keys 30 -
+keys 4 Right
+keys 30 -
+keys 70 Up
+keys 40 -
+shot held_up
+keys 4 Right
+keys 30 -
+keys 4 Right
+keys 30 -
+keys 4 Right
+keys 30 -
+keys 70 Down
+keys 40 -
+keys 4 Touch@128@44
+keys 40 -
+keys 50 Touch@128@44
+keys 40 -
+shot stylus_up
+keys 4 Touch@128@170
+keys 40 -
+keys 50 Touch@128@170
+keys 40 -
+shot stylus_down
+keys 4 Touch@200@136
+keys 40 -
+shot thumb5
+keys 4 A
+keys 300 -
+shot setup
+keys 4 B
+keys 200 -
+shot back_stage
+keys 4 B
+keys 120 -
+keys 4 A
+free 900
+actors
+keys 60 -

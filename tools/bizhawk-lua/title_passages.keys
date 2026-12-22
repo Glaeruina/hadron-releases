@@ -1,0 +1,50 @@
+# Phase 11, écran-titre, partie e1 (EXP-068) : les passages entre le titre et les écrans qu'il
+# ouvre, avec la partie du développeur ; title_film.lua, depuis l'allumage. Relevé : Battle Data
+# de 1 326 à 1 823 (rend 1), le titre en mode 2 ; System de 2 226 à 2 620 (rend 0), le titre en
+# mode 3 ; l'aventure de 3 086 à 3 994 (Exit to Title : rend 1), le titre en mode 2, sans film.
+#
+# « Appuie », puis Battle Data (bas ×3, A), et B pour en sortir.
+900;A
+904;
+1100;Down
+1104;
+1160;Down
+1164;
+1220;Down
+1224;
+1300;A
+1304;
+1800;B
+1804;
+# Le menu revient (mode 2, sur Battle Data, vers 1 852) : droite (Options), A : le sous-menu ;
+# A sur System : l'écran System ; B pour en sortir sans rien changer.
+2000;Right
+2004;
+2060;A
+2064;
+2200;A
+2204;
+2600;B
+2604;
+# Le sous-menu revient (mode 3) : B, le menu ; bas (Options → Story), A : l'aventure.
+2900;B
+2904;
+3000;Down
+3004;
+3060;A
+3064;
+# La carte : X, deux crans à gauche (Exit to Title), A, bas (Quit without saving), A, A (Yes).
+3500;X
+3506;
+3560;Left
+3564;
+3600;Left
+3604;
+3650;A
+3654;
+3770;Down
+3774;
+3810;A
+3814;
+3930;A
+3934;

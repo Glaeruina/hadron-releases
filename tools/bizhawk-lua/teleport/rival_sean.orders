@@ -1,0 +1,12 @@
+# AJ3 : le rival SEAN (carte 37, condition e), écrit par rival_releve.sh.
+actors
+free 300
+exit 1 1500
+free 600
+actors
+walk 240 360 900
+walk 240 280 900
+walk 224 256 900
+free 9000
+actors
+keys 120 -

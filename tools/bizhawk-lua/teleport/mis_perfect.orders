@@ -1,0 +1,12 @@
+# M6-c0, lot c : la mission Perfect (groupe 3, rang 16 : sub_perfect, sub090 ; nos PV à 1), donnée
+# par MAN dans all_map004 quand le rang 15 du groupe est gagné (octets d'état des lignes 48
+# à 62, bloc + 0x2EB8, à 3), au jour 21. Posé dans all_map001 (1), le héros entre à pied par le
+# passage n° 1.
+actors
+exit 1 1500
+free 600
+actors
+talk MAN
+free 9000
+actors
+keys 120 -

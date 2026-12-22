@@ -1,0 +1,123 @@
+# Phase 11, étape 11.3, Items, partie b (EXP-067) : le mouvement de l'objet en 3D (caméra libre,
+# animations au toucher). Format de screens.lua ; items_view.lua avec HADRON_UNLOCK=1 (tous les
+# objets possédés ; lignes : 0 ITM00, 4 ITM04, 8 ITM09, 12 ITM14, 14 ITM16, 24 ITM27, 25 ITM28).
+#
+# Le menu de la carte (X), deux crans à droite, A : la visionneuse, ITM00 (genre 1, nsbta).
+20;X
+26;
+80;Right
+84;
+120;Right
+124;
+160;A
+164;
+# Toucher : caméra libre (mode 10) et l'animation de texture du chiffon.
+260;Touch
+264;
+# X + croix : l'objet tourne (lacet puis tangage).
+460;X,Right
+520;X
+524;X,Down
+560;
+# L + croix : la caméra recule puis avance (bornes).
+580;L,Down
+700;L,Up
+800;
+# Y + croix : le point visé se déplace (bornes).
+820;Y,Left
+900;Y,Up
+940;Y,Down,Right
+1060;
+# Toucher : l'animation du chiffon rejouée.
+1080;Touch
+1084;
+# Bas ×4 : ITM04 (genre 1, nsbca), retour au mode 9.
+1300;Down
+1304;
+1314;Down
+1318;
+1328;Down
+1332;
+1342;Down
+1346;
+# Toucher : l'animation jusqu'au bout ; toucher pendant la lecture : rien.
+1420;Touch
+1424;
+1470;Touch
+1474;
+# Bas ×4 : ITM09 (genre 2 : arrêt à l'image 60, reprise au toucher suivant).
+1600;Down
+1604;
+1614;Down
+1618;
+1628;Down
+1632;
+1642;Down
+1646;
+1700;Touch
+1704;
+1860;Touch
+1864;
+1960;Touch
+1964;
+2010;Touch
+2014;
+# Bas ×4 : ITM14 (genre 2, nsbca, nsbta, nsbva).
+2160;Down
+2164;
+2174;Down
+2178;
+2188;Down
+2192;
+2202;Down
+2206;
+2260;Touch
+2264;
+2400;Touch
+2404;
+2480;X,Left
+2540;
+# Bas ×2 : ITM16 (genre 2, arrêt à l'image 20 sur 35).
+2560;Down
+2564;
+2574;Down
+2578;
+2640;Touch
+2644;
+2700;Touch
+2704;
+2760;Touch
+2764;
+# Bas ×10 : ITM27 (genre 1, nsbca et nsbma).
+2830;Down
+2834;
+2844;Down
+2848;
+2858;Down
+2862;
+2872;Down
+2876;
+2886;Down
+2890;
+2900;Down
+2904;
+2914;Down
+2918;
+2928;Down
+2932;
+2942;Down
+2946;
+2956;Down
+2960;
+3020;Touch
+3024;
+# X tenu : la liste ne bouge pas au Bas (RoboViewerFreeCamKeyHeld) ; puis Bas seul : ITM28,
+# angles et caméra remis à zéro.
+3160;X,Right
+3180;X,Right,Down
+3184;X,Right
+3220;
+3240;Down
+3244;
+3360;B
+3364;

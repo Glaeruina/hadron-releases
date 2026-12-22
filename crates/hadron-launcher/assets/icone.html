@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head><meta charset="utf-8"><title>L'icône de Hadron</title></head>
+<body>
+<!--
+  L'icône de Hadron : la tête du Robo Hadron de face, notre dessin (formes vectorielles d'après le
+  modèle vu dans notre moteur, rien n'est pris au jeu), posée dans une petite grille de pixels, ses
+  couleurs ramenées à des dégradés courts, un contour sombre, le fond nuit tramé (maquette P3,
+  choix du développeur le 2026-12-22). Chaque taille a sa grille ; 256 est la grille de 64 agrandie
+  quatre fois. `python -I icone.py` ouvre cette page dans Edge sans fenêtre et en lit les images.
+-->
+<pre id="out"></pre>
+<script>
+const pts = () => "";
+const defs = `
+  <linearGradient id="gold" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff3b0"/><stop offset=".45" stop-color="#f2c230"/><stop offset="1" stop-color="#8a5208"/></linearGradient>
+  <linearGradient id="goldside" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#9a6008"/><stop offset=".5" stop-color="#f7d050"/><stop offset="1" stop-color="#9a6008"/></linearGradient>
+  <linearGradient id="night" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#173042"/><stop offset="1" stop-color="#08131c"/></linearGradient>
+  <linearGradient id="orange" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f0702a"/><stop offset="1" stop-color="#c84a08"/></linearGradient>
+  <linearGradient id="shineTop" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".35"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+  <linearGradient id="hornLow" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#b07818"/><stop offset=".5" stop-color="#7a4e0c"/><stop offset="1" stop-color="#4a2c06"/></linearGradient>
+  <linearGradient id="bands" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff0a8"/><stop offset=".22" stop-color="#d8a428"/><stop offset=".4" stop-color="#f4d468"/><stop offset=".62" stop-color="#9a6410"/><stop offset=".82" stop-color="#d0a030"/><stop offset="1" stop-color="#6a4006"/></linearGradient>
+  <linearGradient id="neck" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#2a0a12"/><stop offset=".45" stop-color="#6a2a36"/><stop offset="1" stop-color="#1e060c"/></linearGradient>
+  <radialGradient id="ember" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#b01020" stop-opacity=".55"/><stop offset="1" stop-color="#b01020" stop-opacity="0"/></radialGradient>
+  <filter id="redglow" x="-80%" y="-80%" width="260%" height="260%"><feGaussianBlur stdDeviation="4" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  <radialGradient id="core" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#ffffff"/><stop offset=".4" stop-color="#9ff6ff"/><stop offset="1" stop-color="#2ad0ff" stop-opacity="0"/></radialGradient>
+  <filter id="glow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="5" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>`;
+// Le carré aux deux coins coupés de l'icône actuelle et des cadres du launcher.
+const tile = fill => `<polygon points="0,0 210,0 256,46 256,256 46,256 0,210" fill="${fill}"/>`;
+// Hadron de face, d'après le modèle du jeu (UG_05, vu de face dans notre moteur), redessiné à la
+// main et redressé.
+function hadron5() {
+  const line = 'stroke="#1e1204" stroke-width="5" stroke-linejoin="round"';
+  const m = d => d.replace(/(-?\d+(?:\.\d+)?),(-?\d+(?:\.\d+)?)/g, (_, x, y) => `${256 - +x},${y}`);
+  // Une corne : épaisse, striée, partie de derrière le haut du masque, tirée vers le bord et
+  // relevée en pointe au bout.
+  // Taillée comme le modèle : une face claire en haut, une sombre en bas, et la cassure aux deux
+  // tiers où la corne se relève en pointe.
+  // La ligne brisée du jeu : la corne monte un peu, se casse vers le bas, se casse encore vers le
+  // haut et finit pointée à l'horizontale.
+  const horn = "M94,60 L66,42 L34,58 L-14,56 L34,90 L66,76 L94,100 Z";
+  const hornTop = "M94,60 L66,42 L34,58 L-14,56 L34,74 L66,59 L94,80 Z";
+  const hornLight = "M90,63 L66,48 L34,64 L-4,59";
+  const hornDark = "M92,94 L66,71 L34,84 L-2,63";
+  // Le cou, large : des rainures verticales et leurs reflets.
+  const grooves = [-16, -5, 5, 16].map(dx => `<path d="M${128 + dx},162 L${128 + dx * 1.35},256" stroke="#14040a" stroke-width="6"/><path d="M${128 + dx + 4},162 L${128 + dx * 1.35 + 4},256" stroke="#b06070" stroke-width="3"/>`).join("");
+  const eye = "M73,100 L104,110 L102,134 L72,121 Z", glint = "M78,105 L90,109 L88,116 L77,112 Z";
+  return `
+    <path d="M0,234 L50,220 L96,230 L94,256 L0,256 Z" fill="url(#bands)" ${line}/>
+    <path d="${m("M0,234 L50,220 L96,230 L94,256 L0,256 Z")}" fill="url(#bands)" ${line}/>
+    <path d="M90,256 L103,152 L153,152 L166,256 Z" fill="url(#neck)" ${line}/>
+    ${grooves}
+    <g transform="translate(128,148) scale(0.84) translate(-128,-136)">
+    <path d="${eye}" fill="#ff1a1a" filter="url(#redglow)"/><path d="${m(eye)}" fill="#ff1a1a" filter="url(#redglow)"/>
+    <path d="${glint}" fill="#ffd0b0"/><path d="${m(glint)}" fill="#ffd0b0"/>
+    <path d="${horn}" fill="url(#hornLow)" ${line}/>
+    <path d="${m(horn)}" fill="url(#hornLow)" ${line}/>
+    <path d="${hornTop}" fill="url(#bands)"/>
+    <path d="${m(hornTop)}" fill="url(#bands)"/>
+    <path d="${horn}" fill="none" ${line}/>
+    <path d="${m(horn)}" fill="none" ${line}/>
+    <path d="${hornLight}" fill="none" stroke="#fff6c8" stroke-width="3" opacity=".8"/>
+    <path d="${m(hornLight)}" fill="none" stroke="#fff6c8" stroke-width="3" opacity=".55"/>
+    <path d="${hornDark}" fill="none" stroke="#4a2c04" stroke-width="3" opacity=".7"/>
+    <path d="${m(hornDark)}" fill="none" stroke="#4a2c04" stroke-width="3" opacity=".7"/>
+    <path d="M80,34 Q128,46 176,34 L170,102 L138,196 Q128,204 118,196 L86,102 Z" fill="url(#gold)" ${line}/>
+    <path d="M128,42 Q152,42 174,36 L168,102 L136,194 Q132,198 128,199 Z" fill="#6a4006" opacity=".5"/>
+    <path d="M84,38 L90,102 L120,186" fill="none" stroke="#fff6c8" stroke-width="2.5" opacity=".8"/>
+    <path d="M128,44 L128,198" stroke="#fff3b8" stroke-width="3"/>
+    <path d="M100,104 L128,116 L156,104" fill="none" stroke="#2a1804" stroke-width="3" opacity=".55"/></g>`;
+}
+const PALETTE = {
+  gold: ["#3a2206", "#6a4208", "#9a6410", "#c8901c", "#ecbc34", "#f8e27a", "#fff6d0"],
+  maroon: ["#1c050a", "#3e1018", "#62222e", "#8a3c4c"],
+  red: ["#5a0008", "#b00a12", "#ff3424", "#ffb090"],
+};
+const ALL = Object.values(PALETTE).flat().map(h => [1, 3, 5].map(i => parseInt(h.slice(i, i + 2), 16)));
+const OUTLINE = [26, 12, 4];
+const BACKS = {
+  night: [[8, 14, 22], [14, 26, 38], [22, 40, 56], [32, 56, 76]],
+  orange: [[110, 34, 6], [168, 58, 10], [216, 84, 16], [240, 122, 48]],
+  ember: [[26, 16, 30], [40, 20, 40]],
+};
+const BAYER = [[0, 8, 2, 10], [12, 4, 14, 6], [3, 11, 1, 9], [15, 7, 13, 5]];
+const svgOf = body => `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256"><defs>${defs}</defs>${body}</svg>`;
+const load = src => new Promise(r => { const i = new Image(); i.onload = () => r(i); i.src = "data:image/svg+xml;charset=utf-8," + encodeURIComponent(src); });
+const near = (c, list) => list.reduce((b, p) => { const d = (p[0] - c[0]) ** 2 + (p[1] - c[1]) ** 2 + (p[2] - c[2]) ** 2; return d < b[0] ? [d, p] : b; }, [1e9, null])[1];
+// La tête posée dans une grille de n × n : ses couleurs ramenées à la palette, son contour.
+function pixelize(img, n, back) {
+  const c = document.createElement("canvas"); c.width = c.height = n; const g = c.getContext("2d");
+  g.imageSmoothingEnabled = true; g.imageSmoothingQuality = "high"; g.drawImage(img, 0, 0, n, n);
+  const d = g.getImageData(0, 0, n, n), px = d.data, on = new Uint8Array(n * n);
+  for (let k = 0; k < n * n; k++) on[k] = px[4 * k + 3] > 110;
+  const out = g.createImageData(n, n), o = out.data;
+  for (let y = 0; y < n; y++) for (let x = 0; x < n; x++) {
+    const k = y * n + x;
+    // Hors du carré aux coins coupés : rien, la tête comprise.
+    if (back && !backdrop(back, x, y, n)) continue;
+    let col = null;
+    if (on[k]) {
+      // Un peu de lumière en plus, puis la couleur de la palette la plus proche.
+      col = near([px[4 * k], px[4 * k + 1], px[4 * k + 2]], ALL);
+    } else if ([[1, 0], [-1, 0], [0, 1], [0, -1]].some(([dx, dy]) => { const a = x + dx, b = y + dy; return a >= 0 && b >= 0 && a < n && b < n && on[b * n + a]; })) {
+      col = OUTLINE;
+    } else if (back) {
+      col = backdrop(back, x, y, n);
+    }
+    if (col) { o.set([...col, 255], 4 * k); }
+  }
+  g.putImageData(out, 0, 0); return c;
+}
+// Le fond : un dégradé de haut en bas tramé, une braise rouge derrière la tête ; le carré aux
+// deux coins coupés.
+function backdrop(name, x, y, n) {
+  const u = x / n, v = y / n;
+  if (u - v > 0.82 || v - u > 0.82) return null;
+  const ramp = BACKS[name], t = 1 - v, dither = (BAYER[y % 4][x % 4] + 0.5) / 16;
+  let level = t * (ramp.length - 1); let i = Math.floor(level) + ((level % 1) > dither ? 1 : 0);
+  let col = ramp[Math.min(ramp.length - 1, i)];
+  const glow = 1 - Math.hypot(u - 0.5, v - 0.4) / 0.32;
+  if (glow > 0) { const e = BACKS.ember, j = Math.floor(glow * e.length + dither - 0.5); if (j >= 0) col = e[Math.min(e.length - 1, j)]; }
+  return col;
+}
+
+const SIZES = [16, 24, 32, 48, 64];
+(async () => {
+  const img = await load(svgOf(hadron5()));
+  const lines = [];
+  for (const n of SIZES) lines.push(`${n} ${pixelize(img, n, "night").toDataURL("image/png")}`);
+  // 256 : la grille de 64, chaque pixel en carré de 4.
+  const big = document.createElement("canvas"); big.width = big.height = 256;
+  const g = big.getContext("2d"); g.imageSmoothingEnabled = false;
+  g.drawImage(pixelize(img, 64, "night"), 0, 0, 256, 256);
+  lines.push(`256 ${big.toDataURL("image/png")}`);
+  document.getElementById("out").textContent = lines.join("\n");
+})();
+</script>
+</body>
+</html>

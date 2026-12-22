@@ -1,0 +1,88 @@
+# Phase 11, étape 11.3, Battle Data, partie a (EXP-067) : le film de l'écran Battle Data (la
+# visionneuse en mode 0). Format de screens.lua ; battle_data_film.lua, avec ou sans déblocage
+# (le même film sert aux deux : battle_data_unlock.keys n'existe pas).
+#
+# Le menu de la carte (X), trois crans à droite (Garage → Notes → Items → Battle Data), A.
+20;X
+26;
+80;Right
+84;
+120;Right
+124;
+160;Right
+164;
+200;A
+204;
+# Onglet de départ : bas, bas, haut (chaque pièce 150 images : modèle chargé, texte écrit).
+500;Down
+504;
+650;Down
+654;
+800;Up
+804;
+# Les onglets un par un (droite), une descente dans chacun ; le sixième puis le retour au premier.
+950;Right
+954;
+1100;Down
+1104;
+1250;Right
+1254;
+1400;Down
+1404;
+1550;Right
+1554;
+1700;Down
+1704;
+1850;Right
+1854;
+2000;Down
+2004;
+2150;Right
+2154;
+2300;Down
+2304;
+2450;Right
+2454;
+# Gauche depuis le premier onglet : le dernier, puis l'avant-dernier.
+2600;Left
+2604;
+2750;Left
+2754;
+# R : les trois fiches de joueur, puis le retour à la première.
+2900;R
+2904;
+3050;R
+3054;
+3200;R
+3204;
+# Bas tenu (répétition), puis deux changements rapides (bas puis droite pendant le chargement).
+3350;Down
+3450;
+3550;Down
+3554;
+3558;Right
+3562;
+# A, le stylet, L, X + droite, Y + haut : la caméra libre en mode pièces ?
+3750;A
+3754;
+3800;Touch
+3810;
+3900;L
+3904;
+3960;X
+3964;X,Right
+4010;
+4060;Y
+4064;Y,Up
+4100;
+4160;Down
+4164;
+# B : sortie, retour à la carte, puis A rouvre (onglet et fiche gardés ?), droite, B.
+4300;B
+4304;
+4500;A
+4504;
+4650;Right
+4654;
+4800;B
+4804;

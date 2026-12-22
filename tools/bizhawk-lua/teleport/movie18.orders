@@ -1,0 +1,9 @@
+# 12.6, F1 : le film n° 7 dans l'histoire (PlayMovie 5, état du jeu 0x12, MOV006), boss_room_B3 au
+# jour 18 (v7 = 370) : la zone au sol (case 0x0D, 0x1A) lance la scène, un combat (l'adversaire à
+# 1 PV), puis le film (sans bouton) ; le relevé s'arrête au retour sur la carte.
+actors
+walk 108 212 900
+until 18 30000
+until 0 6000
+keys 60 -
+actors

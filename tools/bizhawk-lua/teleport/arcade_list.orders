@@ -1,0 +1,32 @@
+# 12.5, l'arcade (A3) : une liste de plusieurs parcours à l'écran du choix. Comme
+# arcade_back.orders jusqu'à l'écran ; la partie retouchée par HADRON_POKE (les dix parcours
+# ouverts, des records, des trophées : voir arcade.md). Bas trois fois (la liste défile), Bas
+# tenu (la répétition, le retour en haut), Haut, Haut tenu, A (la question), Bas (No), A (retour
+# à la liste), puis B et le retour du héros libre.
+actors
+free 300
+walk 168 176 600
+mash 136
+keys 120 -
+keys 2 Down
+keys 30 -
+keys 2 Down
+keys 30 -
+keys 2 Down
+keys 30 -
+keys 70 Down
+keys 30 -
+keys 2 Up
+keys 30 -
+keys 50 Up
+keys 30 -
+keys 2 A
+keys 60 -
+keys 2 Down
+keys 30 -
+keys 2 A
+keys 60 -
+keys 2 B
+free 1500
+actors
+keys 60 -

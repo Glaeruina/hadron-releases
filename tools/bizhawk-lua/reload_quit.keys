@@ -1,0 +1,50 @@
+# Phase 12, reste 1 avant M6 : SaveLoadAllOnBoot (la partie relue dans la puce au retour au titre).
+# Depuis l'allumage, avec la partie de rom/cra-usa.sav (copie, dossier SaveRAM à soi). Relevés :
+#   FILMS=reload_quit:4600 HADRON_RELEVE_DIR=traces/reload sh tools/bizhawk-lua/dataclear_releve.sh
+#   (captures), et rand_seed.lua → map_tours.lua (graines de Main, débuts des tours de la carte) :
+#   commande dans crates/hadron-client/tests/reload_flow.rs.
+#
+# « Appuie », A sur Story : la carte (la ville du parc, rangée dans la partie).
+900;A
+904;
+1100;A
+1104;
+# Quelques pas à droite : le héros n'est plus là où la partie l'a rangé.
+1450;Right
+1510;
+# Le Garage (X, la roue est sur Garage, A) ; le gun (bas, A), deux lignes plus bas, A : la pièce
+# posée (le bloc de partie change en mémoire, pas sur la puce) ; B : la carte.
+1600;X
+1606;
+1780;A
+1784;
+2100;Down
+2104;
+2160;A
+2164;
+2280;Down
+2284;
+2320;Down
+2324;
+2380;A
+2384;
+2600;B
+2604;
+# Au retour du Garage, la roue du menu est déjà ouverte (sur Garage) : deux crans à gauche (Exit
+# to Title), A, bas (Quit without saving), A, A (Yes).
+3060;Left
+3064;
+3100;Left
+3104;
+3150;A
+3154;
+3270;Down
+3274;
+3310;A
+3314;
+3430;A
+3434;
+# Le titre en mode 2 (menu direct, sur Story) : A, l'aventure reprise ; le Robo de la fiche a
+# retrouvé son gun.
+3800;A
+3804;

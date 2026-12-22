@@ -1,0 +1,81 @@
+# Phase 11, étape 11.3, Notes, partie a (EXP-067) : le film de l'écran Notes, entrées débloquées
+# (notes_film.lua, HADRON_UNLOCK=1) : premier niveau Strategy Advice, Lexicon, Characters, Movies,
+# Mission Battle ; Advice : 6 rubriques ; Movies avec des « ??? ». Format de screens.lua.
+20;X
+26;
+80;Right
+84;
+120;A
+124;
+# Advice (A) : la deuxième rubrique (bas, A : 15 entrées), bas tenu, R, B.
+260;A
+264;
+340;Down
+344;
+400;A
+404;
+500;Down
+640;
+700;R
+704;
+780;B
+784;
+# Advice : haut, haut (la quatrième rubrique ou, par bouclage, la dernière), A, bas, bas, B, B.
+860;Up
+864;
+900;Up
+904;
+940;A
+944;
+1040;Down
+1044;
+1120;Down
+1124;
+1200;B
+1204;
+1280;B
+1284;
+# Characters (bas, bas, A : 34 portraits) : on regarde la première, bas, bas, bas tenu (jusqu'à
+# l'entrée 999), haut, B.
+1340;Down
+1344;
+1380;Down
+1384;
+1440;A
+1444;
+1600;Down
+1604;
+# Le stylet (partie c) : deux touchers, le portrait suivant du même personnage à chacun.
+1640;Touch
+1644;
+1670;Touch
+1674;
+1700;Down
+1704;
+1800;Down
+2160;
+2220;Up
+2224;
+2300;B
+2304;
+# Movies (bas, A) : films ouverts et « ??? » ; bas, bas tenu, B (aucun film lancé : raccourci).
+2380;Down
+2384;
+2440;A
+2444;
+2540;Down
+2544;
+2620;Down
+2900;
+2960;B
+2964;
+# Mission Battle (bas, A) : l'écran des missions (sortie −5, raccourci) ; B : retour à Notes ;
+# B : la carte.
+3040;Down
+3044;
+3100;A
+3104;
+3300;B
+3304;
+3500;B
+3504;

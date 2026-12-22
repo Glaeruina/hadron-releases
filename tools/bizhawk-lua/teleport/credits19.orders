@@ -1,0 +1,10 @@
+# 12.6, G1 : le générique de fin (PlayMovie 6, état du jeu 0x13, EndingCreditsRun), player_room au
+# jour 19 (v7 = 0) : une scène d'arrivée (JumpOnce). Posé dans le couloir (player_passage, carte
+# 47), le héros entre à pied par le passage n° 1 ; le générique part aussitôt (jamais sautable
+# depuis l'histoire) ; le relevé s'arrête au retour sur la carte (Bgm CURRENT, le fondu, v7 = 5).
+actors
+exit 1 900
+until 19 3000
+until 0 60000
+keys 300 -
+actors
