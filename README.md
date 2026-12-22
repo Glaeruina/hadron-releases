@@ -110,7 +110,15 @@ A separate launcher finds and checks your ROM, installs the game, applies signed
 | Start / Select | Enter / Tab | Menu / View |
 | Touch screen | mouse, or T | right stick and RT |
 
-F1 opens the settings, F4 changes the screen layout, F5 toggles fast forward, F11 toggles fullscreen. More in [Playing](docs/en/playing.md).
+| PC | Keyboard | Gamepad |
+|---|---|---|
+| Settings menu | F1 | Start |
+| Fast forward, on and off | F5 | LT |
+| Bottom screen enlarged, while held | Left Shift | L3 |
+| Next screen layout | F4 | |
+| Fullscreen | F11 | |
+
+More in [Playing](docs/en/playing.md).
 
 ## Platform support
 

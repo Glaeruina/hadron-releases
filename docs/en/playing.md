@@ -36,12 +36,13 @@ Saves are in the game's own format (64 KB). Keep a copy before you try anything 
 | Start / Select | Enter / Tab | Menu / View |
 | Touch screen | mouse, or T | right stick and RT |
 
-| Key | Effect |
-|---|---|
-| F1 | the settings menu |
-| F4 | the next screen layout |
-| F5 | fast forward |
-| F11 | fullscreen |
+| PC | Keyboard | Gamepad |
+|---|---|---|
+| Settings menu | F1 | Start |
+| Fast forward, on and off | F5 | LT |
+| Bottom screen enlarged, while held | Left Shift | L3 |
+| Next screen layout | F4 | |
+| Fullscreen | F11 | |
 
 Everything can be remapped in the settings, tabs *Keys* and *Pad*.
 
